@@ -472,3 +472,8 @@ english-vocab-lab/English-Vocabulary-Lab.html
 test-shots/
 english-vocab-lab/p[0-9]*/
 english-vocab-lab/audit/audit-raw.json
+
+# ===== jmeter-lab：本机 JMeter 发行包与运行输出 =====
+jmeter-lab/apache-jmeter-5.6.3/
+jmeter-lab/logs/
+jmeter-lab/results/
