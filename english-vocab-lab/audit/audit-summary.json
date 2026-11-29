@@ -1,0 +1,197 @@
+{
+ "at": "2026-11-26T11:14:58.084Z",
+ "integrity": {
+  "book": "HY新版专四词汇8000（整本导入）",
+  "pages": 430,
+  "pageNoMin": 1,
+  "pageNoMax": 430,
+  "duplicatePageNos": [],
+  "entries": 4156,
+  "orphanEntries": 0,
+  "declaredCountMismatch": [],
+  "pagesWithoutRaw": [],
+  "pagesWithoutModel": [],
+  "pagesWithoutSource": [],
+  "sourceFiles": [
+   {
+    "id": "file-mwtdff8i-oj7w",
+    "name": "HY新版专四词汇8000.pdf",
+    "size": 216240039,
+    "from": 1,
+    "addedAt": 1795444718562
+   }
+  ],
+  "repairedEntries": 64,
+  "repairedSuspicious": [],
+  "confirmedEntries": 0,
+  "statuses": {
+   "done": 430
+  },
+  "types": {
+   "cover_frontmatter": 3,
+   "toc": 2,
+   "vocabulary_lesson": 335,
+   "exam_exercise": 62,
+   "other": 2,
+   "cognitive_wordlist": 8,
+   "appendix": 4,
+   "wordlist_preview": 6,
+   "index": 8
+  },
+  "models": {
+   "gemini-3.5-flash-lite": 4,
+   "gemini-3.5-flash": 41,
+   "Qwen/Qwen3-VL-32B-Instruct": 14,
+   "Qwen/Qwen3-VL-30B-A3B-Instruct": 371
+  }
+ },
+ "pageCount": 430,
+ "entryCount": 4156,
+ "anomalyCount": 92,
+ "anomalyBySeverity": {
+  "高": 2,
+  "中": 63,
+  "低": 27
+ },
+ "anomalyByField": {
+  "meaning": 46,
+  "pos": 28,
+  "word": 10,
+  "phonetic": 8
+ },
+ "lowPages": [
+  {
+   "n": 88,
+   "c": 2
+  },
+  {
+   "n": 135,
+   "c": 2
+  },
+  {
+   "n": 194,
+   "c": 1
+  },
+  {
+   "n": 209,
+   "c": 2
+  },
+  {
+   "n": 308,
+   "c": 2
+  },
+  {
+   "n": 363,
+   "c": 1
+  }
+ ],
+ "zeroVocabPages": [],
+ "highPages": [
+  {
+   "n": 379,
+   "c": 57
+  },
+  {
+   "n": 380,
+   "c": 70
+  },
+  {
+   "n": 381,
+   "c": 69
+  },
+  {
+   "n": 382,
+   "c": 62
+  },
+  {
+   "n": 383,
+   "c": 66
+  },
+  {
+   "n": 384,
+   "c": 71
+  },
+  {
+   "n": 385,
+   "c": 59
+  },
+  {
+   "n": 386,
+   "c": 71
+  },
+  {
+   "n": 387,
+   "c": 65
+  },
+  {
+   "n": 388,
+   "c": 55
+  },
+  {
+   "n": 389,
+   "c": 68
+  },
+  {
+   "n": 390,
+   "c": 58
+  },
+  {
+   "n": 391,
+   "c": 57
+  },
+  {
+   "n": 392,
+   "c": 68
+  },
+  {
+   "n": 393,
+   "c": 58
+  },
+  {
+   "n": 394,
+   "c": 58
+  },
+  {
+   "n": 395,
+   "c": 72
+  },
+  {
+   "n": 396,
+   "c": 70
+  },
+  {
+   "n": 397,
+   "c": 61
+  },
+  {
+   "n": 398,
+   "c": 70
+  },
+  {
+   "n": 399,
+   "c": 61
+  },
+  {
+   "n": 400,
+   "c": 63
+  },
+  {
+   "n": 402,
+   "c": 59
+  },
+  {
+   "n": 403,
+   "c": 56
+  },
+  {
+   "n": 405,
+   "c": 66
+  },
+  {
+   "n": 406,
+   "c": 57
+  }
+ ],
+ "samplePlanRows": 16,
+ "sampleEntries": 235
+}

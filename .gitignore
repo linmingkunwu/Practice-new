@@ -454,3 +454,21 @@ pcl-patch/tool/obj/
 # --- wsl-config: 忽略运行日志与本机 PATH 备份 ---
 wsl-config/*log*.txt
 wsl-config/PATH-*.txt
+# ===== English Vocabulary Lab：本机运行配置、备份与构建产物 =====
+# 54 个 Chrome 测试配置（约 5 万个文件，仅本机使用，不入库）
+english-vocab-lab/p-*/
+# 教材备份（ZIP/JSON/JPG，约 1.1GB）
+english-vocab-lab/backup/
+# 截图与测试产物
+english-vocab-lab/test-shots/
+# 审计用页面图（报告与 CSV 保留，图片按需重导）
+english-vocab-lab/audit/pages/
+english-vocab-lab/*.zip
+english-vocab-lab/node_modules/
+# 单文件构建产物，用 build.sh 重新生成
+english-vocab-lab/English-Vocabulary-Lab.html
+# 工作区记忆与根级截图
+.workbuddy/
+test-shots/
+english-vocab-lab/p[0-9]*/
+english-vocab-lab/audit/audit-raw.json

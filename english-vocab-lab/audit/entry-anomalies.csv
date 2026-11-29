@@ -1,0 +1,99 @@
+﻿PDF页码,单词,页内序号,字段,严重度,问题,证据,处理建议
+221,supreme,1413,meaning,高,中文释义为空,,需回原页补录
+329,recite,2168,meaning,高,中文释义为空,,需回原页补录
+14,halt,75,pos,中,词性标记异常,"n., v.",可能混入其他字段
+14,cease,76,pos,中,词性标记异常,"v., n.",可能混入其他字段
+15,overall,81,meaning,中,释义过长,"a. ①总体的总体的 My overall impression of Shanghai was favorable. 我对上海的总体印象是很好的。 ②全部的 the overall costs of medical care 医疗保健的总花销 ad. 总的说来 Overall, prices are rising. ",疑似混入例句
+24,editorial,141,pos,中,词性标记异常,a. n.,可能混入其他字段
+24,apply,142,pos,中,词性标记异常,vi. vt.,可能混入其他字段
+30,institute,191,pos,中,词性标记异常,"n., vt.",可能混入其他字段
+35,rebu ke,213,word,中,词头含空格（词组）,rebu ke,确认是否为词组词条
+84,economy,536,meaning,中,释义过长,"①经济 world/domestic economy 全球/国内经济 ②节约 money, resources, etc. 节约 You should learn to practice economy in making out the household budget. 你应当在制订家庭预算时学会精打细算。",疑似混入例句
+93,occupy,581,meaning,中,释义过长,①to fill up time or space; or to seize possession of and maintain control over forcibly 占用；占领 Is this seat occupied? 这个座位有人吗？// The town was occupied. 这个城镇被占领了。,疑似混入例句
+93,occupation,582,meaning,中,释义过长,①a person's job or profession 职业 What kind of occupation is your friend looking for? 你的朋友在找什么样的工作？ ②消遣【同 pastime】Her main occupation seems to be shopping. 逛商店购物,疑似混入例句
+93,ornament,585,meaning,中,释义过长,①a fairly large in amount or quantity 相当数量的 There is a significant increase of crime in that country. 那个国家的犯罪率显著增长。 ②likely to have a major effect; important 意义,疑似混入例句
+160,legitimate,1036,pos,中,词性标记异常,a. vt.,可能混入其他字段
+160,abuse,1037,pos,中,词性标记异常,vt. n.,可能混入其他字段
+168,individual,1064,meaning,中,释义过长,【助记】in(not)+divid(分开)+ual→不可再分的一个人 a. ①of or relating to one person or thing 个别的 individual difference 个体差异 // Each individual leaf on the tree is different. 树上,疑似混入例句
+168,symbol,1065,meaning,中,释义过长,"【助记】strength(力量)+en(使)→(使)有力量→加强 vt. to make strong or increase the strength of 加强,巩固 Your words strengthened my heart. 你的话增强了我的信心。 【派生】symbolic a. 符号的;象征性的 // ",疑似混入例句
+168,strengthen,1066,meaning,中,释义过长,"【助记】strength(力量)+en(使)→(使)有力量→加强 vt. to make strong or increase the strength of 加强,巩固 Your words strengthened my heart. 你的话增强了我的信心。",疑似混入例句
+168,communicate,1067,meaning,中,释义过长,"【助记】strength(力量)+en(使)→(使)有力量→加强 vt. to make strong or increase the strength of 加强,巩固 Your words strengthened my heart. 你的话增强了我的信心。",疑似混入例句
+168,bravery,1068,meaning,中,释义过长,"【助记】ap(to)+plaud(鼓掌)→鼓掌 v. ①to express approval, esp. by clapping the hands 鼓掌【同 clap】The audience kept applauding long after the curtain came down. 落幕很久后观众还一直在",疑似混入例句
+168,applaud,1069,meaning,中,释义过长,"【助记】c+lap(轻拍)→拍手 v. ①拍手,鼓掌 The audience clapped enthusiastically and called for more. 观众们热烈鼓掌,要求再来一个。 ②to lightly hit sb. with your open hand, usu. in a friendl",疑似混入例句
+175,in vain,1122,word,中,词头含空格（词组）,in vain,确认是否为词组词条
+175,in vain,1122,phonetic,中,音标为空,,原书可能有也可能无
+175,contractor,1127,phonetic,中,音标为空,,原书可能有也可能无
+216,moral,1377,meaning,中,释义过长,道德(上的)[反 immoral] A post-modernist novelist usually refuses to make any moral judgments in his work. 后现代主义作家通常拒绝在他的作品中做任何道德评判。,疑似混入例句
+216,mortal,1378,meaning,中,释义过长,"①终有一死的 It is an indisputable fact that man is mortal. 人(早晚)都会死,这是无可争辩的事实。 ②causing death 致命的 a mortal wound 致命伤 ③不共戴天的 mortal enemy 不共戴天的敌人",疑似混入例句
+216,cradle,1379,meaning,中,释义过长,"①摇篮 What is learned in the cradle lasts till the grave. 婴孩时期学到的东西,老死不会忘记。 ②a place of origin; a birthplace 发源地 Greece was the cradle of Western culture. 希腊是西方文化",疑似混入例句
+216,stable,1380,meaning,中,释义过长,"①steady and not likely to move or change 稳定的,稳固的 This chair isn't very stable. 这把椅子不大稳固。 // stable peace 稳固的和平 ②(of a person) not easily upset or disturbed 沉稳的 ",疑似混入例句
+216,steady,1381,meaning,中,释义过长,"(使)平稳 He grabbed the table to steady himself. 他抓住桌子,试图使自己站稳。 // The dollar has steadied after early losses on the money markets. 美元在货币市场经历了早些时候的下跌之后,现在已经稳定下来。",疑似混入例句
+216,interrupt,1382,meaning,中,释义过长,to ask questions or say things while another person is speaking 打断 It is not polite to interrupt when someone is talking. 在别人讲话时插嘴是不礼貌的。 // She began to explain,疑似混入例句
+216,tension,1383,meaning,中,释义过长,"①mental, emotional, or nervous strain(情绪上的)紧张 emotional tension 情绪紧张 ②a strained relationship between people or groups 紧张局势(或关系、状况)且 It's not wise to create int",疑似混入例句
+221,undertaker,1415,phonetic,中,音标为空,,原书可能有也可能无
+221,election,1422,phonetic,中,音标为空,,原书可能有也可能无
+235,contest,1506,pos,中,词性标记异常,n. vt.,可能混入其他字段
+236,nature trail,1512,word,中,词头含空格（词组）,nature trail,确认是否为词组词条
+237,heal,1515,meaning,中,释义过长,"愈合,使康复 Time heals all sorrows. 时间会治愈一切忧伤。 ②to set right; repair 调停,消除(分歧) With the passage of time, the divisions between the two countries have healed over. 随着",疑似混入例句
+237,profession,1516,meaning,中,释义过长,"职业 ①a job that needs a high level of education and training 职业 Teaching is a respectable profession. 教师是令人尊敬的职业。 ②[the ~] the people who do a type of work, cons",疑似混入例句
+237,decree,1520,meaning,中,释义过长,"法令 ①an official order or decision, esp. one made by the ruler of a country 法令 In July he issued a decree ordering all unofficial armed groups in the country to ",疑似混入例句
+237,statute,1521,meaning,中,释义过长,"法令 ①a law passed by a parliament, council etc. and formally written down 法令 Protection for the consumer is laid down by statute. 保障消费者权益已在法令中做了规定。 ②a formal rul",疑似混入例句
+270,vi,1744,phonetic,中,音标为空,,原书可能有也可能无
+305,invalid,2010,pos,中,词性标记异常,a. /ɪnˈvælɪd/ n.,可能混入其他字段
+307,compact,2022,pos,中,词性标记异常,a./vt. /kəmˈpækt/ n.,可能混入其他字段
+331,discount,2187,pos,中,词性标记异常,n. vt.,可能混入其他字段
+355,broad grin,2345,word,中,词头含空格（词组）,broad grin,确认是否为词组词条
+355,broad grin,2345,phonetic,中,音标为空,,原书可能有也可能无
+356,screwdriver,2353,phonetic,中,音标为空,,原书可能有也可能无
+356,epoch-making,2356,phonetic,中,音标为空,,原书可能有也可能无
+358,sheer,2374,meaning,中,释义过长,"①完全的[同 pure] 成功不是完全靠运气取得。 ②陡峭的[同 steep] sheer cliff 陡峭的悬崖 ③very thin and fine, so that it is almost transparent (尼龙、丝绸等)很薄的,几乎透明的 sheer stockings 透明长筒丝袜",疑似混入例句
+358,bald,2377,meaning,中,释义过长,"①秃头的,秃的 as bald as an egg 头顶光秃秃的 ②(织物、轮胎等)磨光的 A bald tyre has no tread left. 磨光了的轮胎没有一点胎面花纹。 ③said or given in a very direct way without extra details or explan",疑似混入例句
+358,peddle,2380,meaning,中,释义过长,[助记] ped(脚)+dle→走在街上叫卖→叫卖 vt. 叫卖，到处贩卖 Street vendors peddle their goods along the sidewalk. 街头摊贩沿着人行道兜售他们的商品。 // peddle drugs 贩卖毒品 [派生] pedlar/-er n. 小贩,疑似混入例句
+358,pedal,2381,meaning,中,释义过长,[助记] ped(脚)+al→脚踏的东西→踏板 n. 踏板 a bicycle pedal 自行车的脚蹬子 vi. 踩踏板 We pedalled slowly up the hill. 慢慢蹬车上山。 vt. 脚蹬 pedal a bicycle 骑自行车 [派生] bipedal a. 两足动物的,疑似混入例句
+358,persecute,2382,meaning,中,释义过长,[助记] per(through)+secute(跟随)→穷追不舍→纠缠 vt. ①迫害 Jewish was cruelly persecuted by Nazis during the Second World War. 二战期间犹太人遭到纳粹的残酷迫害。 ②纠缠 Actors complained of bein,疑似混入例句
+361,torment,2404,pos,中,词性标记异常,n. vt.,可能混入其他字段
+381,desktop,2665,pos,中,词性标记异常,n. a.,可能混入其他字段
+381,telegraph,2674,pos,中,词性标记异常,n. v.,可能混入其他字段
+382,discourse,2765,pos,中,词性标记异常,n. ; vi.,可能混入其他字段
+385,jolly,2910,pos,中,词性标记异常,a. vt.,可能混入其他字段
+385,brute,2935,pos,中,词性标记异常,n. a.,可能混入其他字段
+385,daring,2938,pos,中,词性标记异常,n. a.,可能混入其他字段
+389,zip code,3175,word,中,词头含空格（词组）,zip code,确认是否为词组词条
+393,ultimatum,3424,pos,中,词性标记异常,[pl.] n.,可能混入其他字段
+398,Grand Prix,3769,word,中,词头含空格（词组）,Grand Prix,确认是否为词组词条
+398,kung fu,3770,word,中,词头含空格（词组）,kung fu,确认是否为词组词条
+403,et al,4012,word,中,词头含空格（词组）,et al,确认是否为词组词条
+403,et cetera,4013,word,中,词头含空格（词组）,et cetera,确认是否为词组词条
+23,conscious,131,pos,低,词性为空,,需核对
+175,bound,1118,word,低,相邻页重复词头,p174 与 p175,可能是跨页续接或重复
+218,select,1394,pos,低,词性为空,,需核对
+218,uneasy,1396,pos,低,词性为空,,需核对
+221,supreme,1413,pos,低,词性为空,,需核对
+232,awful,1476,pos,低,词性为空,,需核对
+232,awful,1476,meaning,低,释义含助记/标注,[助记] aw(e)(恐惧)+ful →可怕的 a. ①可怕的【同 terrible】饥民的境况糟得不敢去想。 ②难过的 这条消息让我难过。 ③非常的 一大堆工作 【派生】令人畏惧地;非常,内容可用，但混入了非释义成分
+232,easygoing,1479,pos,低,词性为空,,需核对
+232,easygoing,1479,meaning,低,释义含助记/标注,[助记] easy(容易的)+going(来去)→容易来往的→,内容可用，但混入了非释义成分
+329,recite,2168,pos,低,词性为空,,需核对
+330,saturate,2181,pos,低,词性为空,,需核对
+330,saturate,2181,meaning,低,释义含助记/标注,[助记] satur(ful)+ate(使)→使饱和,内容可用，但混入了非释义成分
+355,broad grin,2345,pos,低,词性为空,,需核对
+358,peddle,2380,meaning,低,释义含助记/标注,[助记] ped(脚)+dle→走在街上叫卖→叫卖 vt. 叫卖，到处贩卖 Street vendors peddle their goods along the sidewalk. 街头摊贩沿着人行道兜售他们的商品。 // peddle drugs 贩卖毒品 [派生] pedlar/-er n. 小贩,内容可用，但混入了非释义成分
+358,pedal,2381,meaning,低,释义含助记/标注,[助记] ped(脚)+al→脚踏的东西→踏板 n. 踏板 a bicycle pedal 自行车的脚蹬子 vi. 踩踏板 We pedalled slowly up the hill. 慢慢蹬车上山。 vt. 脚蹬 pedal a bicycle 骑自行车 [派生] bipedal a. 两足动物的,内容可用，但混入了非释义成分
+358,persecute,2382,meaning,低,释义含助记/标注,[助记] per(through)+secute(跟随)→穷追不舍→纠缠 vt. ①迫害 Jewish was cruelly persecuted by Nazis during the Second World War. 二战期间犹太人遭到纳粹的残酷迫害。 ②纠缠 Actors complained of bein,内容可用，但混入了非释义成分
+358,consecutive,2383,meaning,低,释义含助记/标注,[助记] con(共同)+secut(跟随)+ive→一个跟着一个的→连续的 a. 连续的 It's been raining for 3 consecutive days. 连续下了三天的雨。,内容可用，但混入了非释义成分
+358,envisage,2384,meaning,低,释义含助记/标注,"[助记] en(使)+vis(看)+age(年代)→看到更远的年代→想象 vt. 想象,设想 Nobody can envisage the consequences of a nuclear war. 没有人能想象得出核战争带来的后果。",内容可用，但混入了非释义成分
+381,audiovisuals,2679,meaning,低,释义含助记/标注,[pl.]视听教具,内容可用，但混入了非释义成分
+381,machinery,2683,meaning,低,释义含助记/标注,"[总称]机器,机械",内容可用，但混入了非释义成分
+382,renaissance,2708,meaning,低,释义含助记/标注,[R-]文艺复兴(时期),内容可用，但混入了非释义成分
+382,memoir,2731,meaning,低,释义含助记/标注,"[pl.]自传,回忆录",内容可用，但混入了非释义成分
+386,sidewalk,3032,meaning,低,释义含助记/标注,[pl.]人行道,内容可用，但混入了非释义成分
+391,majesty,3288,meaning,低,释义含助记/标注,"[M-]陛下;宏伟,庄严",内容可用，但混入了非释义成分
+403,forefather,4009,meaning,低,释义含助记/标注,"[pl.]祖先,祖宗",内容可用，但混入了非释义成分
+405,intestine,4078,meaning,低,释义含助记/标注,[pl.]肠,内容可用，但混入了非释义成分
+405,whisker,4089,meaning,低,释义含助记/标注,[pl.]连鬓胡子,内容可用，但混入了非释义成分
+209,abandon,1350,word,高,原页不存在（AI 图像核对）,原页只有 siren 与上一页 plug 的收尾；abandon 不在本页，也不在 p207/p208/p210,人工复核后删除，不要直接覆盖
+88,slash,575,meaning,中,释义不完整（仅首义）,原页 ①砍 ②大幅削减 ③斜线号；OCR 仅“砍”，且缺 n. 词性,人工补录完整义项
+135,tune,865,meaning,中,缺 vt. 义项与词性,原页 n. 曲子；vt. ①调音 ②调整,人工补录
+308,yawn,2030,meaning,低,缺 n. 义项,原页 vi. 打呵欠；n. 呵欠,人工补录
+50,conflict,309,pos,低,词性不完整,原页 n. 冲突/战争；vi. 抵触,人工补录
+135,tone,864,pos,低,词性不完整,原页 n. ①语气②音调③风格④色调；vt. 增强,人工补录
