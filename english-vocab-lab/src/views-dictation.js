@@ -267,6 +267,11 @@ async function buildDictItems(o) {
     if (o.source !== 'all') { toast('所选范围没有可用词条，请更换范围或先添加单词。', 'warn', 4000); return []; }
     words = STATE.words.slice();
   }
+  /* 认知层开关对“全部 / 分类 / 收藏 / 错词”等范围生效；
+     “指定单词”（custom）是用户显式挑选，不在这里拦截。教材范围由 studyEntries 处理。 */
+  if (o.source !== 'textbook' && o.source !== 'custom' && !SETTINGS.includeCognitive) {
+    words = words.filter(w => !isCognitiveWord(w));
+  }
   if (o.source !== 'textbook' && o.shuffle) words = shuffle(words);
   if (o.source === 'textbook' && o.tbOrder === 'random') words = shuffle(words);
   words = words.slice(0, o.count);

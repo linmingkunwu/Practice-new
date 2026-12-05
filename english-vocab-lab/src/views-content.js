@@ -412,7 +412,8 @@ VIEWS.sentences = {
   title: '例句学习',
   render() {
     const all = [];
-    STATE.words.forEach(w => (w.examples || []).forEach((ex, i) => all.push({ w, ex, i })));
+    /* 与首页/单词学习一致：默认不含认知词；设置里开启后恢复全量 */
+    visibleWords().forEach(w => (w.examples || []).forEach((ex, i) => all.push({ w, ex, i })));
     const q = SENT_FILTER.q.trim().toLowerCase();
     const list = all.filter(x => !q || (x.ex.en + x.ex.zh + x.w.word).toLowerCase().includes(q));
     return `
@@ -485,7 +486,7 @@ function openCloze(w, exIdx) {
 
 function openSentenceDictation(fixedEx) {
   const pool = fixedEx ? [{ w: STATE.words.find(w => (w.examples || []).includes(fixedEx)), ex: fixedEx }]
-    : sample(STATE.words.flatMap(w => (w.examples || []).map(ex => ({ w, ex }))), 5);
+    : sample(visibleWords().flatMap(w => (w.examples || []).map(ex => ({ w, ex }))), 5);
   const items = pool.filter(x => x.w).map(x => ({ w: x.w, ex: x.ex }));
   if (!items.length) return;
   let idx = 0, score = 0, checking = false;

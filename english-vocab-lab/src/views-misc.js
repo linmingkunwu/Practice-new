@@ -37,7 +37,8 @@ VIEWS.analytics = {
   render() {
     const t = SRS.todayCorrect();
     const counts = statusCounts();
-    const learned = STATE.words.filter(w => (w.status || 'new') !== 'new').length;
+    const learned = visibleWords().filter(w => (w.status || 'new') !== 'new').length;
+    const hiddenCog = STATE.words.length - visibleWords().length;
     const totalSessions = STATE.sessions.length;
     const dictations = STATE.sessions.filter(s => s.kind === 'dictation').length;
     const minutes = studyMinutes();
@@ -48,7 +49,7 @@ VIEWS.analytics = {
       days.push({ label: key.slice(5), value: ss.reduce((n, s) => n + (s.count || 0), 0) });
     }
     const catStats = allCategories().map(c => {
-      const ws = STATE.words.filter(w => (w.category || []).includes(c));
+      const ws = visibleWords().filter(w => (w.category || []).includes(c));
       const done = ws.filter(w => ['basic', 'mastered'].includes(w.status)).length;
       return { name: c, total: ws.length, done, pct: ws.length ? done / ws.length : 0 };
     }).filter(x => x.total).sort((a, b) => b.total - a.total);
@@ -78,7 +79,7 @@ VIEWS.analytics = {
     return `
     ${pageHead('学习统计', '数据来自本机 IndexedDB 中的真实答题记录。刷新、重启浏览器都不会丢失。', `<button class="btn" id="an-export">${icon('download')} 导出数据</button>`)}
     <div class="grid g4" style="margin-bottom:16px">
-      ${statCard('累计学习单词', learned, `词库共 ${STATE.words.length} 个`, { icon: 'bookOpen' })}
+      ${statCard('累计学习单词', learned, `词库共 ${visibleWords().length} 个${hiddenCog ? ` · 认知词 ${hiddenCog} 未计入` : ''}`, { icon: 'bookOpen' })}
       ${statCard('今日学习', t.total, `目标 ${goal} 个 · ${pct(Math.min(1, t.total / goal))}`, { icon: 'target', accent: true })}
       ${statCard('今日正确率', t.total ? pct(t.rate) : '—', `${t.correct} / ${t.total} 题`, { icon: 'check' })}
       ${statCard('连续学习', computeStreak() + ' 天', `累计 ${minutes} 分钟`, { icon: 'flame' })}
@@ -92,7 +93,7 @@ VIEWS.analytics = {
         <h3>掌握状态分布</h3>
         <div class="row" style="gap:18px;margin-top:14px;align-items:center">
           <div style="width:120px;height:120px;border-radius:50%;background:${donutStyle(statusParts)};position:relative;flex:0 0 120px">
-            <div style="position:absolute;inset:18px;border-radius:50%;background:var(--surface);display:grid;place-items:center;text-align:center"><div><div style="font-size:20px;font-weight:720">${STATE.words.length}</div><div class="tiny muted">词条</div></div></div>
+            <div style="position:absolute;inset:18px;border-radius:50%;background:var(--surface);display:grid;place-items:center;text-align:center"><div><div style="font-size:20px;font-weight:720">${visibleWords().length}</div><div class="tiny muted">词条</div></div></div>
           </div>
           <div style="flex:1;min-width:0">
             ${statusParts.map(p => `<div class="row" style="gap:7px;padding:3px 0;font-size:12px"><i style="width:8px;height:8px;border-radius:3px;background:${p.color};display:inline-block"></i><span style="flex:1">${p.label}</span><b>${p.value}</b></div>`).join('')}
