@@ -14,7 +14,7 @@ const DICT_MODES = [
 const DICT_DEFAULT = {
   mode: 'en', source: 'all', category: '四级词汇', count: 10, accent: 'us',
   rate: 0.8, repeat: 1, autoNext: true, hint: false, shuffle: true, seconds: 120, includeCognitive: false,
-  textbookId: '', tbPart: '', tbLessonIds: [], tbLessonFrom: '', tbLessonTo: '', tbOrder: 'random', tbMistakeWordIds: [], tbLevel: ''
+  textbookId: '', tbPart: '', tbLessonIds: [], tbLessonFrom: '', tbLessonTo: '', tbLessonHalf: 'all', tbOrder: 'random', tbMistakeWordIds: [], tbLevel: ''
 };
 
 function dictOptions() {
@@ -138,11 +138,16 @@ function renderDictSetup() {
               <div class="field"><label>Part 范围</label><select class="select" id="dict-tb-part"><option value="">全部 Part</option>${tb ? TB.parts(tb).map(p => `<option value="${p.id}" ${o.tbPart === p.id ? 'selected' : ''}>${esc(p.title)}</option>`).join('') : ''}</select></div>
               <div class="field"><label>起始 Lesson</label><select class="select" id="dict-tb-from"><option value="">第一个 Lesson</option>${lessons.map(l => `<option value="${l.id}" ${o.tbLessonFrom === l.id ? 'selected' : ''}>${esc(l.title)}</option>`).join('')}</select></div>
               <div class="field"><label>结束 Lesson</label><select class="select" id="dict-tb-to"><option value="">最后一个 Lesson</option>${lessons.map(l => `<option value="${l.id}" ${o.tbLessonTo === l.id ? 'selected' : ''}>${esc(l.title)}</option>`).join('')}</select></div>
+              <div class="field"><label>每课分段</label><select class="select" id="dict-tb-half">
+                <option value="all" ${o.tbLessonHalf !== 'first' && o.tbLessonHalf !== 'second' ? 'selected' : ''}>整课</option>
+                <option value="first" ${o.tbLessonHalf === 'first' ? 'selected' : ''}>前半</option>
+                <option value="second" ${o.tbLessonHalf === 'second' ? 'selected' : ''}>后半</option>
+              </select></div>
               <div class="field"><label>顺序</label><select class="select" id="dict-tb-order"><option value="original" ${o.tbOrder === 'original' ? 'selected' : ''}>原书顺序</option><option value="random" ${o.tbOrder !== 'original' ? 'selected' : ''}>随机抽取</option></select></div>
               <div class="field"><label>词汇等级</label><select class="select" id="dict-tb-level"><option value="">全部等级</option>${tb ? TB.levels(tb).map(lv => `<option value="${esc(lv)}" ${o.tbLevel === lv ? 'selected' : ''}>${esc(lv)}</option>`).join('') : ''}</select></div>
               <div class="field"><label>认知词表</label><label class="check"><input type="checkbox" id="dict-tb-cognitive" ${o.includeCognitive ? 'checked' : ''}><span>包含 Part IV 认知词汇</span></label></div>
             </div>
-            <div class="hint" style="margin-top:7px">${esc(tb.title)} · 已确认词条 ${(tb.stats?.confirmed || 0)} 个。随机模式不会改写原书顺序。</div>`;
+            <div class="hint" style="margin-top:7px">${esc(tb.title)} · 已确认词条 ${(tb.stats?.confirmed || 0)} 个。一课词量多时，把“每课分段”设为前半或后半，各练一半。随机模式不会改写原书顺序。</div>`;
           })() : `<div class="explain">还没有教材。请先到 <a href="#/textbooks">教材中心</a> 导入并校对词条。</div>`}
         </div>
         <div class="row wrap" style="margin-top:14px;gap:18px">
@@ -191,6 +196,7 @@ function mountDictSetup() {
   $('#dict-tb-part')?.addEventListener('change', e => upd({ tbPart: e.target.value, tbLessonIds: [] }));
   $('#dict-tb-from')?.addEventListener('change', e => upd({ tbLessonFrom: e.target.value, tbLessonIds: [] }));
   $('#dict-tb-to')?.addEventListener('change', e => upd({ tbLessonTo: e.target.value, tbLessonIds: [] }));
+  $('#dict-tb-half')?.addEventListener('change', e => upd({ tbLessonHalf: e.target.value }));
   $('#dict-tb-order')?.addEventListener('change', e => upd({ tbOrder: e.target.value }));
   $('#dict-tb-level')?.addEventListener('change', e => upd({ tbLevel: e.target.value }));
   $('#dict-tb-cognitive')?.addEventListener('change', e => upd({ includeCognitive: e.target.checked }));
@@ -230,7 +236,8 @@ async function buildDictItems(o) {
       if (a > b) [a, b] = [b, a];
       lessonIds = all.slice(a, b + 1).map(l => l.id);
     }
-    let entries = await TB.studyEntries(tbBook.id, { partId: o.tbPart, lessonIds, level: o.tbLevel, includeCognitive: !!o.includeCognitive, mode: o.tbOrder === 'random' ? 'random' : 'original' });
+    const lessonHalf = o.tbLessonHalf === 'first' || o.tbLessonHalf === 'second' ? o.tbLessonHalf : '';
+    let entries = await TB.studyEntries(tbBook.id, { partId: o.tbPart, lessonIds, level: o.tbLevel, includeCognitive: !!o.includeCognitive, lessonHalf, mode: o.tbOrder === 'random' ? 'random' : 'original' });
     if (Array.isArray(o.tbMistakeWordIds) && o.tbMistakeWordIds.length) {
       const allow = new Set(o.tbMistakeWordIds);
       entries = entries.filter(e => allow.has(e.masterWordId));
@@ -593,7 +600,7 @@ function renderDictResult() {
 /* ============================================================
    纸笔试卷生成
    ============================================================ */
-let PAPER_OPTS = { title: '英语听写练习', count: 20, source: 'all', category: '四级词汇', type: 'zh', perPage: 10, showNumber: true, blanks: true, includeAnswerSheet: true, textbookId: '', tbPart: '', tbLessonIds: [], tbLessonFrom: '', tbLessonTo: '', tbOrder: 'original', tbLevel: '' };
+let PAPER_OPTS = { title: '英语听写练习', count: 20, source: 'all', category: '四级词汇', type: 'zh', perPage: 10, showNumber: true, blanks: true, includeAnswerSheet: true, textbookId: '', tbPart: '', tbLessonIds: [], tbLessonFrom: '', tbLessonTo: '', tbLessonHalf: 'all', tbOrder: 'original', tbLevel: '' };
 
 VIEWS.paper = {
   title: '纸笔试卷',
@@ -623,6 +630,11 @@ VIEWS.paper = {
                 <div class="field"><label>Part</label><select class="select" id="pp-tb-part"><option value="">全部 Part</option>${tb ? TB.parts(tb).map(p => `<option value="${p.id}" ${PAPER_OPTS.tbPart === p.id ? 'selected' : ''}>${esc(p.title)}</option>`).join('') : ''}</select></div>
                 <div class="field"><label>起始 Lesson</label><select class="select" id="pp-tb-from"><option value="">第一个</option>${lessons.map(l => `<option value="${l.id}" ${PAPER_OPTS.tbLessonFrom === l.id ? 'selected' : ''}>${esc(l.title)}</option>`).join('')}</select></div>
                 <div class="field"><label>结束 Lesson</label><select class="select" id="pp-tb-to"><option value="">最后一个</option>${lessons.map(l => `<option value="${l.id}" ${PAPER_OPTS.tbLessonTo === l.id ? 'selected' : ''}>${esc(l.title)}</option>`).join('')}</select></div>
+                <div class="field"><label>每课分段</label><select class="select" id="pp-tb-half">
+                  <option value="all" ${PAPER_OPTS.tbLessonHalf !== 'first' && PAPER_OPTS.tbLessonHalf !== 'second' ? 'selected' : ''}>整课</option>
+                  <option value="first" ${PAPER_OPTS.tbLessonHalf === 'first' ? 'selected' : ''}>前半</option>
+                  <option value="second" ${PAPER_OPTS.tbLessonHalf === 'second' ? 'selected' : ''}>后半</option>
+                </select></div>
                 <div class="field"><label>顺序</label><select class="select" id="pp-tb-order"><option value="original" ${PAPER_OPTS.tbOrder === 'original' ? 'selected' : ''}>原书顺序</option><option value="random" ${PAPER_OPTS.tbOrder === 'random' ? 'selected' : ''}>随机抽取</option></select></div>
                 <div class="field"><label>词汇等级</label><select class="select" id="pp-tb-level"><option value="">全部等级</option>${tb ? TB.levels(tb).map(lv => `<option value="${esc(lv)}" ${PAPER_OPTS.tbLevel === lv ? 'selected' : ''}>${esc(lv)}</option>`).join('') : ''}</select></div>
               </div><div class="hint" style="margin-top:6px">每道题会保存 bookId、lessonId、wordId 与题号，批改时按任务 ID 匹配。</div>`;
@@ -672,6 +684,7 @@ VIEWS.paper = {
     $('#pp-tb-order')?.addEventListener('change', e => { PAPER_OPTS.tbOrder = e.target.value; });
     $('#pp-tb-level')?.addEventListener('change', e => { PAPER_OPTS.tbLevel = e.target.value; });
     $('#pp-tb-to')?.addEventListener('change', e => { PAPER_OPTS.tbLessonTo = e.target.value; PAPER_OPTS.tbLessonIds = []; });
+    $('#pp-tb-half')?.addEventListener('change', e => { PAPER_OPTS.tbLessonHalf = e.target.value; });
     [['#pp-num', 'showNumber'], ['#pp-blanks', 'blanks'], ['#pp-ans', 'includeAnswerSheet']].forEach(([sel, k]) => {
       const el = $(sel); if (el) el.addEventListener('change', () => { PAPER_OPTS[k] = el.checked; });
     });
@@ -709,7 +722,8 @@ async function generatePaper(opts) {
       if (a < 0) a = 0; if (b < 0) b = all.length - 1; if (a > b) [a, b] = [b, a];
       lessonIds = all.slice(a, b + 1).map(l => l.id);
     }
-    tbEntries = await TB.studyEntries(tbBook.id, { partId: opts.tbPart, lessonIds, level: opts.tbLevel, mode: opts.tbOrder === 'random' ? 'random' : 'original' });
+    const lessonHalf = opts.tbLessonHalf === 'first' || opts.tbLessonHalf === 'second' ? opts.tbLessonHalf : '';
+    tbEntries = await TB.studyEntries(tbBook.id, { partId: opts.tbPart, lessonIds, level: opts.tbLevel, lessonHalf, mode: opts.tbOrder === 'random' ? 'random' : 'original' });
     if (!tbEntries.length) { toast('教材范围没有已确认词条，请先完成校对', 'warn', 4000); return; }
     pool = tbEntries.map(e => wordById(e.masterWordId)).filter(Boolean);
   } else {

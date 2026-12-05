@@ -321,6 +321,23 @@ const TB = {
     entries.sort((a, b) => (a.pageNo - b.pageNo) || (a.order - b.order));
     const seen = new Set();
     entries = entries.filter(e => { if (seen.has(e.masterWordId)) return false; seen.add(e.masterWordId); return true; });
+    /* 听写分段：按每课内部的页序对半切，前半 / 后半各一半。
+       先切分再随机，保证“前半”永远是书上靠前的那一半，不会因随机漏词或重词。 */
+    if (opts.lessonHalf === 'first' || opts.lessonHalf === 'second') {
+      const byLesson = new Map();
+      for (const e of entries) {
+        const k = e.lessonId || '';
+        if (!byLesson.has(k)) byLesson.set(k, []);
+        byLesson.get(k).push(e);
+      }
+      const half = [];
+      for (const list of byLesson.values()) {
+        list.sort((a, b) => (a.pageNo - b.pageNo) || ((a.order || 0) - (b.order || 0)));
+        const mid = Math.ceil(list.length / 2);
+        half.push(...(opts.lessonHalf === 'first' ? list.slice(0, mid) : list.slice(mid)));
+      }
+      entries = half.sort((a, b) => (a.pageNo - b.pageNo) || ((a.order || 0) - (b.order || 0)));
+    }
     if (opts.mode === 'random') entries = shuffle(entries);
     return entries;
   },
@@ -328,8 +345,9 @@ const TB = {
     if (opts.partId) { const p = (book.toc || []).find(x => x.id === opts.partId); return p ? p.title : '指定 Part'; }
     if (Array.isArray(opts.lessonIds) && opts.lessonIds.length) {
       const ls = this.lessons(book).filter(l => opts.lessonIds.includes(l.id));
-      if (ls.length === 1) return ls[0].title;
-      return `${ls[0]?.title || ''} — ${ls[ls.length - 1]?.title || ''}`;
+      const suffix = opts.lessonHalf === 'first' ? '（前半）' : opts.lessonHalf === 'second' ? '（后半）' : '';
+      if (ls.length === 1) return ls[0].title + suffix;
+      return `${ls[0]?.title || ''} — ${ls[ls.length - 1]?.title || ''}${suffix}`;
     }
     return '全书';
   },
