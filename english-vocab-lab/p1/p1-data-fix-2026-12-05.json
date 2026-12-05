@@ -1,0 +1,46 @@
+{
+ "at": "2026-12-05T07:23:32.165Z",
+ "tag": "fix-mxa360pn",
+ "before": {
+  "entries": 4427,
+  "words": 4425
+ },
+ "marked": 4417,
+ "userMarked": 0,
+ "deleted": [
+  {
+   "id": "book-mwtdff39-e3b5:e:270:3:8nr",
+   "pageNo": 270,
+   "word": "vi",
+   "pos": "vi.",
+   "meaning": "行骗，作弊",
+   "master": "word-mwxksnt4-ez64x"
+  },
+  {
+   "id": "book-mwtdff39-e3b5:e:407:16:k6s",
+   "pageNo": 407,
+   "word": "vt.",
+   "pos": "vt.",
+   "meaning": "使凹进",
+   "master": "word-mwxlnncn-9bcsz"
+  }
+ ],
+ "issuesAdded": 97,
+ "issueRows": 97,
+ "skippedRows": [
+  {
+   "page": 270,
+   "word": "vi",
+   "why": "词条不存在"
+  }
+ ],
+ "after": {
+  "entries": 4425,
+  "words": 4423,
+  "confirmed": 4425,
+  "withIssues": 86,
+  "issueCount": 97,
+  "bulkMarked": 4415,
+  "userMarked": 10
+ }
+}

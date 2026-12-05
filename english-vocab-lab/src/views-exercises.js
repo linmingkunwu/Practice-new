@@ -76,7 +76,12 @@ function exChoiceOptions(correct, pool, n = 3) {
 function buildExItems(mode, count) {
   const words = shuffle(visibleWords());
   if (mode === 'synonym') {
-    const pool = shuffle(STATE.groups.flatMap(g => (g.exercises || []).map((ex, i) => ({ g, ex, i }))));
+    /* 辨析也遵循认知词开关：默认排除含认知词的组，开启后恢复全部 */
+    const cog = new Set((STATE.words || []).filter(w => w.vocabularyLayer === 'cognitive')
+      .map(w => String(w.word || '').toLowerCase().replace(/[^a-z]/g, '')));
+    const groups = SETTINGS.includeCognitive ? STATE.groups
+      : STATE.groups.filter(g => !(g.members || []).some(m => cog.has(String(m.word || '').toLowerCase().replace(/[^a-z]/g, ''))));
+    const pool = shuffle(groups.flatMap(g => (g.exercises || []).map((ex, i) => ({ g, ex, i }))));
     return pool.slice(0, count).map(({ g, ex, i }) => {
       if (ex.type === 'swap') {
         return {

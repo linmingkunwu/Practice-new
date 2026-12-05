@@ -42,7 +42,8 @@ function tbPageStatus(p) {
 }
 
 function tbEntryStatus(e) {
-  if (e.confirmed) return ['ok', '已确认'];
+  /* 批量导入直接置 confirmed，不能与人工核对混为一谈 */
+  if (e.confirmed) return e.confirmedBy === 'bulk_import' ? ['warn', '批量导入'] : ['ok', '已确认'];
   if (e.confidence < 0.8 || e.needsReview) return ['warn', '低置信度'];
   return ['muted', '待确认'];
 }
@@ -328,7 +329,7 @@ function tbRenderOverview(book, cache) {
   return `
   <div class="grid g4" style="margin-bottom:16px">
     ${statCard('页面', s.pages || 0, `可信文字层 ${s.textPages || 0} 页${s.garbledPages ? ` · 不可信 ${s.garbledPages} 页` : ''} · ${s.ocrDone || 0} 已处理 · ${s.failed || 0} 失败 · ${s.pending || 0} 待识别`, { icon: 'file' })}
-    ${statCard('词条', s.entries || 0, `已确认 ${s.confirmed || 0} · 待确认 ${s.pendingEntries || 0}`, { icon: 'library' })}
+    ${statCard('词条', s.entries || 0, `已确认 ${s.confirmed || 0}${cache.entries.filter(e => e.confirmedBy === 'bulk_import').length ? `（批量导入 ${cache.entries.filter(e => e.confirmedBy === 'bulk_import').length}）` : ''} · 待确认 ${s.pendingEntries || 0}`, { icon: 'library' })}
     ${statCard('低置信度', s.lowConfidence || 0, '需人工核对', { icon: 'alert' })}
     ${statCard('重复词', s.duplicateWords || 0, '同书重复，已保留全部位置', { icon: 'copy' })}
   </div>
