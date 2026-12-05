@@ -1,0 +1,166 @@
+{
+  "groups": [
+    {
+      "title": "confidentially / confidently",
+      "core": "形近副词：confidentially 表示“机密地、私下地”，confidently 表示“自信地、有把握地”。",
+      "note": "看词根：confidential（机密的）→ confidentially；confident（自信的）→ confidently。",
+      "members": [
+        { "word": "confidentially", "core": "机密地；私下地", "focus": "强调信息保密", "context": "speak confidentially" },
+        { "word": "confidently", "core": "自信地；有把握地", "focus": "强调把握和信心", "context": "answer confidently" }
+      ]
+    },
+    {
+      "title": "space / expanse / stretch / land",
+      "core": "都涉及“空间/地方”：space 中性空间；expanse 广阔区域；stretch 线性延伸的一段；land 土地。",
+      "note": "抽象空间用 space；一片广袤区域用 expanse；一段路程/水面用 stretch；地产、土地用 land。",
+      "members": [
+        { "word": "space", "core": "空间（中性）", "focus": "泛指空间或空地", "context": "open space / parking space" },
+        { "word": "expanse", "core": "广阔区域", "focus": "大片延展的区域", "context": "a vast expanse of water" },
+        { "word": "stretch", "core": "一段（线性延伸）", "focus": "连续的一段路程/时间", "context": "a stretch of road" },
+        { "word": "land", "core": "土地", "focus": "可拥有、使用的土地", "context": "farmland / building land" }
+      ]
+    },
+    {
+      "title": "refresh / restore / renovate / renew",
+      "core": "refresh 刷新（人、记忆、页面）；restore 恢复到原有状态；renovate 翻新改造；renew 续期、重新开始。",
+      "note": "恢复健康/秩序用 restore；建筑翻新用 renovate；合同续期用 renew；刷新页面/精神用 refresh。",
+      "members": [
+        { "word": "refresh", "core": "刷新；使恢复精神", "focus": "让人或页面重新有活力", "context": "refresh the page / refresh oneself" },
+        { "word": "restore", "core": "恢复；修复", "focus": "回到原有状态", "context": "restore order / restore health" },
+        { "word": "renovate", "core": "翻新；现代化改造", "focus": "更新升级、功能提升", "context": "renovate a building" },
+        { "word": "renew", "core": "续期；重新开始", "focus": "时间、状态延续", "context": "renew a contract" }
+      ]
+    },
+    {
+      "title": "dismiss / discharge / expel",
+      "core": "都含“让人离开”：dismiss 上级解雇/驳回；discharge 程序性释放/退伍；expel 开除、驱逐（惩罚性）。",
+      "note": "dismiss 带上级权威；discharge 偏中性程序；expel 语气最重，带惩罚。",
+      "members": [
+        { "word": "dismiss", "core": "解雇；解散；驳回", "focus": "上级权威，正式强制", "context": "dismiss an employee / dismiss a case" },
+        { "word": "discharge", "core": "解雇；退伍；释放", "focus": "机构/法律程序，中性", "context": "discharge a patient / discharge from the army" },
+        { "word": "expel", "core": "开除；驱逐", "focus": "组织/国家层面，严厉惩罚", "context": "expel a student / expel a diplomat" }
+      ]
+    },
+    {
+      "title": "abandon / quit / resign / surrender",
+      "core": "abandon 主动绝望地抛弃；quit 口语退出/停止；resign 正式辞职/顺从；surrender 被动投降。",
+      "note": "抛弃人或计划用 abandon；戒烟/辞活用 quit；辞去职位用 resign；向对手屈服用 surrender。",
+      "members": [
+        { "word": "abandon", "core": "抛弃；放弃", "focus": "主动、绝望、彻底", "context": "abandon a plan / abandon a child" },
+        { "word": "quit", "core": "退出；停止", "focus": "主动，常因不满，口语", "context": "quit smoking / quit a job" },
+        { "word": "resign", "core": "辞职；顺从", "focus": "正式递辞呈，或无奈接受", "context": "resign from a post" },
+        { "word": "surrender", "core": "投降；屈服", "focus": "被动，失败与屈辱", "context": "surrender to the enemy" }
+      ]
+    },
+    {
+      "title": "discontinue / suspend / halt / cease / stop",
+      "core": "都表示“停止”：discontinue 永久停产；suspend 临时中止；halt 突然叫停；cease 正式停止；stop 通用。",
+      "note": "产品停产用 discontinue；账户/职务暂停用 suspend；交通/进程突然停下用 halt；法律/正式声明用 cease。",
+      "members": [
+        { "word": "discontinue", "core": "终止；停产", "focus": "渐进但永久，正式", "context": "discontinue a product" },
+        { "word": "suspend", "core": "暂停；中止", "focus": "较突然、临时、正式", "context": "suspend a service" },
+        { "word": "halt", "core": "叫停；止步", "focus": "突然停下，可长可短", "context": "halt the traffic" },
+        { "word": "cease", "core": "停止", "focus": "正式，法律或声明", "context": "cease fire" },
+        { "word": "stop", "core": "停止", "focus": "通用，口语，不够精确", "context": "stop doing sth." }
+      ]
+    },
+    {
+      "title": "confine / disperse / dispel / repel",
+      "core": "形近动词：confine 限制在范围内；disperse 驱散、散开；dispel 消除（疑虑、谣言）；repel 击退、排斥。",
+      "note": "限制活动范围用 confine；人群散开用 disperse；消除疑虑用 dispel；击退敌人/排斥水用 repel。",
+      "members": [
+        { "word": "confine", "core": "限制；禁闭", "focus": "把…限制在范围内", "context": "confine sb. to a room" },
+        { "word": "disperse", "core": "驱散；散开", "focus": "人群、烟雾向四周散开", "context": "disperse the crowd" },
+        { "word": "dispel", "core": "消除；驱散", "focus": "消除疑虑、谣言、恐惧", "context": "dispel doubts" },
+        { "word": "repel", "core": "击退；排斥", "focus": "击退进攻，或物理排斥", "context": "repel an attack / repel water" }
+      ]
+    },
+    {
+      "title": "everlasting / eternal / perpetual / ageless / timeless",
+      "core": "everlasting 绵延不绝；eternal 无始无终（宗教/哲学）；perpetual 持续不断（可带贬义）；ageless 不老的；timeless 超越时代的。",
+      "note": "永恒的神/真理用 eternal；没完没了的抱怨用 perpetual；经典之美用 timeless；容颜不老用 ageless。",
+      "members": [
+        { "word": "everlasting", "core": "绵延不绝的", "focus": "时间维度上持续，文学语境", "context": "everlasting love" },
+        { "word": "eternal", "core": "永恒的", "focus": "无始无终，宗教/哲学", "context": "eternal life" },
+        { "word": "perpetual", "core": "持续不断的", "focus": "不间断、反复发生，可贬义", "context": "perpetual complaints" },
+        { "word": "ageless", "core": "不老的；青春常驻的", "focus": "外貌或气质不受年龄影响", "context": "an ageless beauty" },
+        { "word": "timeless", "core": "超越时代的", "focus": "经典美学，不受时间影响", "context": "a timeless classic" }
+      ]
+    },
+    {
+      "title": "comparable / comparative",
+      "core": "comparable 表示“可比较的、相当的”；comparative 表示“比较的、相对的”。",
+      "note": "A is comparable to B（水平相当）；a comparative study（比较研究）；comparatively 表示“相对而言”。",
+      "members": [
+        { "word": "comparable", "core": "可比较的；相当的", "focus": "与…水平相当，有共同特征", "context": "comparable to/with" },
+        { "word": "comparative", "core": "比较的；相对的", "focus": "通过比较得出结论，抽象/正式", "context": "a comparative study" }
+      ]
+    },
+    {
+      "title": "division / separate / distinguish / discriminate",
+      "core": "division 强调分成多个部分的结果；separate 强调使原本在一起的人或物分开；distinguish 强调辨认差异；discriminate 指辨别细微差别，也可指歧视。",
+      "note": "名词“划分/部门”用 division；动词“分开”用 separate；日常“区分”用 distinguish；正式或带歧视含义用 discriminate。",
+      "members": [
+        { "word": "division", "core": "划分；部门", "focus": "整体被分成部分的结果", "context": "the division of labor" },
+        { "word": "separate", "core": "分开；单独的", "focus": "使原本在一起的不在一起", "context": "separate A from B" },
+        { "word": "distinguish", "core": "区分；辨别", "focus": "靠感官或智力辨认不同，常用", "context": "distinguish right from wrong" },
+        { "word": "discriminate", "core": "区别；歧视", "focus": "辨别细微差别；贬义指歧视", "context": "discriminate between A and B" }
+      ]
+    },
+    {
+      "title": "aware / conscious / self-aware / self-conscious",
+      "core": "aware 强调察觉外界信息；conscious 强调清醒、有意；self-aware 是有自知之明；self-conscious 是对自身感到不安。",
+      "note": "be aware of 是“知道/意识到”；be conscious of 更强调清醒和刻意；self-conscious 常指怕别人注意自己。",
+      "members": [
+        { "word": "aware", "core": "意识到的；知道的", "focus": "获取信息、注意到外界", "context": "be aware of" },
+        { "word": "conscious", "core": "有意识的；清醒的", "focus": "内心关注、刻意、清醒", "context": "be conscious of" },
+        { "word": "self-aware", "core": "有自知之明的", "focus": "了解自身特点", "context": "a self-aware person" },
+        { "word": "self-conscious", "core": "对自身感到不安的", "focus": "怕被注意、难为情", "context": "feel self-conscious" }
+      ]
+    },
+    {
+      "title": "annoy / irritate / offend / upset / resent",
+      "core": "负面情绪的来源和强度不同：annoy 轻微烦躁；irritate 被激怒；offend 被冒犯；upset 伤心失望；resent 长期怨恨。",
+      "note": "小事反复打扰用 annoy；生理或反复刺激用 irritate；言行不尊重用 offend；坏消息用 upset；不公对待用 resent。",
+      "members": [
+        { "word": "annoy", "core": "使烦恼；打扰", "focus": "小打扰、小烦恼，持续短", "context": "It annoys me that..." },
+        { "word": "irritate", "core": "激怒；刺激", "focus": "反复刺激、生理刺激", "context": "irritate the skin" },
+        { "word": "offend", "core": "冒犯；使不快", "focus": "不尊重、伤害言行", "context": "offend sb." },
+        { "word": "upset", "core": "使心烦；使失望", "focus": "坏消息、人际伤害", "context": "be upset about" },
+        { "word": "resent", "core": "怨恨；不满", "focus": "不公、被亏待，长期", "context": "resent doing sth." }
+      ]
+    },
+    {
+      "title": "generous / plentiful / abundant / sufficient / adequate",
+      "core": "generous 慷慨、量大；plentiful 充足不匮乏；abundant 极其丰富；sufficient 刚好够；adequate 刚够合格，常含不满。",
+      "note": "形容人慷慨或份量大用 generous；自然资源丰富用 abundant；数量足够用 sufficient；勉强够用用 adequate。",
+      "members": [
+        { "word": "generous", "core": "慷慨的；大量的", "focus": "赞美、感恩，主观", "context": "a generous portion" },
+        { "word": "plentiful", "core": "充足的；大量的", "focus": "令人安心、不匮乏", "context": "plentiful supplies" },
+        { "word": "abundant", "core": "丰富的；极充裕的", "focus": "多到溢出，令人惊叹", "context": "abundant resources" },
+        { "word": "sufficient", "core": "足够的", "focus": "刚好满足，中性达标", "context": "sufficient evidence" },
+        { "word": "adequate", "core": "刚够的；合格的", "focus": "勉强接受，常带不满", "context": "adequate for" }
+      ]
+    },
+    {
+      "title": "handy / convenient",
+      "core": "handy 强调“在手边、近便、好用”；convenient 强调“省事、不麻烦”。",
+      "note": "工具随手可用用 handy；时间地点安排方便用 convenient。",
+      "members": [
+        { "word": "handy", "core": "手边的；方便的", "focus": "距离近、随手可用", "context": "keep sth. handy" },
+        { "word": "convenient", "core": "方便的；省事的", "focus": "安排省事、不麻烦", "context": "a convenient time" }
+      ]
+    },
+    {
+      "title": "aftermath / outcome / consequence / result",
+      "core": "aftermath 指灾难后的余波；outcome 是中性的最终结局；consequence 是行为导致的、常带负面的后果；result 是原因直接导致的结果。",
+      "note": "战争/灾难之后用 aftermath；会议/谈判的结局用 outcome；坏行为的后果用 consequence；实验/努力的结果用 result。",
+      "members": [
+        { "word": "aftermath", "core": "（灾难后的）余波", "focus": "沉重、负面", "context": "in the aftermath of the war" },
+        { "word": "outcome", "core": "结果；结局", "focus": "完全中性", "context": "the outcome of the meeting" },
+        { "word": "consequence", "core": "后果", "focus": "行为导致，常负面", "context": "face the consequences" },
+        { "word": "result", "core": "结果", "focus": "原因直接导致，中性", "context": "as a result" }
+      ]
+    }
+  ]
+}
