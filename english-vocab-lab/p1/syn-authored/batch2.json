@@ -1,0 +1,219 @@
+[
+  {"id":63,"t":"eminent / brilliant","c":"都指“出众”，eminent 是地位声望卓著，brilliant 是才华耀眼。","n":"形容学者、科学家、医生用 eminent；形容才华、头脑、表现用 brilliant。","m":[
+    {"w":"eminent","c":"卓越的、著名的","f":"地位高、业内公认"},
+    {"w":"brilliant","c":"才华横溢的；明亮的","f":"聪明出众，也可指光线"}
+  ]},
+  {"id":64,"t":"proficient / skilled","c":"都表“熟练”，proficient 是“达到精通”，skilled 是“受过训练、有技术”。","n":"proficient 常接 in/at，强调水平；skilled 常修饰工人、工种，强调技能资格。","m":[
+    {"w":"proficient","c":"精通的、熟练的","f":"水平达到精通"},
+    {"w":"skilled","c":"熟练的、有技能的","f":"受过训练、能胜任技术工作"}
+  ]},
+  {"id":65,"t":"disgrace / stigma","c":"都指“耻辱”，disgrace 是丢脸的状态或事，stigma 是社会贴上的污名。","n":"说某人使家族蒙羞用 disgrace；说某种身份、疾病被污名化用 stigma。","m":[
+    {"w":"disgrace","c":"耻辱、丢脸","f":"因行为失当而失体面"},
+    {"w":"stigma","c":"污名、耻辱标记","f":"社会偏见附着的标签"}
+  ]},
+  {"id":67,"t":"intensify / reinforce / amplify","c":"三个都表“加强”，intensify 加强程度，reinforce 加固结构或论点，amplify 放大声音与效果。","n":"矛盾、感受变强用 intensify；加固墙体、巩固观点用 reinforce；放大声音、影响用 amplify。","m":[
+    {"w":"intensify","c":"加剧、强化","f":"程度变强"},
+    {"w":"reinforce","c":"加固、强化","f":"结构、论点、兵力"},
+    {"w":"amplify","c":"放大、增强","f":"声音、信号、效果"}
+  ]},
+  {"id":68,"t":"grave / tomb","c":"都是“坟墓”，grave 是挖出来的墓穴，tomb 是修起来的墓室、陵墓。","n":"单个土葬坑用 grave；有建筑结构的陵墓、石墓用 tomb。","m":[
+    {"w":"grave","c":"坟墓、墓穴","f":"地下挖出的坑"},
+    {"w":"tomb","c":"陵墓、墓室","f":"有建筑结构"}
+  ]},
+  {"id":71,"t":"utilize / deploy","c":"都表“用”，utilize 是“加以利用”，deploy 是“部署、施展”。","n":"利用资源、数据用 utilize；部署兵力、人力、策略用 deploy。","m":[
+    {"w":"utilize","c":"利用","f":"把闲置资源派上用场，正式"},
+    {"w":"deploy","c":"部署、施展","f":"兵力、人员、手段的有组织使用"}
+  ]},
+  {"id":72,"t":"marvelous / breathtaking","c":"都表“令人惊叹”，marvelous 是“极好、奇妙”，breathtaking 是“美得让人屏息”。","n":"说事物很棒用 marvelous；说景色、速度、胆量惊人用 breathtaking。","m":[
+    {"w":"marvelous","c":"极好的、奇妙的","f":"好到令人赞叹"},
+    {"w":"breathtaking","c":"惊人的、令人屏息的","f":"视觉或程度上的震撼"}
+  ]},
+  {"id":73,"t":"controversy / dispute / discord / contention","c":"四个都涉及“争”，controversy 是舆论争议，dispute 是双方争执，discord 是不和，contention 是论点或争辩。","n":"公众话题用 controversy；劳资、贸易双方用 dispute；关系失和用 discord；争论中的主张用 contention。","m":[
+    {"w":"controversy","c":"争议、争论","f":"公众舆论层面的分歧"},
+    {"w":"dispute","c":"争执、纠纷","f":"双方各执一词"},
+    {"w":"discord","c":"不和、不一致","f":"关系或意见的失和"},
+    {"w":"contention","c":"争论；论点","f":"争辩中提出的主张"}
+  ]},
+  {"id":74,"t":"signal / cue / code","c":"都表“信号”，signal 传递信息，cue 是提示该行动的暗号，code 是成套编码。","n":"电子、交通信号用 signal；舞台、行动提示用 cue；密码、编码用 code。","m":[
+    {"w":"signal","c":"信号、标志","f":"传递信息的动作或波"},
+    {"w":"cue","c":"提示、暗示","f":"提示下一步行动"},
+    {"w":"code","c":"代码、密码；法典","f":"成套的符号系统"}
+  ]},
+  {"id":76,"t":"urge / hustle","c":"都表“催促”，urge 是力劝、敦促，hustle 是连推带催地赶。","n":"正式劝告用 urge sb to do；口语中催人快走用 hustle。","m":[
+    {"w":"urge","c":"敦促、力劝","f":"郑重劝说"},
+    {"w":"hustle","c":"催促、推搡","f":"口语，带赶时间的意味"}
+  ]},
+  {"id":77,"t":"overthrow / reverse","c":"都表“推翻”，overthrow 推翻政权、制度，reverse 撤销决定或使方向相反。","n":"用武力、革命推翻用 overthrow；法院、上级撤销裁决用 reverse。","m":[
+    {"w":"overthrow","c":"推翻、打倒","f":"政权、制度"},
+    {"w":"reverse","c":"撤销；颠倒","f":"决定、判决、方向"}
+  ]},
+  {"id":78,"t":"inner / inward","c":"都指“内”，inner 是位置或心里的内部，inward 是方向朝内。","n":"inner 多作定语（inner peace）；inward 可作形容词或副词，强调向内。","m":[
+    {"w":"inner","c":"内部的、内心的","f":"定语，位置或心理"},
+    {"w":"inward","c":"向内的、内心的","f":"方向朝里"}
+  ]},
+  {"id":79,"t":"unique / sole","c":"都表“唯一”，unique 是独一无二，sole 是仅有的一个。","n":"强调没有第二个用 unique；强调只剩这一个用 sole（sole purpose、sole survivor）。","m":[
+    {"w":"unique","c":"独特的、唯一的","f":"独一无二，不可比较"},
+    {"w":"sole","c":"唯一的、单独的","f":"仅此一个"}
+  ]},
+  {"id":80,"t":"generalize / deduce / infer / conclude","c":"四个都属推理，generalize 由个案归纳，deduce 由前提演绎，infer 由迹象推断，conclude 得出结论。","n":"从个别到一般用 generalize；从一般到个别用 deduce；据迹象推测用 infer；最终判定用 conclude。","m":[
+    {"w":"generalize","c":"概括、归纳","f":"由个案推普遍"},
+    {"w":"deduce","c":"演绎、推断","f":"由前提推出结论"},
+    {"w":"infer","c":"推断","f":"依据迹象推出"},
+    {"w":"conclude","c":"得出结论、结束","f":"推理的终点"}
+  ]},
+  {"id":82,"t":"barren / desolate","c":"都表“荒”，barren 是贫瘠、不能生长，desolate 是荒凉、无人烟。","n":"土地不长庄稼用 barren；地方破败凄凉、没人住用 desolate。","m":[
+    {"w":"barren","c":"贫瘠的、荒芜的","f":"无法生长作物"},
+    {"w":"desolate","c":"荒凉的、荒废的","f":"无人烟、凄凉"}
+  ]},
+  {"id":83,"t":"severe / drastic / harsh / stern","c":"四个都表“严厉”，severe 严厉或严重，drastic 激烈、极端，harsh 严酷、刺耳，stern 表情或态度严峻。","n":"惩罚、病情用 severe；措施力度大用 drastic；条件、批评用 harsh；脸色、目光用 stern。","m":[
+    {"w":"severe","c":"严厉的、严重的","f":"程度重"},
+    {"w":"drastic","c":"激烈的、极端的","f":"措施力度大"},
+    {"w":"harsh","c":"严酷的、刺耳的","f":"条件、言辞"},
+    {"w":"stern","c":"严厉的、严峻的","f":"表情、态度"}
+  ]},
+  {"id":84,"t":"extreme / utmost","c":"都表“极端”，extreme 是程度到极点，utmost 是最大可能、极限。","n":"极端天气、极端观点用 extreme；尽最大努力、最高重要性用 utmost。","m":[
+    {"w":"extreme","c":"极端的、极度的","f":"程度到极点"},
+    {"w":"utmost","c":"极度的、最大的","f":"最大可能，utmost importance"}
+  ]},
+  {"id":86,"t":"recreation / pastime","c":"都指“消遣”，recreation 是恢复精力的娱乐活动，pastime 是打发时间的爱好。","n":"泛指休闲活动、设施用 recreation；具体某项业余爱好用 pastime。","m":[
+    {"w":"recreation","c":"娱乐、消遣","f":"工作之外的恢复性活动"},
+    {"w":"pastime","c":"消遣、业余爱好","f":"具体爱好"}
+  ]},
+  {"id":87,"t":"confirm / affirm","c":"都表“确认”，confirm 是核实后确认，affirm 是坚定申明。","n":"核实消息、预订用 confirm；公开申明立场、信念用 affirm。","m":[
+    {"w":"confirm","c":"证实、确认","f":"核实后认定"},
+    {"w":"affirm","c":"断言、申明","f":"坚定表态，不需外部核实"}
+  ]},
+  {"id":88,"t":"confirm / approve / authorize / sanction","c":"四个都含“批准”，confirm 是确认任命，approve 是上级同意，authorize 是授权，sanction 是正式批准或制裁。","n":"任命、任命状用 confirm；方案、预算用 approve；授权他人行动用 authorize；官方正式认可用 sanction。","m":[
+    {"w":"confirm","c":"确认、批准任命","f":"走完程序正式认定"},
+    {"w":"approve","c":"赞成、批准","f":"上级同意"},
+    {"w":"authorize","c":"授权、批准","f":"赋予权力"},
+    {"w":"sanction","c":"批准；制裁","f":"正式认可，也可指制裁"}
+  ]},
+  {"id":91,"t":"intention / intent","c":"都是“意图”，intention 是打算，intent 更正式，也用于法律。","n":"日常表达打算用 intention；法律、正式文书用 intent（with intent to）。","m":[
+    {"w":"intention","c":"意图、打算","f":"常用名词"},
+    {"w":"intent","c":"意图、目的","f":"正式、法律语境"}
+  ]},
+  {"id":92,"t":"acceptance / reception","c":"都含“接受”，acceptance 是被接纳、认可，reception 是接待、招待会或接收效果。","n":"观念被接受、录取用 acceptance；接待客人、欢迎会用 reception。","m":[
+    {"w":"acceptance","c":"接受、认可","f":"态度上的接纳"},
+    {"w":"reception","c":"接待、招待会；接收效果","f":"接待行为或信号质量"}
+  ]},
+  {"id":93,"t":"specialty / expertise","c":"都表“专长”，specialty 是专攻的领域或特产，expertise 是专业知识与技能。","n":"说某人的专业方向用 specialty；说知识与技能本身用 expertise。","m":[
+    {"w":"specialty","c":"专业、专长；特产","f":"领域或特色产品"},
+    {"w":"expertise","c":"专门知识、专长","f":"技能与经验"}
+  ]},
+  {"id":94,"t":"economical / frugal","c":"都表“省”，economical 是省钱、省事的，frugal 是人节俭。","n":"形容方法、车、房子省钱用 economical；形容人生活俭朴用 frugal。","m":[
+    {"w":"economical","c":"节约的、经济的","f":"物或方法省成本"},
+    {"w":"frugal","c":"节俭的","f":"人的生活作风"}
+  ]},
+  {"id":95,"t":"vehicle / lever","c":"都可用作“工具”的比喻，vehicle 是传播媒介，lever 是施加影响的手段。","n":"传播思想、疾病的媒介用 vehicle；撬动局面的手段用 lever。","m":[
+    {"w":"vehicle","c":"媒介、工具；车辆","f":"承载并传播某物"},
+    {"w":"lever","c":"手段、杠杆","f":"用来施加影响或撬动"}
+  ]},
+  {"id":96,"t":"suburb / outskirts","c":"都指“郊区”，suburb 是城市外围的居住区，outskirts 是城市边缘地带。","n":"说住在某郊区用 suburb（可数）；说城市外围、边缘用 outskirts（复数）。","m":[
+    {"w":"suburb","c":"郊区、近郊","f":"成片的居住区"},
+    {"w":"outskirts","c":"郊外、外围","f":"城市边缘，常用复数"}
+  ]},
+  {"id":97,"t":"urban / civic","c":"都跟城市有关，urban 是“城市的”，civic 是“市民的、公民的”。","n":"与乡村相对用 urban；市民责任、城市自豪感用 civic。","m":[
+    {"w":"urban","c":"城市的","f":"与乡村相对"},
+    {"w":"civic","c":"市民的、公民的","f":"市民身份与公共事务"}
+  ]},
+  {"id":98,"t":"educate / instruct","c":"都表“教”，educate 是全面培养，instruct 是教授技能或下达指示。","n":"学校教育、育人用 educate；教操作、发指令用 instruct。","m":[
+    {"w":"educate","c":"教育、培养","f":"长期、全面"},
+    {"w":"instruct","c":"指导、指示","f":"教具体技能或下命令"}
+  ]},
+  {"id":99,"t":"receipt / voucher","c":"都跟“凭据”有关，receipt 是付款收据，voucher 是可兑换的凭单、代金券。","n":"付钱后拿到的凭证用 receipt；可抵钱、可兑换的券用 voucher。","m":[
+    {"w":"receipt","c":"收据、发票","f":"付款凭证"},
+    {"w":"voucher","c":"代金券、凭单","f":"可兑换或抵扣"}
+  ]},
+  {"id":100,"t":"renowned / noted","c":"都表“有名”，renowned 是享有盛誉，noted 是因某事知名。","n":"声望很高用 renowned；因某特点被注意到用 noted for。","m":[
+    {"w":"renowned","c":"著名的、享有盛誉的","f":"声望高"},
+    {"w":"noted","c":"知名的","f":"因某方面被注意"}
+  ]},
+  {"id":101,"t":"fame / reputation","c":"都译“名声”，fame 是出名、名气，reputation 是外界评价，可好可坏。","n":"说走红、成名用 fame；说声誉好坏用 reputation。","m":[
+    {"w":"fame","c":"名声、名气","f":"被很多人知道"},
+    {"w":"reputation","c":"声誉、名声","f":"公众评价，可好可坏"}
+  ]},
+  {"id":102,"t":"remote / far-off","c":"都表“远”，remote 是偏远、偏僻，也可指可能性小；far-off 是远方的（距离或时间）。","n":"交通不便的偏远地区用 remote；文学性说远方、遥远的过去用 far-off。","m":[
+    {"w":"remote","c":"偏远的、遥远的","f":"也可指机会渺茫"},
+    {"w":"far-off","c":"远方的、遥远的","f":"距离或时间"}
+  ]},
+  {"id":103,"t":"monarch / sovereign","c":"都指“君主”，monarch 是国王、女王，sovereign 是元首、君主，也指主权国家。","n":"说王位继承、君主制用 monarch；法律、政治文本用 sovereign。","m":[
+    {"w":"monarch","c":"君主、帝王","f":"王位的持有者"},
+    {"w":"sovereign","c":"君主、元首；有主权的","f":"也指国家"}
+  ]},
+  {"id":104,"t":"scope / opportunity / occasion","c":"三个都含“机会”，scope 是余地、范围，opportunity 是良机，occasion 是场合、时机。","n":"说发挥空间用 scope for；说机会难得用 opportunity；说在某场合用 occasion。","m":[
+    {"w":"scope","c":"范围、余地","f":"发挥或发展的空间"},
+    {"w":"opportunity","c":"机会","f":"有利的时机"},
+    {"w":"occasion","c":"场合、时机","f":"特定时刻或事件"}
+  ]},
+  {"id":105,"t":"magnificent / superb / fabulous","c":"三个都表“极好”，magnificent 是宏伟壮丽，superb 是质量极佳，fabulous 是口语里的“棒极了”。","n":"建筑、景色、仪式用 magnificent；质量、表现用 superb；口语称赞用 fabulous。","m":[
+    {"w":"magnificent","c":"宏伟的、壮丽的","f":"规模与气势"},
+    {"w":"superb","c":"极好的、卓越的","f":"质量"},
+    {"w":"fabulous","c":"极好的；神话般的","f":"口语，也可指虚构"}
+  ]},
+  {"id":106,"t":"afterward(s) / thereafter","c":"都表“之后”，afterward 是一般叙述，thereafter 是正式书面“此后”。","n":"日常叙事用 afterward(s)；法律、史书等书面语用 thereafter。","m":[
+    {"w":"afterward","c":"以后、后来","f":"一般叙述"},
+    {"w":"thereafter","c":"此后、其后","f":"正式书面"}
+  ]},
+  {"id":107,"t":"circumstance / environment / atmosphere","c":"三个都译“环境”，circumstance 是处境、情况，environment 是周围条件或自然环境，atmosphere 是气氛、大气。","n":"说经济、家庭处境用 circumstances；说自然、工作环境用 environment；说现场气氛用 atmosphere。","m":[
+    {"w":"circumstance","c":"情况、境况","f":"常用复数，指处境"},
+    {"w":"environment","c":"环境","f":"自然或周围的客观条件"},
+    {"w":"atmosphere","c":"气氛；大气","f":"感受层面的氛围"}
+  ]},
+  {"id":108,"t":"grudge / envy","c":"都跟“妒”有关，grudge 是怨恨、不情愿，envy 是羡慕、眼红。","n":"记恨某人用 bear a grudge；想要别人的东西用 envy。","m":[
+    {"w":"grudge","c":"怨恨、妒忌；吝惜","f":"带敌意的记恨"},
+    {"w":"envy","c":"羡慕、妒忌","f":"想要别人拥有的"}
+  ]},
+  {"id":111,"t":"outlook / standpoint / viewpoint / notion","c":"四个都跟“看法”有关，outlook 是世界观或前景，standpoint 是立场，viewpoint 是观点，notion 是想法、概念。","n":"说人生观、前景用 outlook；说站在谁的立场用 standpoint；说某个看法用 viewpoint；说模糊想法用 notion。","m":[
+    {"w":"outlook","c":"观点；前景；景色","f":"对世界的总体看法"},
+    {"w":"standpoint","c":"立场、观点","f":"所处位置决定的态度"},
+    {"w":"viewpoint","c":"观点、视角","f":"看问题的角度"},
+    {"w":"notion","c":"概念、想法","f":"常指未证实或模糊的想法"}
+  ]},
+  {"id":113,"t":"scare / dismay","c":"都表负面情绪，scare 是惊吓，dismay 是惊愕加沮丧。","n":"突然被吓用 scare；听到坏消息既惊又失望用 dismay。","m":[
+    {"w":"scare","c":"惊吓、恐慌","f":"突然的害怕"},
+    {"w":"dismay","c":"沮丧、惊愕","f":"失望与震惊交织"}
+  ]},
+  {"id":114,"t":"threat / omen","c":"都涉及“坏兆头”，threat 是威胁或凶兆，omen 是预兆，可好可坏。","n":"说构成危险用 threat；说预示吉凶的征兆用 omen。","m":[
+    {"w":"threat","c":"威胁；凶兆","f":"危险本身或迹象"},
+    {"w":"omen","c":"预兆、征兆","f":"吉凶未定"}
+  ]},
+  {"id":115,"t":"indicate / instruct","c":"都含“指示”，indicate 是指出、表明，instruct 是指示、命令或教授。","n":"数据、箭头表明用 indicate；上级吩咐、教操作用 instruct。","m":[
+    {"w":"indicate","c":"表明、指示","f":"显示某种情况"},
+    {"w":"instruct","c":"指示、指导","f":"下达命令或教授"}
+  ]},
+  {"id":116,"t":"essay / prose","c":"都跟“文章”有关，essay 是随笔、议论文，prose 是散文（与诗歌相对）。","n":"一篇学生作文、评论文章用 essay；文体分类说散文用 prose。","m":[
+    {"w":"essay","c":"散文、随笔；论文","f":"一篇具体文章"},
+    {"w":"prose","c":"散文","f":"与韵文相对的文体"}
+  ]},
+  {"id":118,"t":"fragment / splinter","c":"都是“碎片”，fragment 是破碎的一部分，splinter 是细长的尖片。","n":"泛指碎片、片段用 fragment；木刺、玻璃碴等尖细碎片用 splinter。","m":[
+    {"w":"fragment","c":"碎片、片段","f":"整体破碎的一部分"},
+    {"w":"splinter","c":"尖片、碎片","f":"细长锋利"}
+  ]},
+  {"id":119,"t":"abandon / discard","c":"都表“弃”，abandon 是放弃、遗弃，discard 是丢弃不用。","n":"放弃计划、抛弃人用 abandon；扔掉旧物、旧观念用 discard。","m":[
+    {"w":"abandon","c":"放弃、抛弃","f":"人或计划"},
+    {"w":"discard","c":"丢弃、抛弃","f":"物或过时观念"}
+  ]},
+  {"id":120,"t":"assign / allocate / allot / dispense","c":"四个都表“分配”，assign 分派任务，allocate 分配资源额度，allot 分配份额时间，dispense 分发、配药。","n":"派任务、派人用 assign；预算、资源用 allocate；时间、份额用 allot；发药、发物资用 dispense。","m":[
+    {"w":"assign","c":"分配、分派","f":"任务、人员"},
+    {"w":"allocate","c":"分配、拨给","f":"资源、资金、额度"},
+    {"w":"allot","c":"分配、拨给","f":"份额、时间"},
+    {"w":"dispense","c":"分发、配药","f":"实物发放"}
+  ]},
+  {"id":121,"t":"inform / notify","c":"都表“通知”，inform 是告知情况，notify 是正式通知。","n":"告知消息用 inform sb of；正式通知、公告用 notify sb of。","m":[
+    {"w":"inform","c":"告知、通知","f":"提供信息"},
+    {"w":"notify","c":"通知、通报","f":"正式、程序性"}
+  ]},
+  {"id":122,"t":"startle / terrify","c":"都表“吓”，startle 是使一惊，terrify 是使极度恐惧。","n":"突然的动作、声音用 startle；持续的、强烈的恐惧用 terrify。","m":[
+    {"w":"startle","c":"使惊吓、使一惊","f":"突然"},
+    {"w":"terrify","c":"使恐惧、吓坏","f":"强烈而持续"}
+  ]},
+  {"id":123,"t":"transfer / shift","c":"都表“转移”，transfer 是转移、调动（正式），shift 是移动、转变。","n":"调动工作、转账、移交权利用 transfer；挪位置、转移注意力用 shift。","m":[
+    {"w":"transfer","c":"转移、调动","f":"正式，位置、权利、资金"},
+    {"w":"shift","c":"移动、转变","f":"位置、注意力、立场"}
+  ]},
+  {"id":124,"t":"convert / switch","c":"都表“转变”，convert 是改变形式、用途或信仰，switch 是转换、切换。","n":"改用途、改信仰、转换格式用 convert；换频道、换方案、切换用 switch。","m":[
+    {"w":"convert","c":"转变、改变","f":"形式、用途、信仰"},
+    {"w":"switch","c":"转换、切换","f":"选项、频道、方式"}
+  ]}
+]

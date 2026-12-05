@@ -1,0 +1,117 @@
+{
+ "at": "2026-12-05T03:08:40.204Z",
+ "before": 5,
+ "after": 23,
+ "added": 18,
+ "skipped": [],
+ "groups": [
+  {
+   "id": "g-ai-quit-2",
+   "title": "quit / resign",
+   "members": 2,
+   "exercises": 1
+  },
+  {
+   "id": "g-ai-decent-2",
+   "title": "decent / respectable",
+   "members": 2,
+   "exercises": 0
+  },
+  {
+   "id": "g-ai-irritate-2",
+   "title": "irritate / upset",
+   "members": 2,
+   "exercises": 1
+  },
+  {
+   "id": "g-ai-holy-2",
+   "title": "holy / sacred",
+   "members": 2,
+   "exercises": 2
+  },
+  {
+   "id": "g-ai-defect-2",
+   "title": "defect / flaw",
+   "members": 2,
+   "exercises": 1
+  },
+  {
+   "id": "g-ai-coarse-2",
+   "title": "coarse / vulgar",
+   "members": 2,
+   "exercises": 2
+  },
+  {
+   "id": "g-ai-intense-2",
+   "title": "intense / intensive",
+   "members": 2,
+   "exercises": 2
+  },
+  {
+   "id": "g-ai-label-2",
+   "title": "label / tag",
+   "members": 2,
+   "exercises": 1
+  },
+  {
+   "id": "g-ai-absurd-2",
+   "title": "absurd / ridiculous",
+   "members": 2,
+   "exercises": 2
+  },
+  {
+   "id": "g-ai-confess-2",
+   "title": "confess / acknowledge",
+   "members": 2,
+   "exercises": 0
+  },
+  {
+   "id": "g-ai-opportunity-2",
+   "title": "opportunity / occasion",
+   "members": 2,
+   "exercises": 2
+  },
+  {
+   "id": "g-ai-invaluable-2",
+   "title": "invaluable / priceless",
+   "members": 2,
+   "exercises": 2
+  },
+  {
+   "id": "g-ai-worthy-2",
+   "title": "worthy / worthwhile",
+   "members": 2,
+   "exercises": 1
+  },
+  {
+   "id": "g-ai-ability-2",
+   "title": "ability / capacity",
+   "members": 2,
+   "exercises": 2
+  },
+  {
+   "id": "g-ai-disappear-2",
+   "title": "disappear / vanish",
+   "members": 2,
+   "exercises": 1
+  },
+  {
+   "id": "g-ai-bias-2",
+   "title": "bias / prejudice",
+   "members": 2,
+   "exercises": 2
+  },
+  {
+   "id": "g-ai-leaflet-3",
+   "title": "leaflet / booklet / brochure",
+   "members": 3,
+   "exercises": 0
+  },
+  {
+   "id": "g-ai-fort-3",
+   "title": "fort / fortress / stronghold",
+   "members": 3,
+   "exercises": 0
+  }
+ ]
+}

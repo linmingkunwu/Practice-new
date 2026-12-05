@@ -1,0 +1,367 @@
+﻿id,words,gloss,decision,reason
+1,resistant / proof,耐…的,保留,
+2,refrain / strangle,抑制,剔除,不同义：克制 vs 勒死
+3,quit / resign / surrender / abandon,放弃,剔除,与现有组重复（quit/resign/surrender/abandon）
+4,license/-ence / permission,许可,保留,
+5,disperse / melt,消散,剔除,不同义：驱散 vs 融化
+6,renovate / rehabilitate,修复,剔除,不同义：翻新 vs 康复
+7,regain / revive,恢复,剔除,不同义：取回 vs 复苏
+8,decent / respectable,体面的,剔除,与现有组重复（decent/respectable）
+9,respectable / hono(u)rable,可敬的,保留,
+10,essential / indispensable,必不可少的,保留,
+11,prohibit / forbid / ban,禁止,保留,
+12,combat / crusade / wrestle,斗争,剔除,不同义：战斗/运动/摔跤
+13,custody / detention,监禁,保留,
+14,arrest / lure,吸引,剔除,不同义：逮捕/诱惑
+15,eternal / perpetual,永恒的,剔除,与现有组重复（eternal/perpetual）
+16,moreover / furthermore,而且,保留,
+17,proportion / slice,部分,剔除,不同义：比例 vs 薄片
+18,distinct / definite,明确的,保留,
+19,division / chasm,分歧,剔除,不同义：部门 vs 裂隙
+20,separate / respective,各自的,保留,
+21,annoy / harry,使烦恼,剔除,不同义：harry 含反复骚扰
+22,irritate / upset,使心烦意乱,剔除,与现有组重复（irritate/upset）
+23,revise / amend,修订,保留,
+24,apply / implement,实施,保留,
+25,plentiful / fertile,丰富的,剔除,不同义：数量多 vs 土地肥
+26,abound / teem,充满,保留,
+27,sufficient / ample,足够的,保留,
+28,criterion / yardstick,标准,保留,
+29,feasible / practicable,可行的,保留,
+30,emphasize/-ise / underline,强调,保留,
+31,emotion / outbreak,情感,剔除,词义错位：情感 vs 爆发
+32,strain / breed,品种,保留,
+33,holy / sacred,神圣的,剔除,与现有组重复（holy/sacred）
+34,consistent / congruent,一致的,保留,
+35,obvious / evident / manifest,明显的,保留,
+36,substantial / massive,大量的,保留,
+37,crude / rude,粗鲁的,保留,
+38,defect / handicap,缺陷,保留,
+39,accordance / harmony / congruence/-ency,一致,保留,
+40,absolute / plenary,绝对的,剔除,生僻且义项不对应（plenary）
+41,roughly / presumably,大概,剔除,不同义：大约 vs 推测
+42,approximate / similar,近似的,剔除,语义场不同：数值近似 vs 性质相似
+43,accidental / unexpected,意外的,保留,
+44,accurate / precise,精确的,保留,
+45,eventual / ultimate,最终的,保留,
+46,engage / involve,使参与,保留,
+47,concerning / regarding,关于,保留,
+48,coarse / rude,粗糙的,剔除,与 49 重复，保留 coarse/vulgar 组
+49,coarse / vulgar / rugged,粗俗的,剔除,与现有组重复（coarse/vulgar）
+50,vulgar / rustic,粗野的,剔除,不同义：粗俗 vs 乡村的
+51,summarize / generalise/-ize,概括,保留,
+52,sum / amount,总数,保留,
+53,disorder / chaos,混乱,保留,
+54,disorder / ferment / uproar,骚乱,剔除,混入不同义项（ferment/uproar）
+55,physical / corporal,身体的,保留,
+56,basis / foundation / cornerstone / groundwork,基础,保留,
+57,fundamental / radical,根本的,保留,
+58,fundamental / cardinal,基本的,剔除,cardinal 罕用，且与 fundamental/radical 重叠
+59,principal / chancellor,校长,剔除,义项不对应（chancellor 为特定职务）
+60,primary / foremost,首要的,保留,
+61,spectator / audience,观众,保留,
+62,glitter / glisten,闪耀,保留,
+63,eminent / brilliant,卓越的,保留,
+64,proficient / skilled,熟练的,保留,
+65,disgrace / stigma,耻辱,保留,
+66,intense / intensive,强烈的,剔除,与现有组重复（intense/intensive）
+67,intensify / reinforce / amplify,增强,保留,
+68,grave / tomb,坟墓,保留,
+69,mount / exceed / surpass,超过,剔除,不同义：增加 vs 超越
+70,exceedingly / stiff / heartily,极其,剔除,混入不同义项（stiff/heartily）
+71,utilize / deploy,利用,保留,
+72,marvelous / breathtaking,惊人的,保留,
+73,controversy / dispute / discord / contention,争论,保留,
+74,signal / cue / code,信号,保留,
+75,label / tag / tally,标签,剔除,与现有组重复（label/tag）
+76,urge / hustle,催促,保留,
+77,overthrow / reverse,推翻,保留,
+78,inner / inward,内心的,保留,
+79,unique / sole,唯一的,保留,
+80,generalise/-ize / deduce / infer / conclude,推断,保留,
+81,portion / dose,一份,剔除,不同义：一份 vs 剂量
+82,barren / desolate,荒芜的,保留,
+83,severe / drastic / harsh / stern,严厉的,保留,
+84,extreme / utmost,极度的,保留,
+85,absurd / ridiculous,荒谬的,剔除,与现有组重复（absurd/ridiculous）
+86,recreation / pastime,消遣,保留,
+87,confirm / affirm,证实,保留,
+88,confirm / approve / authorize/-ise / sanction,批准,保留,
+89,confess / acknowledge,承认,剔除,与现有组重复（confess/acknowledge）
+90,behalf / dimension,方面,剔除,不同义：利益 vs 方面
+91,intention / intent,意图,保留,
+92,acceptance / reception,接受,保留,
+93,specialty/speciality / expertise,专长,保留,
+94,economical / frugal,节约的,保留,
+95,vehicle / lever,工具,保留,
+96,suburb / outskirts,郊区,保留,
+97,urban / civic,城市的,保留,
+98,educate / instruct,教育,保留,
+99,receipt / voucher,收据,保留,
+100,renowned / noted,著名的,保留,
+101,fame / reputation,名声,保留,
+102,remote / far-off,遥远的,保留,
+103,monarch / sovereign,君主,保留,
+104,scope / opportunity / occasion,机会,保留,
+105,magnificent / superb / fabulous,极好的,保留,
+106,afterward(s) / thereafter,以后,保留,
+107,circumstance / environment / atmosphere,环境,保留,
+108,grudge / envy,妒忌,保留,
+109,invaluable / priceless,无价的,剔除,与现有组重复（invaluable/priceless）
+110,worthy / worthwhile,值得的,剔除,与现有组重复（worthy/worthwhile）
+111,outlook / standpoint / viewpoint / notion,观点,保留,
+112,outlook / scenery,景色,剔除,outlook 主要义不是“景色”
+113,scare / dismay,惊恐,保留,
+114,threat / omen,征兆,保留,
+115,indicate / instruct,指示,保留,
+116,essay / prose,散文,保留,
+117,compose / soothe,使平静,剔除,不同义：组成 vs 安抚
+118,fragment / splinter,碎片,保留,
+119,abandon / discard,抛弃,保留,
+120,assign / allocate / allot / dispense,分配,保留,
+121,inform / notify,通知,保留,
+122,startle / terrify,使惊吓,保留,
+123,transfer / shift,转移,保留,
+124,convert / switch,转变,保留,
+125,succession / sequence,连续,保留,
+126,predominant / notable / marked,显著的,保留,
+127,recognize/-ise / identify,认出,保留,
+128,ability / capacity / faculty,能力,保留,
+129,ability / aptitude,才能,剔除,与 talent/aptitude 组重复（ability 已入 128）
+130,capable / competent,有能力的,保留,
+131,arrogant / haughty,傲慢的,保留,
+132,modest / humble,谦虚的,保留,
+133,access / inlet,入口,保留,
+134,contact / connection/-exion,联系,保留,
+135,intimate / private,私人的,保留,
+136,assess / evaluate,评估,保留,
+137,asset / advantage / virtue,优点,保留,
+138,property / belongings,财产,保留,
+139,lane / nature trail,小路,剔除,nature trail 为短语，非单词
+140,trumpet / horn / bugle,喇叭,保留,
+141,toe / digit,脚趾,保留,
+142,locate / situate,使坐落于,保留,
+143,immense / gigantic / tremendous,巨大的,保留,
+144,potential / latent,潜在的,保留,
+145,multiple / diverse,多种多样的,保留,
+146,spectacular / dramatic,引人注目的,保留,
+147,thrive / flourish,兴旺,保留,
+148,replace / displace,取代,保留,
+149,arrange / dispose,布置,保留,
+150,disappear / vanish / fade,消失,剔除,与现有组重复（disappear/vanish）
+151,verge / margin / fringe / brink,边缘,保留,
+152,margin / profit,利润,保留,
+153,deputy / symbol,代表,剔除,不同义：代理人 vs 象征
+154,union / conjunction,联合,保留,
+155,gasp / puff,喘气,保留,
+156,legend / fable,传说,保留,
+157,suspicion / atom,微量,保留,
+158,rob / plunder,抢劫,保留,
+159,conviction / persuasion,信念,保留,
+160,conviction / certainty,确信,剔除,与 conviction/persuasion 组重叠
+161,rid / erase,清除,保留,
+162,disobey / defy / revolt,违抗,保留,
+163,obedient / amenable,顺从的,保留,
+164,conserve / preserve,保存,保留,
+165,conserve / preserve / safeguard,保护,剔除,与 conserve/preserve 组重叠
+166,cosy/cozy / snug,舒适的,保留,
+167,affect / govern,影响,保留,
+168,establish / erect,建立,保留,
+169,pamphlet / leaflet / booklet / brochure,小册子,剔除,与现有组重复（leaflet/booklet/brochure）
+170,combine / merge,结合,保留,
+171,sorrow / heartbreak,悲痛,保留,
+172,concept / notion,概念,保留,
+173,concept / mentality,思想,保留,
+174,reckon / compute,估算,保留,
+175,fabricate / erect,建造,保留,
+176,abuse / maltreat,虐待,保留,
+177,deceive / cheat / bluff,欺骗,保留,
+178,endow / donate,捐赠,保留,
+179,talent / aptitude,天资,保留,
+180,bravery / tribute,称赞,剔除,词义错位（bravery 与 tribute 不同义）
+181,encouragement / incentive,鼓励,保留,
+182,ascend / scramble,攀登,剔除,不同义：上升 vs 攀爬
+183,campaign / crusade,运动,保留,
+184,cancel / undo,取消,保留,
+185,compromise / concession,妥协,保留,
+186,wage / earnings,工资,保留,
+187,gloomy / dismal / overcast,忧郁的,保留,
+188,maintain / sustain,维持,保留,
+189,harmony / congruence/-ency,和谐,剔除,与 accordance/harmony 组重复
+190,vision / illusion / delusion,幻想,保留,
+191,arise / emerge,出现,保留,
+192,arouse / kindle,激起,保留,
+193,permanent / everlasting,永久的,保留,
+194,permanent / stationary,固定的,保留,
+195,spite / malice,恶意,保留,
+196,destruction / fate,毁灭,剔除,不同义：毁灭 vs 命运
+197,region / zone,区域,保留,
+198,facility / gear,设备,保留,
+199,transaction / dealing,交易,保留,
+200,terror / horror,恐怖,保留,
+201,victim / casualty,受害者,保留,
+202,virtue / goodness,美德,保留,
+203,dignity / majesty,庄严,保留,
+204,indignity / scorn / contempt,轻蔑,剔除,不同义：indignity 是侮辱，非轻蔑
+205,intervene / interfere,干涉,保留,
+206,yield / submit,屈服,保留,
+207,bias / prejudice,偏见,剔除,与现有组重复（bias/prejudice）
+208,typical / classic,典型的,保留,
+209,endeavor / strive / exert,努力,保留,
+210,persist / persevere,坚持不懈,保留,
+211,schedule / timetable,时刻表,保留,
+212,uphold / safeguard,维护,保留,
+213,drastic / fiery,激烈的,保留,
+214,implication / cue,暗示,保留,
+215,submerge / engulf,淹没,保留,
+216,counterbalance / offset,抵消,保留,
+217,vague / illegible,模糊的,保留,
+218,pollute / contaminate,污染,保留,
+219,sympathy / compassion,同情,保留,
+220,brutal / ruthless,残忍的,保留,
+221,contest / tournament,竞赛,保留,
+222,rival / antagonist,对手,保留,
+223,moan / grumble,发牢骚,保留,
+224,ultimate / utmost,最大的,剔除,与 extreme/utmost 组重复
+225,genetic / hereditary,遗传的,保留,
+226,stubborn / obstinate / rocky,顽固的,剔除,rocky 为“岩石的”，混入
+227,merchant / dealer / tradesman,商人,保留,
+228,merchandise / grocery,杂货,保留,
+229,package / parcel,包裹,保留,
+230,standstill / holdup,停顿,保留,
+231,reckless / rash,鲁莽的,保留,
+232,occurrence / happening,事件,保留,
+233,wander / roam,漫游,保留,
+234,stroll / saunter,闲逛,保留,
+235,territory / realm,范围,保留,
+236,funeral / burial,葬礼,保留,
+237,exaggerate / brag,夸张,保留,
+238,proposition / contention,论点,保留,
+239,veto / overrule,否决,保留,
+240,forum / symposium,讨论会,保留,
+241,chart / graph,图表,保留,
+242,cheat / swindle,骗取,保留,
+243,divert / deflect,转向,保留,
+244,cereal / grain,谷物,保留,
+245,futile / invalid,无效的,保留,
+246,layout / format,设计,保留,
+247,structure / make-up / fabric,构造,保留,
+248,humane / kindhearted,仁慈的,保留,
+249,conclusion / ending,结尾,保留,
+250,dispute / strife,争吵,保留,
+251,destiny / fate,命运,保留,
+252,instruct / dictate,命令,剔除,与 indicate/instruct 组重复
+253,journal / log,日志,保留,
+254,hug / embrace,拥抱,保留,
+255,naive / credulous,轻信的,保留,
+256,naive / childish,幼稚的,保留,
+257,astound / appall,使大吃一惊,保留,
+258,wrap / scarf,围巾,保留,
+259,classic / orthodox,传统的,保留,
+260,troop / cluster / galaxy,一群,剔除,galaxy 混入“星系/显贵”
+261,limp / inert,无生气的,保留,
+262,nasty / foul,难闻的,保留,
+263,landscape / panorama,全景,保留,
+264,earnest / conscientious,认真的,保留,
+265,reel / scroll,卷轴,保留,
+266,diligent / industrious,勤奋的,保留,
+267,moist / humid,潮湿的,保留,
+268,stammer / stutter,结巴,保留,
+269,vertical / perpendicular / upright,垂直的,保留,
+270,disposition / kidney,性格,剔除,kidney 的“性格”义罕用
+271,roar / growl,轰鸣声,保留,
+272,growl / howl,咆哮,剔除,与 roar/growl 组重复
+273,brisk / high-spirited,生气勃勃的,保留,
+274,grateful / indebted,感激的,保留,
+275,steep / perpendicular,陡峭的,保留,
+276,pledge / vow,誓言,保留,
+277,ferment / unrest,动乱,保留,
+278,moor / heath,荒野,保留,
+279,preface / foreword,前言,保留,
+280,dock / quay / wharf,码头,保留,
+281,slander / blacken,诋毁,保留,
+282,vein / mode,方式,保留,
+283,stall / booth,货摊,保留,
+284,intercourse / companionship,交往,剔除,intercourse 易生歧义
+285,landmark / signpost,路标,保留,
+286,landmark / milestone,里程碑,剔除,与 landmark/signpost 组重复
+287,gale / gust,一阵,保留,
+288,gulf / bay,海湾,保留,
+289,creek / brook,小溪,保留,
+290,picturesque / graphic,生动的,剔除,不同义：如画 vs 图解/生动
+291,molecule / atom / speck,微粒,保留,
+292,generator / dynamo,发电机,保留,
+293,proverb / axiom,格言,保留,
+294,discourse / thesis,论文,保留,
+295,directory / brochure,指南,剔除,不同义：名录 vs 小册子
+296,leaflet / handout,传单,保留,
+297,removal / deposition,免职,保留,
+298,tumult / uproar,喧嚣,保留,
+299,overjoyed / hearty,兴高采烈的,保留,
+300,dismal / overcast,阴暗的,剔除,与 gloomy/dismal/overcast 组重复
+301,barbaric / ferocious,残暴的,保留,
+302,courageous / valiant,勇敢的,保留,
+303,steadfast / sturdy,坚定的,保留,
+304,lofty / high-rise,高耸的,保留,
+305,credulous / gullible,易受骗的,保留,
+306,impersonal / aloof,冷淡的,保留,
+307,hypocritical / pious,虚伪的,保留,
+308,conceited / complacent,自满的,保留,
+309,cordial / hearty,热情友好的,保留,
+310,thoroughfare / boulevard,大街,保留,
+311,expressway / motorway,高速公路,剔除,区域变体（美/英），无辨析价值
+312,steward / stewardess,（飞机,剔除,性别对应词（男/女乘务员）
+313,hull / crust,外壳,剔除,不同义：船体 vs 外壳
+314,shipyard / dockyard,造船厂,剔除,近同义（造船厂），无辨析价值
+315,trailer / caravan,拖车,剔除,区域变体（美/英）
+316,trolley / wag(g)on,手推车,保留,
+317,bridegroom / groom,新郎,保留,
+318,alas / gosh,哎呀,保留,
+319,snicker / chuckle,窃笑,保留,
+320,powder / gunpowder,火药,保留,
+321,souvenir / trophy,纪念品,保留,
+322,inventory / checklist,清单,保留,
+323,shareholder / stockholder,股东,剔除,美英变体（shareholder/stockholder）
+324,accessory / complicity,同谋,保留,
+325,jade / emerald,翡翠,剔除,不同宝石：玉 vs 祖母绿
+326,mode / craze,时尚,保留,
+327,nightgown / pajamas/pyjamas,睡衣,保留,
+328,cloak / gloss,掩饰,保留,
+329,texture / fabric,质地,保留,
+330,silky / glossy,光滑的,保留,
+331,gloss / luster,光泽,保留,
+332,snug / thermal,温暖的,保留,
+333,tyrant / despot,暴君,保留,
+334,deposition / sediment,沉淀物,保留,
+335,nobility / nobleman,贵族,保留,
+336,attorney / solicitor,律师,保留,
+337,cannon / artillery,大炮,保留,
+338,fort / fortress / stronghold,要塞,剔除,与现有组重复（fort/fortress/stronghold）
+339,fort / stronghold,堡垒,剔除,与现有组重复（fort/stronghold）
+340,rascal / scoundrel,流氓,保留,
+341,gallery / veranda / aisle / corridor,走廊,剔除,混入不同义项（画廊/阳台/走廊）
+342,balcony / veranda,阳台,保留,
+343,aisle / corridor,通道,保留,
+344,parlo(u)r / foyer,休息室,剔除,不同义：客厅 vs 门厅
+345,depot / entrepot / warehouse,仓库,剔除,生僻（entrepot）且义项不对应
+346,beacon / lighthouse,灯塔,保留,
+347,smudge / blot / stigma,污点,保留,
+348,grocery / foodstuff,食品,保留,
+349,maize / mustard,淡黄色,剔除,不同物：玉米 vs 芥末
+350,jelly / marmalade,果酱,保留,
+351,oval / elliptical,椭圆形的,保留,
+352,width / breadth,宽度,保留,
+353,trio / trinity,三合一,保留,
+354,binary / dual,双重的,保留,
+355,saunter / roam,漫步,剔除,与 saunter/roam 组重复
+356,pottery / ceramic,陶器,保留,
+357,dummy / puppet,傀儡,保留,
+358,kerosene/-ine / soot,煤油,剔除,不同义：煤油 vs 煤烟灰
+359,bacteria / germ,细菌,保留,
+360,pharmacy / dispensary,药房,保留,
+361,lad / chap,小伙子,剔除,近同义（英式语体差异）
+362,chap / guy,家伙,剔除,美英变体（chap/guy）
+363,corpse / carcass/carcase,尸体,保留,
+364,brow / eyebrow,眉毛,保留,
+365,smith / blacksmith,铁匠,保留,
+366,hairdresser / barber,理发师,保留,

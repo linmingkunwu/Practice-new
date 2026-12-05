@@ -1,0 +1,155 @@
+[
+  {"id":1,"t":"resistant / proof","c":"两者都能表示“抗、防”，但 resistant 说“有抵抗力”，proof 说“经得住、防得住”。","n":"resistant 常接 to（be resistant to disease）；proof 常接 against，更多以 -proof 构成复合形容词（waterproof、fireproof）。","m":[
+    {"w":"resistant","c":"有抵抗力的、抗…的","f":"主语多为人、植物、材料，强调能抵抗"},
+    {"w":"proof","c":"防…的、耐…的","f":"强调经得住、不被穿透，多构成复合词"}
+  ]},
+  {"id":4,"t":"license / permission","c":"都能译“许可”，但 license 是官方发给的证照，permission 是别人给的允许。","n":"要“执照、许可证”用 license（英式名词拼 licence）；只是“同意你做”用 permission","m":[
+    {"w":"license","c":"许可证、执照；批准","f":"官方、可出示的凭证"},
+    {"w":"permission","c":"允许、准许","f":"口头或书面的同意，不可数"}
+  ]},
+  {"id":9,"t":"respectable / honourable","c":"都含褒义，respectable 是“受人尊重、体面”，honourable 是“品格正直、光荣”。","n":"评价社会身份与体统用 respectable；评价道德品格用 honourable","m":[
+    {"w":"respectable","c":"可敬的、体面的","f":"社会评价：身份、行为合乎体统"},
+    {"w":"honourable","c":"光荣的、正直的","f":"道德品格：诚实、守约、有尊严"}
+  ]},
+  {"id":10,"t":"essential / indispensable","c":"都表“必不可少”，essential 侧重“本质必需”，indispensable 侧重“不可替代”。","n":"说某要素缺了就不成立用 essential；说某人某物无可替代用 indispensable","m":[
+    {"w":"essential","c":"必不可少的；本质的","f":"缺了就不成立，也可指核心要素"},
+    {"w":"indispensable","c":"不可或缺的","f":"人或物不可替代，常指帮手、工具"}
+  ]},
+  {"id":11,"t":"prohibit / forbid / ban","c":"三者都“禁止”，差别在谁禁止、怎么禁。","n":"法规条文用 prohibit；家长、校规用 forbid；官方全面取缔用 ban","m":[
+    {"w":"prohibit","c":"依法规、规章禁止","f":"正式，prohibit sb from doing"},
+    {"w":"forbid","c":"不许、禁止","f":"个人或规定，forbid sb to do"},
+    {"w":"ban","c":"明令取缔","f":"官方全面禁止某物、某行为"}
+  ]},
+  {"id":13,"t":"custody / detention","c":"都涉及“关押”，custody 是扣留或监护权，detention 是被拘留的状态。","n":"警方扣人、父母监护用 custody；强调被关着的期间用 detention","m":[
+    {"w":"custody","c":"监护权；拘留","f":"警方扣留、父母监护"},
+    {"w":"detention","c":"拘留、关押","f":"被限制自由的期间，也可指课后留堂"}
+  ]},
+  {"id":16,"t":"moreover / furthermore","c":"都是书面递进，moreover 更强调“而且更进一步”，furthermore 更中性正式。","n":"追加更强的理由用 moreover；平铺列举论据用 furthermore","m":[
+    {"w":"moreover","c":"而且、此外","f":"在前述基础上再加一层理由"},
+    {"w":"furthermore","c":"此外、而且","f":"正式列举，追加论据"}
+  ]},
+  {"id":18,"t":"distinct / definite","c":"distinct 是“分得清、明显不同”，definite 是“确定、不含糊”。","n":"强调可区分用 distinct；强调不模糊、有定论用 definite","m":[
+    {"w":"distinct","c":"清楚的；截然不同的","f":"可辨、可区分"},
+    {"w":"definite","c":"明确的、确定的","f":"边界清楚、不留疑问"}
+  ]},
+  {"id":20,"t":"separate / respective","c":"separate 说“分开的”，respective 说“各自的”，位置和用法都不同。","n":"respective 只作定语，后接复数名词；separate 还可作动词","m":[
+    {"w":"separate","c":"分开的、单独的","f":"彼此分离，可作动词"},
+    {"w":"respective","c":"各自的","f":"只作定语，后接复数名词"}
+  ]},
+  {"id":23,"t":"revise / amend","c":"都指“改”，revise 改内容、改版，amend 改条款、改法案。","n":"改书稿、改计划用 revise；改法律条文、合同条款用 amend","m":[
+    {"w":"revise","c":"修订、修改；复习","f":"内容调整、出新版"},
+    {"w":"amend","c":"修正、修订","f":"正式文本、法律条款的小幅修改"}
+  ]},
+  {"id":24,"t":"apply / implement","c":"apply 是“用上去”，implement 是“落下来”。","n":"把理论、方法用于某处用 apply；让政策、方案真正运行用 implement","m":[
+    {"w":"apply","c":"应用、适用；申请","f":"把理论、规则用于实际"},
+    {"w":"implement","c":"实施、执行","f":"让政策、计划真正运行"}
+  ]},
+  {"id":26,"t":"abound / teem","c":"都表“大量存在”，abound 可抽象可具体，teem 强调密集涌动。","n":"机会、资源多用 abound；鱼群、人流密集用 teem","m":[
+    {"w":"abound","c":"大量存在、富于","f":"abound in/with，可指机会、资源"},
+    {"w":"teem","c":"充满、密集","f":"teem with，多指生物、人流密集"}
+  ]},
+  {"id":27,"t":"sufficient / ample","c":"sufficient 是“够用”，ample 是“富余”。","n":"刚好达标用 sufficient；明显有余用 ample","m":[
+    {"w":"sufficient","c":"足够的","f":"达到需要的下限"},
+    {"w":"ample","c":"充足的、宽裕的","f":"有余量，也指空间宽敞"}
+  ]},
+  {"id":28,"t":"criterion / yardstick","c":"都是“标准”，criterion 是评判依据，yardstick 是衡量的尺子（比喻）。","n":"学术、正式场合的判断依据用 criterion（复数 criteria）；比喻衡量尺度用 yardstick","m":[
+    {"w":"criterion","c":"标准、准则","f":"判断优劣的依据，复数 criteria"},
+    {"w":"yardstick","c":"衡量标准、尺度","f":"比喻用法，用来量度其他事物"}
+  ]},
+  {"id":29,"t":"feasible / practicable","c":"feasible 是“做得到”，practicable 是“行得通”。","n":"技术上、条件上能实现用 feasible；实际可操作、不违现实用 practicable","m":[
+    {"w":"feasible","c":"可行的","f":"技术上、条件上能实现"},
+    {"w":"practicable","c":"行得通的","f":"实际可操作，不违背现实条件"}
+  ]},
+  {"id":30,"t":"emphasize / underline","c":"都表“强调”，emphasize 靠说，underline 靠标出来。","n":"用言语突出用 emphasize；让某点更醒目、或字面划线用 underline","m":[
+    {"w":"emphasize","c":"强调","f":"用言语、行动突出重要性"},
+    {"w":"underline","c":"强调；在…下划线","f":"让某点更醒目，也指字面划线"}
+  ]},
+  {"id":32,"t":"strain / breed","c":"都指“品种”，strain 多为微生物、植物品系，breed 多为动物品种。","n":"病毒、细菌、作物变种用 strain；狗、马、牛的培育品种用 breed","m":[
+    {"w":"strain","c":"品系、品种","f":"病毒、细菌、植物的变种"},
+    {"w":"breed","c":"品种","f":"动物（尤指狗、马、牛）的培育品种"}
+  ]},
+  {"id":34,"t":"consistent / congruent","c":"consistent 说“前后一致”，congruent 说“彼此相合”。","n":"言行、数据不矛盾用 consistent；两者吻合、几何全等用 congruent","m":[
+    {"w":"consistent","c":"一致的、连贯的","f":"言行、数据前后不矛盾"},
+    {"w":"congruent","c":"相合的、全等的","f":"两者吻合，几何中指全等"}
+  ]},
+  {"id":35,"t":"obvious / evident / manifest","c":"都表“明显”，obvious 一眼看出，evident 有据可证，manifest 公开显露。","n":"不需解释用 obvious；有迹象、证据用 evident；正式文书说公开显露用 manifest","m":[
+    {"w":"obvious","c":"显而易见的","f":"不需要解释"},
+    {"w":"evident","c":"明显的","f":"有证据、迹象支撑"},
+    {"w":"manifest","c":"明显的、显露的","f":"正式，已公开呈现"}
+  ]},
+  {"id":36,"t":"substantial / massive","c":"都表“大”，substantial 是可观、实质的，massive 是体量巨大。","n":"数量、程度可观用 substantial；体积、规模、力度巨大用 massive","m":[
+    {"w":"substantial","c":"大量的、实质的","f":"数量、程度可观"},
+    {"w":"massive","c":"巨大的、大规模的","f":"体积、规模、力度"}
+  ]},
+  {"id":37,"t":"crude / rude","c":"都译“粗”，crude 粗在质地和做法，rude 粗在态度。","n":"未加工、不精细用 crude；待人没礼貌用 rude","m":[
+    {"w":"crude","c":"粗糙的、粗陋的","f":"未加工、不精细"},
+    {"w":"rude","c":"粗鲁的、无礼的","f":"待人接物没礼貌"}
+  ]},
+  {"id":38,"t":"defect / handicap","c":"defect 是“缺陷”，handicap 是“障碍”。","n":"产品、器官、制度本身的毛病用 defect；使人处于劣势的外部条件用 handicap","m":[
+    {"w":"defect","c":"缺陷、瑕疵","f":"产品、器官、制度本身有问题"},
+    {"w":"handicap","c":"障碍、不利条件","f":"使人处于劣势的因素"}
+  ]},
+  {"id":39,"t":"accordance / harmony / congruence","c":"三个都表“一致”，用法分别是“依照”“和谐”“吻合”。","n":"in accordance with 依照；in harmony with 和谐；congruence 多用于学术","m":[
+    {"w":"accordance","c":"一致","f":"in accordance with 依照、按照"},
+    {"w":"harmony","c":"和谐、协调","f":"in harmony with 与…和谐一致"},
+    {"w":"congruence","c":"一致性、相合","f":"学术语，指两者吻合"}
+  ]},
+  {"id":43,"t":"accidental / unexpected","c":"accidental 是“非故意”，unexpected 是“没料到”。","n":"强调不是有意造成用 accidental；强调事先没预料用 unexpected","m":[
+    {"w":"accidental","c":"意外的、偶然的","f":"不是有意造成"},
+    {"w":"unexpected","c":"出乎意料的","f":"事先没预料到"}
+  ]},
+  {"id":44,"t":"accurate / precise","c":"accurate 求“对”，precise 求“细”。","n":"与事实相符用 accurate；细节、数值严密用 precise","m":[
+    {"w":"accurate","c":"准确的","f":"与事实、目标相符"},
+    {"w":"precise","c":"精确的","f":"细节严密、数值精确"}
+  ]},
+  {"id":45,"t":"eventual / ultimate","c":"eventual 是“最终发生的”，ultimate 是“终极的、根本的”。","n":"经过一系列过程后出现用 eventual；终点、最高程度用 ultimate","m":[
+    {"w":"eventual","c":"最终的","f":"经过一系列过程后出现"},
+    {"w":"ultimate","c":"终极的、根本的","f":"终点、最高程度，也可指根本原因"}
+  ]},
+  {"id":46,"t":"engage / involve","c":"engage 是“使人参与”，involve 是“把人卷进去”。","n":"主动投入用 engage in；被动牵连用 be involved in","m":[
+    {"w":"engage","c":"使参与、从事","f":"engage in，主动投入"},
+    {"w":"involve","c":"涉及、使卷入","f":"be involved in，牵连其中"}
+  ]},
+  {"id":47,"t":"concerning / regarding","c":"都是“关于”，concerning 略正式，regarding 多用于商务与公文。","n":"两者常可互换；函件、会议引出事项多用 regarding","m":[
+    {"w":"concerning","c":"关于","f":"引出话题，语气偏正式"},
+    {"w":"regarding","c":"关于、就…而言","f":"函件、会议中引出事项"}
+  ]},
+  {"id":51,"t":"summarize / generalize","c":"summarize 是“压缩要点”，generalize 是“由个别推一般”。","n":"概括全文用 summarize；从个案推普遍结论用 generalize","m":[
+    {"w":"summarize","c":"总结、概述","f":"保留主干，去掉细节"},
+    {"w":"generalize","c":"概括、归纳；泛化","f":"从个案推出普遍结论"}
+  ]},
+  {"id":52,"t":"sum / amount","c":"sum 是“一笔钱、总和”，amount 是“数量、总额”。","n":"具体钱数、相加结果用 sum；不可数事物的量用 amount","m":[
+    {"w":"sum","c":"金额、总数","f":"具体钱数或相加结果"},
+    {"w":"amount","c":"数量、总额","f":"不可数事物的量"}
+  ]},
+  {"id":53,"t":"disorder / chaos","c":"disorder 是“秩序被打乱”，chaos 是“彻底无序”。","n":"原本有序、现被打乱用 disorder；完全失控用 chaos","m":[
+    {"w":"disorder","c":"混乱、失调","f":"原本有序，现被打乱"},
+    {"w":"chaos","c":"混乱、无秩序","f":"完全失控，程度最重"}
+  ]},
+  {"id":55,"t":"physical / corporal","c":"physical 泛指“身体的、物质的”，corporal 专指“肉体的”。","n":"与精神、心理相对用 physical；体罚等肉体意义用 corporal","m":[
+    {"w":"physical","c":"身体的；物理的；物质的","f":"与精神、心理相对"},
+    {"w":"corporal","c":"肉体的","f":"多指体罚，corporal punishment"}
+  ]},
+  {"id":56,"t":"basis / foundation / cornerstone / groundwork","c":"四个都表“基础”，basis 是依据，foundation 是地基，cornerstone 是奠基石，groundwork 是前期铺垫。","n":"on the basis of 根据；foundation 撑整体；cornerstone 最关键；groundwork 是先期准备","m":[
+    {"w":"basis","c":"基础、依据","f":"on the basis of 根据"},
+    {"w":"foundation","c":"地基、基础","f":"支撑整体的底层"},
+    {"w":"cornerstone","c":"奠基石、基石","f":"最关键的那一块"},
+    {"w":"groundwork","c":"基础工作、铺垫","f":"为后续做准备的前期工作"}
+  ]},
+  {"id":57,"t":"fundamental / radical","c":"都表“根本”，fundamental 是“基础的”，radical 是“彻底的、激进的”。","n":"构成基础、不可省略用 fundamental；触及根源、彻底改变用 radical","m":[
+    {"w":"fundamental","c":"基本的、根本的","f":"构成基础，不可省略"},
+    {"w":"radical","c":"根本的；激进的","f":"触及根源、彻底改变"}
+  ]},
+  {"id":60,"t":"primary / foremost","c":"primary 是“首要的、初级的”，foremost 是“最杰出的、领头的”。","n":"排序第一、发展阶段最早用 primary；地位领先、最杰出用 foremost","m":[
+    {"w":"primary","c":"首要的；初级的","f":"排序第一，或发展阶段最早"},
+    {"w":"foremost","c":"最重要的、最杰出的","f":"地位领先"}
+  ]},
+  {"id":61,"t":"spectator / audience","c":"都指“看的人”，spectator 是个体，audience 是群体。","n":"体育赛事现场的单个观众用 spectator；演出、媒体的受众整体用 audience","m":[
+    {"w":"spectator","c":"观众","f":"个体，多指体育赛事现场"},
+    {"w":"audience","c":"观众、听众","f":"集合名词，演出、媒体受众"}
+  ]},
+  {"id":62,"t":"glitter / glisten","c":"都表“闪光”，glitter 是华丽反射，glisten 是湿润发亮。","n":"珠宝、灯光耀眼用 glitter；泪光、露水、汗湿用 glisten","m":[
+    {"w":"glitter","c":"闪闪发光","f":"强光反射，华丽耀眼"},
+    {"w":"glisten","c":"闪亮","f":"湿表面反光，如泪、露水"}
+  ]}
+]

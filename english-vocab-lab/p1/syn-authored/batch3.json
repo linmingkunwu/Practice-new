@@ -1,0 +1,223 @@
+[
+  {"id":125,"t":"succession / sequence","c":"都表“连续”，succession 是一连串接连发生，sequence 是有先后次序的一串。","n":"强调接连不断用 a succession of；强调顺序、次序用 sequence。","m":[
+    {"w":"succession","c":"连续、一连串","f":"接连发生，不强调顺序"},
+    {"w":"sequence","c":"顺序、一连串","f":"有先后次序"}
+  ]},
+  {"id":126,"t":"predominant / notable / marked","c":"三个都表“显著”，predominant 是占主导，notable 是值得注意，marked 是变化明显。","n":"说影响力最大用 predominant；说值得一提用 notable；说变化、差异明显用 marked。","m":[
+    {"w":"predominant","c":"占主导的、主要的","f":"力量或数量占优"},
+    {"w":"notable","c":"显著的、值得注意的","f":"值得一提"},
+    {"w":"marked","c":"明显的、显著的","f":"变化、差异"}
+  ]},
+  {"id":127,"t":"recognize / identify","c":"都表“认出”，recognize 是认出曾见过的人或物，identify 是辨明身份、确认是什么。","n":"见到熟人用 recognize；辨认尸体、嫌犯、问题根源用 identify。","m":[
+    {"w":"recognize","c":"认出、识别","f":"曾经见过"},
+    {"w":"identify","c":"辨认、确认","f":"确定身份或性质"}
+  ]},
+  {"id":128,"t":"ability / capacity / faculty","c":"都表“能力”，ability 是做事的能力，capacity 是容量或潜力，faculty 是心智官能。","n":"说会做什么用 ability；说容纳量、潜力用 capacity；说记忆、判断等官能用 faculty。","m":[
+    {"w":"ability","c":"能力、才能","f":"已具备的做事本领"},
+    {"w":"capacity","c":"容量；能力","f":"容纳量或潜在能力"},
+    {"w":"faculty","c":"官能、能力","f":"心智、感官的功能"}
+  ]},
+  {"id":130,"t":"capable / competent","c":"都表“有能力”，capable 是“做得到”，competent 是“够格、胜任”。","n":"capable of doing 强调有能力做到；competent 强调达到岗位要求。","m":[
+    {"w":"capable","c":"有能力的","f":"capable of，能做到"},
+    {"w":"competent","c":"能胜任的、合格的","f":"达到工作要求"}
+  ]},
+  {"id":131,"t":"arrogant / haughty","c":"都表“傲慢”，arrogant 是自大看不起人，haughty 是出身优越的高傲。","n":"因权势、成功而自大用 arrogant；带贵族式轻蔑用 haughty。","m":[
+    {"w":"arrogant","c":"傲慢的、自大的","f":"看不起别人"},
+    {"w":"haughty","c":"高傲的、目中无人的","f":"带身份优越感"}
+  ]},
+  {"id":132,"t":"modest / humble","c":"都表“谦虚”，modest 是不自夸，humble 是谦逊，也可指地位低。","n":"说自己成绩用 modest；说某人出身卑微、态度谦卑用 humble。","m":[
+    {"w":"modest","c":"谦虚的；适度的","f":"不夸耀"},
+    {"w":"humble","c":"谦逊的；卑微的","f":"态度或地位"}
+  ]},
+  {"id":133,"t":"access / inlet","c":"都涉及“入口”，access 是进入的通道或机会，inlet 是水湾、入口。","n":"说进入权、接近机会用 access；说海湾、机械进气口用 inlet。","m":[
+    {"w":"access","c":"通道；接近的机会","f":"不可数，偏抽象"},
+    {"w":"inlet","c":"水湾；入口","f":"具体，地理或机械"}
+  ]},
+  {"id":134,"t":"contact / connection","c":"都表“联系”，contact 是接触、联络，connection 是关系、连接。","n":"说保持联络用 contact；说人脉、线路连接用 connection。","m":[
+    {"w":"contact","c":"联系、接触","f":"联络行为"},
+    {"w":"connection","c":"联系、关系；连接","f":"人脉或物理连接"}
+  ]},
+  {"id":135,"t":"intimate / private","c":"都表“私”，intimate 是亲密、深入，private 是私人、非公开。","n":"说关系亲密、细节深入用 intimate；说私人财产、私密空间用 private。","m":[
+    {"w":"intimate","c":"亲密的；私人的","f":"关系深"},
+    {"w":"private","c":"私人的、私密的","f":"非公开"}
+  ]},
+  {"id":136,"t":"assess / evaluate","c":"都表“评估”，assess 是估算价值、损失、风险，evaluate 是评价优劣。","n":"估损失、估税额用 assess；评价方案、表现用 evaluate。","m":[
+    {"w":"assess","c":"评估、估算","f":"价值、损失、风险"},
+    {"w":"evaluate","c":"评价、评估","f":"优劣、效果"}
+  ]},
+  {"id":137,"t":"asset / advantage / virtue","c":"三个都表“优点”，asset 是有价值的人或条件，advantage 是竞争优势，virtue 是美德。","n":"说某人、某资源是财富用 asset；说比对手强用 advantage；说品格优点用 virtue。","m":[
+    {"w":"asset","c":"资产；有利条件","f":"人或物有价值"},
+    {"w":"advantage","c":"优势、有利条件","f":"竞争中占优"},
+    {"w":"virtue","c":"美德、优点","f":"道德品质"}
+  ]},
+  {"id":138,"t":"property / belongings","c":"都表“财产”，property 是财产、房产（法律意义），belongings 是随身物品。","n":"说房产、知识产权用 property；说行李、私人物品用 belongings。","m":[
+    {"w":"property","c":"财产、房产","f":"法律意义，不可数"},
+    {"w":"belongings","c":"所有物、随身物品","f":"可数复数"}
+  ]},
+  {"id":140,"t":"trumpet / horn / bugle","c":"都指“号”，trumpet 是小号，horn 是号角或汽车喇叭，bugle 是军号。","n":"乐队小号用 trumpet；汽车喇叭、动物角用 horn；军营作息用 bugle。","m":[
+    {"w":"trumpet","c":"小号、喇叭","f":"乐器"},
+    {"w":"horn","c":"号角；喇叭；角","f":"多义"},
+    {"w":"bugle","c":"军号","f":"军队乐器"}
+  ]},
+  {"id":141,"t":"toe / digit","c":"都指“趾”，toe 是脚趾，digit 是手指或脚趾的术语。","n":"日常说脚趾用 toe；医学、解剖说指/趾用 digit。","m":[
+    {"w":"toe","c":"脚趾","f":"日常"},
+    {"w":"digit","c":"手指、脚趾；数字","f":"术语，也指数字"}
+  ]},
+  {"id":142,"t":"locate / situate","c":"都表“位于”，locate 是确定位置或使坐落，situate 是使位于（正式）。","n":"找位置、选址用 locate；正式描述建筑、城市位于何处用 situate。","m":[
+    {"w":"locate","c":"找出位置；使坐落","f":"也指定位"},
+    {"w":"situate","c":"使位于","f":"正式描述位置"}
+  ]},
+  {"id":143,"t":"immense / gigantic / tremendous","c":"三个都表“巨大”，immense 是程度极大，gigantic 是体积巨大，tremendous 是巨大或极好。","n":"说压力、价值、耐心用 immense；说建筑、动物体型用 gigantic；说影响、成功用 tremendous。","m":[
+    {"w":"immense","c":"巨大的、极大的","f":"程度"},
+    {"w":"gigantic","c":"巨大的","f":"体积"},
+    {"w":"tremendous","c":"巨大的；极好的","f":"程度或评价"}
+  ]},
+  {"id":144,"t":"potential / latent","c":"都表“潜在”，potential 是有可能成为，latent 是已存在但未显现。","n":"说潜在客户、潜力用 potential；说潜伏的疾病、才能用 latent。","m":[
+    {"w":"potential","c":"潜在的、可能的","f":"尚未实现"},
+    {"w":"latent","c":"潜伏的、潜在的","f":"已存在未显露"}
+  ]},
+  {"id":145,"t":"multiple / diverse","c":"都表“多”，multiple 是多个的、复合的，diverse 是种类不同的。","n":"说多重原因、多重身份用 multiple；说文化、物种多样用 diverse。","m":[
+    {"w":"multiple","c":"多个的、复合的","f":"数量多"},
+    {"w":"diverse","c":"多样的、不同的","f":"种类不同"}
+  ]},
+  {"id":146,"t":"spectacular / dramatic","c":"都表“引人注目”，spectacular 是场面壮观，dramatic 是变化戏剧性。","n":"说景色、表演、失败用 spectacular；说变化、转折、下降用 dramatic。","m":[
+    {"w":"spectacular","c":"壮观的、惊人的","f":"视觉或规模"},
+    {"w":"dramatic","c":"戏剧性的、显著的","f":"变化突然"}
+  ]},
+  {"id":147,"t":"thrive / flourish","c":"都表“兴旺”，thrive 是生长、经营得好，flourish 是茂盛、兴盛。","n":"说企业、植物长得好用 thrive；说文化、艺术繁荣用 flourish。","m":[
+    {"w":"thrive","c":"兴旺、茁壮成长","f":"生意、植物"},
+    {"w":"flourish","c":"繁荣、茂盛","f":"也指挥舞"}
+  ]},
+  {"id":148,"t":"replace / displace","c":"都表“取代”，replace 是用新的替换旧的，displace 是把原有的挤走。","n":"换零件、换人用 replace；战争、技术使人流离失所用 displace。","m":[
+    {"w":"replace","c":"取代、替换","f":"用新的顶替"},
+    {"w":"displace","c":"取代；迫使离开","f":"挤出原位置"}
+  ]},
+  {"id":149,"t":"arrange / dispose","c":"都表“布置”，arrange 是安排、排列，dispose 是布置、处理。","n":"安排座位、日程用 arrange；布置兵力、处理事务用 dispose（dispose of）。","m":[
+    {"w":"arrange","c":"安排、排列","f":"计划或摆放"},
+    {"w":"dispose","c":"布置；处理","f":"正式，常接 of"}
+  ]},
+  {"id":151,"t":"verge / margin / fringe / brink","c":"四个都表“边缘”，verge 是濒临某状态，margin 是页边或差额，fringe 是外围，brink 是悬崖边、濒临。","n":"on the verge of 即将；margin 是余量；fringe 是主流之外；on the brink of 多指濒临危险。","m":[
+    {"w":"verge","c":"边缘","f":"on the verge of，即将"},
+    {"w":"margin","c":"页边；差额；余地","f":"余量、利润"},
+    {"w":"fringe","c":"外围、边缘","f":"非主流"},
+    {"w":"brink","c":"边缘","f":"多指危险临界"}
+  ]},
+  {"id":152,"t":"margin / profit","c":"都跟“赚”有关，margin 是利润率、差额，profit 是利润。","n":"说毛利率、差价用 margin；说净利润用 profit。","m":[
+    {"w":"margin","c":"利润空间、差额","f":"比率或差价"},
+    {"w":"profit","c":"利润、收益","f":"金额"}
+  ]},
+  {"id":154,"t":"union / conjunction","c":"都表“联合”，union 是联合、工会，conjunction 是结合、连词。","n":"说工会、联盟用 union；说 in conjunction with 与…共同用 conjunction。","m":[
+    {"w":"union","c":"联合；工会","f":"组织或结合"},
+    {"w":"conjunction","c":"结合；连词","f":"in conjunction with"}
+  ]},
+  {"id":155,"t":"gasp / puff","c":"都表“喘”，gasp 是因惊讶或缺氧猛吸气，puff 是短促喷气。","n":"惊讶、溺水后喘气用 gasp；跑得气喘、抽烟喷烟用 puff。","m":[
+    {"w":"gasp","c":"喘气、倒吸气","f":"突然、用力"},
+    {"w":"puff","c":"喘气；喷气","f":"短促，也指抽烟"}
+  ]},
+  {"id":156,"t":"legend / fable","c":"都指“传说”，legend 是流传的传说（多与历史人物有关），fable 是寓言（含教训）。","n":"说地方传说、传奇人物用 legend；说伊索寓言用 fable。","m":[
+    {"w":"legend","c":"传说、传奇","f":"与历史人物相关"},
+    {"w":"fable","c":"寓言","f":"虚构，含道德教训"}
+  ]},
+  {"id":157,"t":"suspicion / atom","c":"都表“微量”，suspicion 是“一丝”，atom 是微粒。","n":"说一丝怀疑、一点味道用 a suspicion of；说原子、微粒用 atom。","m":[
+    {"w":"suspicion","c":"怀疑；一丝","f":"微量，a suspicion of"},
+    {"w":"atom","c":"原子、微粒","f":"物质单位"}
+  ]},
+  {"id":158,"t":"rob / plunder","c":"都表“抢”，rob 是抢劫某人某地，plunder 是大规模掠夺。","n":"rob sb of sth 是固定搭配；战争、暴乱中的洗劫用 plunder。","m":[
+    {"w":"rob","c":"抢劫、盗窃","f":"rob sb of sth"},
+    {"w":"plunder","c":"掠夺、洗劫","f":"大规模"}
+  ]},
+  {"id":159,"t":"conviction / persuasion","c":"都表“信念”，conviction 是坚定信念，persuasion 是说服或信念（正式）。","n":"说深信不疑用 conviction；说游说、说服用 persuasion。","m":[
+    {"w":"conviction","c":"信念；定罪","f":"坚定相信"},
+    {"w":"persuasion","c":"说服；信念","f":"也指一类主张"}
+  ]},
+  {"id":161,"t":"rid / erase","c":"都表“清除”，rid 是摆脱，erase 是擦除。","n":"get rid of 可接具体或抽象的东西；erase 擦掉字迹、记忆、数据。","m":[
+    {"w":"rid","c":"摆脱、清除","f":"get rid of"},
+    {"w":"erase","c":"擦除、消除","f":"字迹、记录"}
+  ]},
+  {"id":162,"t":"disobey / defy / revolt","c":"都表“违抗”，disobey 是不服从，defy 是公然蔑视，revolt 是反叛。","n":"不遵守规则用 disobey；公然对抗权威用 defy；武装或群体反叛用 revolt。","m":[
+    {"w":"disobey","c":"不服从","f":"规则、命令"},
+    {"w":"defy","c":"违抗、蔑视","f":"公然挑战"},
+    {"w":"revolt","c":"反叛、起义","f":"群体行动"}
+  ]},
+  {"id":163,"t":"obedient / amenable","c":"都表“顺从”，obedient 是听话服从，amenable 是愿意接受、可被引导。","n":"说孩子、士兵听话用 obedient；说愿意接受建议、安排用 amenable to。","m":[
+    {"w":"obedient","c":"服从的、顺从的","f":"听命令"},
+    {"w":"amenable","c":"顺从的、可接受的","f":"amenable to"}
+  ]},
+  {"id":164,"t":"conserve / preserve","c":"都表“保存”，conserve 是节约、保护资源，preserve 是保持原样、防腐。","n":"节能、保护水源用 conserve；保存文物、腌制食品用 preserve。","m":[
+    {"w":"conserve","c":"节约、保护","f":"资源、能源"},
+    {"w":"preserve","c":"保存、保护","f":"原状，也指腌制"}
+  ]},
+  {"id":166,"t":"cosy / snug","c":"都表“舒适”，cosy 是温暖舒适、惬意，snug 是紧凑保暖、贴身。","n":"说房间氛围用 cosy；说小空间紧凑、衣服贴身用 snug。","m":[
+    {"w":"cosy","c":"舒适的、温馨的","f":"氛围"},
+    {"w":"snug","c":"温暖舒适的；紧身的","f":"小而紧凑"}
+  ]},
+  {"id":167,"t":"affect / govern","c":"都表“影响”，affect 是直接作用于，govern 是支配、决定。","n":"说影响结果、情绪用 affect；说规则支配行为用 govern。","m":[
+    {"w":"affect","c":"影响","f":"直接作用"},
+    {"w":"govern","c":"统治；支配","f":"规则、力量决定"}
+  ]},
+  {"id":168,"t":"establish / erect","c":"都表“建立”，establish 是建立机构、制度、关系，erect 是竖起、建造。","n":"建公司、建制度用 establish；建雕像、搭帐篷用 erect。","m":[
+    {"w":"establish","c":"建立、确立","f":"机构、制度、声誉"},
+    {"w":"erect","c":"竖立、建造","f":"建筑物、雕像"}
+  ]},
+  {"id":170,"t":"combine / merge","c":"都表“结合”，combine 是把两者合在一起，merge 是合并成一个整体。","n":"说结合两种方法用 combine；说公司合并、文件合并用 merge。","m":[
+    {"w":"combine","c":"结合、联合","f":"混合但可分辨"},
+    {"w":"merge","c":"合并、融合","f":"成为一个整体"}
+  ]},
+  {"id":171,"t":"sorrow / heartbreak","c":"都表“悲痛”，sorrow 是悲伤、伤心事，heartbreak 是心碎。","n":"说长期的哀伤用 sorrow；说失恋、丧亲的剧痛用 heartbreak。","m":[
+    {"w":"sorrow","c":"悲伤、悲痛","f":"较持久"},
+    {"w":"heartbreak","c":"心碎、极度悲痛","f":"情感打击"}
+  ]},
+  {"id":172,"t":"concept / notion","c":"都表“概念”，concept 是明确、系统的概念，notion 是模糊的想法。","n":"学术、理论概念用 concept；说某人有个想法用 notion，常含不确定。","m":[
+    {"w":"concept","c":"概念、观念","f":"明确、成体系"},
+    {"w":"notion","c":"概念、想法","f":"常指模糊或未证实"}
+  ]},
+  {"id":173,"t":"concept / mentality","c":"都表“思想”，concept 是概念，mentality 是心态、思维方式。","n":"说理论概念用 concept；说群体心理、思维定式用 mentality。","m":[
+    {"w":"concept","c":"概念","f":"抽象定义"},
+    {"w":"mentality","c":"心态、思维方式","f":"群体或个人的心理定式"}
+  ]},
+  {"id":174,"t":"reckon / compute","c":"都表“计算”，reckon 是估算、认为（口语），compute 是精确计算。","n":"说“我估计”用 reckon；说计算机运算用 compute。","m":[
+    {"w":"reckon","c":"认为；估算","f":"口语，粗略"},
+    {"w":"compute","c":"计算、估算","f":"精确，技术性"}
+  ]},
+  {"id":175,"t":"fabricate / erect","c":"都表“建造”，fabricate 是制造、装配，也指捏造，erect 是竖立建造。","n":"说工厂预制、编造故事用 fabricate；说建楼、立碑用 erect。","m":[
+    {"w":"fabricate","c":"制造；捏造","f":"工业或造假"},
+    {"w":"erect","c":"建造、竖立","f":"建筑"}
+  ]},
+  {"id":176,"t":"abuse / maltreat","c":"都表“虐待”，abuse 是滥用或虐待，maltreat 是虐待、粗暴对待。","n":"说滥用权力、虐待儿童用 abuse；说肉体上的虐待用 maltreat。","m":[
+    {"w":"abuse","c":"滥用；虐待","f":"权力、药物、人"},
+    {"w":"maltreat","c":"虐待、粗暴对待","f":"身体"}
+  ]},
+  {"id":177,"t":"deceive / cheat / bluff","c":"三个都表“骗”，deceive 是使人误信，cheat 是作弊、骗取，bluff 是虚张声势。","n":"说被骗、被误导用 deceive；说考试作弊、骗钱用 cheat；说虚张声势吓唬用 bluff。","m":[
+    {"w":"deceive","c":"欺骗、误导","f":"使人相信假的"},
+    {"w":"cheat","c":"欺骗、作弊","f":"规则、钱财"},
+    {"w":"bluff","c":"虚张声势","f":"假装强大"}
+  ]},
+  {"id":178,"t":"endow / donate","c":"都表“捐赠”，endow 是捐赠基金、赋予天赋，donate 是捐钱捐物。","n":"说捐资设教授职位、天赋用 endow；说献血、捐款用 donate。","m":[
+    {"w":"endow","c":"捐赠；赋予","f":"基金、天赋"},
+    {"w":"donate","c":"捐赠","f":"钱物、血液"}
+  ]},
+  {"id":179,"t":"talent / aptitude","c":"都表“天资”，talent 是天赋才能，aptitude 是学习的资质、倾向。","n":"说某人有音乐天赋用 talent；说适合学语言、适合某工作用 aptitude for。","m":[
+    {"w":"talent","c":"天赋、才能","f":"已显现的出众能力"},
+    {"w":"aptitude","c":"天资、倾向","f":"学习与适应能力"}
+  ]},
+  {"id":181,"t":"encouragement / incentive","c":"都表“鼓励”，encouragement 是精神上的鼓励，incentive 是激励因素、诱因。","n":"说家人鼓励用 encouragement；说税收优惠、奖金激励用 incentive。","m":[
+    {"w":"encouragement","c":"鼓励、激励","f":"言语与支持"},
+    {"w":"incentive","c":"激励、诱因","f":"利益驱动"}
+  ]},
+  {"id":183,"t":"campaign / crusade","c":"都表“运动”，campaign 是有组织的活动，crusade 是带有强烈信念的运动。","n":"说广告、选举、环保活动用 campaign；说反腐、禁烟等道德色彩强的运动用 crusade。","m":[
+    {"w":"campaign","c":"运动、战役","f":"有组织、有目标"},
+    {"w":"crusade","c":"运动","f":"信念色彩强"}
+  ]},
+  {"id":184,"t":"cancel / undo","c":"都表“取消”，cancel 是取消预订、活动，undo 是撤销已做的操作或影响。","n":"说取消航班、订单用 cancel；说撤销上一步、消除影响用 undo。","m":[
+    {"w":"cancel","c":"取消","f":"预订、安排"},
+    {"w":"undo","c":"撤销、解开","f":"已发生的操作"}
+  ]},
+  {"id":185,"t":"compromise / concession","c":"都表“让步”，compromise 是双方各让一步的妥协，concession 是一方作出的让步。","n":"说双方达成折中方案用 compromise；说谈判中单方让步用 concession。","m":[
+    {"w":"compromise","c":"妥协、折中","f":"双方"},
+    {"w":"concession","c":"让步、特许","f":"单方"}
+  ]},
+  {"id":186,"t":"wage / earnings","c":"都表“工资”，wage 是按小时、按件计的工资，earnings 是收入、收益。","n":"说最低工资、日薪用 wage（常用复数）；说公司收益、个人总收入用 earnings。","m":[
+    {"w":"wage","c":"工资","f":"计时计件，常用复数"},
+    {"w":"earnings","c":"收入、收益","f":"总额"}
+  ]}
+]

@@ -1,0 +1,217 @@
+[
+  {"id":249,"t":"conclusion / ending","c":"都表“结尾”，conclusion 是结论、正式结束，ending 是故事或事件的结局。","n":"说得出结论、会议结束用 conclusion；说小说、电影的结局用 ending。","m":[
+    {"w":"conclusion","c":"结论；结尾","f":"正式收尾或推论结果"},
+    {"w":"ending","c":"结局、结尾","f":"故事、事件"}
+  ]},
+  {"id":250,"t":"dispute / strife","c":"都表“争”，dispute 是具体争执，strife 是长期纷争、冲突。","n":"说劳资、贸易争执用 dispute；说社会动荡、长期不和用 strife。","m":[
+    {"w":"dispute","c":"争执、纠纷","f":"具体、双方"},
+    {"w":"strife","c":"纷争、冲突","f":"长期、群体"}
+  ]},
+  {"id":251,"t":"destiny / fate","c":"都表“命运”，destiny 是注定的人生走向，fate 是人力不可控的结局。","n":"说使命感、命中注定用 destiny；说厄运、无法逃脱的结局用 fate。","m":[
+    {"w":"destiny","c":"命运、天命","f":"注定的走向，可含志向"},
+    {"w":"fate","c":"命运、结局","f":"不可控，常指厄运"}
+  ]},
+  {"id":253,"t":"journal / log","c":"都表“日志”，journal 是日记、期刊（正式），log 是记录表、航行日志。","n":"说学术期刊、个人日记用 journal；说系统日志、值班记录用 log。","m":[
+    {"w":"journal","c":"日记；期刊","f":"正式、成册"},
+    {"w":"log","c":"日志、记录","f":"逐条记录"}
+  ]},
+  {"id":254,"t":"hug / embrace","c":"都表“拥抱”，hug 是亲密地紧抱，embrace 是拥抱（正式）或包含。","n":"说朋友紧抱用 hug；说正式拥抱、接受某种思想用 embrace。","m":[
+    {"w":"hug","c":"拥抱、紧抱","f":"亲密、用力"},
+    {"w":"embrace","c":"拥抱；包含；接受","f":"正式，也可抽象"}
+  ]},
+  {"id":255,"t":"naive / credulous","c":"都表“天真”，naive 是缺乏经验，credulous 是轻信易骗。","n":"说想法天真用 naive；说轻易相信别人用 credulous。","m":[
+    {"w":"naive","c":"天真的、幼稚的","f":"缺乏经验"},
+    {"w":"credulous","c":"轻信的、易受骗的","f":"容易相信"}
+  ]},
+  {"id":256,"t":"naive / childish","c":"都表“幼稚”，naive 是天真的（中性），childish 是孩子气的（贬义）。","n":"说不懂世故用 naive；说行为不成熟、耍脾气用 childish。","m":[
+    {"w":"naive","c":"天真的、幼稚的","f":"中性，缺乏经验"},
+    {"w":"childish","c":"孩子气的、幼稚的","f":"贬义，不成熟"}
+  ]},
+  {"id":257,"t":"astound / appall","c":"都表“使震惊”，astound 是惊讶赞叹，appall 是惊骇厌恶。","n":"说成绩、消息令人震惊用 astound；说暴行、条件令人震惊用 appall。","m":[
+    {"w":"astound","c":"使震惊、使大吃一惊","f":"惊讶，可含赞叹"},
+    {"w":"appall","c":"使惊骇","f":"恐惧厌恶"}
+  ]},
+  {"id":258,"t":"wrap / scarf","c":"都指“围巾”，wrap 是披肩、围裹物，scarf 是围巾。","n":"说披肩式的大围巾用 wrap；说普通围巾用 scarf。","m":[
+    {"w":"wrap","c":"披肩、围巾；包装","f":"可围裹的大块织物"},
+    {"w":"scarf","c":"围巾、披巾","f":"颈部服饰"}
+  ]},
+  {"id":259,"t":"classic / orthodox","c":"都表“传统”，classic 是经典的、典范的，orthodox 是正统的、公认的。","n":"说经典作品、典型案例用 classic；说正统教义、传统做法用 orthodox。","m":[
+    {"w":"classic","c":"经典的、传统的","f":"典范，质量高"},
+    {"w":"orthodox","c":"正统的、传统的","f":"公认、合乎规范"}
+  ]},
+  {"id":261,"t":"limp / inert","c":"都表“无生气”，limp 是身体软弱无力，inert 是惰性、不活动。","n":"说瘫软的手臂、无力的握手用 limp；说化学惰性、体制僵化用 inert。","m":[
+    {"w":"limp","c":"软弱的、无生气的","f":"身体无力"},
+    {"w":"inert","c":"无生气的；惰性的","f":"不活动、不反应"}
+  ]},
+  {"id":262,"t":"nasty / foul","c":"都表“令人不快”，nasty 是讨厌、恶劣，foul 是难闻、污浊、犯规。","n":"说态度恶劣、天气糟糕用 nasty；说气味、水质污浊用 foul。","m":[
+    {"w":"nasty","c":"讨厌的、恶劣的","f":"态度、情况"},
+    {"w":"foul","c":"难闻的、污浊的；犯规","f":"气味、水质、规则"}
+  ]},
+  {"id":263,"t":"landscape / panorama","c":"都表“景”，landscape 是陆上风景，panorama 是开阔的全景。","n":"说乡村风景、风景画用 landscape；说山顶俯瞰的全景用 panorama。","m":[
+    {"w":"landscape","c":"风景、景色","f":"陆上景观"},
+    {"w":"panorama","c":"全景、概观","f":"开阔视野"}
+  ]},
+  {"id":264,"t":"earnest / conscientious","c":"都表“认真”，earnest 是态度诚挚，conscientious 是尽责、一丝不苟。","n":"说诚恳的请求、认真的态度用 earnest；说工作负责、按规矩办事用 conscientious。","m":[
+    {"w":"earnest","c":"认真的、诚挚的","f":"态度"},
+    {"w":"conscientious","c":"认真的、尽责的","f":"责任与细节"}
+  ]},
+  {"id":265,"t":"reel / scroll","c":"都指“卷”，reel 是卷筒、线轴，scroll 是纸卷、卷轴。","n":"说胶片盘、钓线轮用 reel；说古书卷轴、页面滚动用 scroll。","m":[
+    {"w":"reel","c":"卷筒、卷轴","f":"线、胶片"},
+    {"w":"scroll","c":"卷轴、纸卷","f":"纸张、书画"}
+  ]},
+  {"id":266,"t":"diligent / industrious","c":"都表“勤奋”，diligent 是勤勉细心，industrious 是勤劳、不停工作。","n":"说学习用功、工作细心用 diligent；说民族勤劳、工厂不停产用 industrious。","m":[
+    {"w":"diligent","c":"勤奋的、用功的","f":"细心、持续"},
+    {"w":"industrious","c":"勤劳的","f":"不停工作"}
+  ]},
+  {"id":267,"t":"moist / humid","c":"都表“湿”，moist 是微湿、适宜湿润，humid 是空气潮湿闷热。","n":"说蛋糕湿润、皮肤保湿用 moist；说天气闷热潮湿用 humid。","m":[
+    {"w":"moist","c":"潮湿的、湿润的","f":"程度轻，多含适宜"},
+    {"w":"humid","c":"潮湿的","f":"空气，闷热"}
+  ]},
+  {"id":268,"t":"stammer / stutter","c":"都表“口吃”，stammer 是因紧张或习惯结巴，stutter 是言语障碍。","n":"说紧张得说不清用 stammer；说医学上的口吃用 stutter。","m":[
+    {"w":"stammer","c":"结巴、口吃","f":"紧张或习惯"},
+    {"w":"stutter","c":"口吃","f":"言语障碍"}
+  ]},
+  {"id":269,"t":"vertical / perpendicular / upright","c":"三个都表“直”，vertical 是竖直方向，perpendicular 是成直角，upright 是直立姿态。","n":"说垂直电梯、纵轴用 vertical；说两线成直角用 perpendicular；说人站直、柱子立着用 upright。","m":[
+    {"w":"vertical","c":"垂直的、竖直的","f":"方向"},
+    {"w":"perpendicular","c":"垂直的、成直角的","f":"几何关系"},
+    {"w":"upright","c":"直立的；正直的","f":"姿态"}
+  ]},
+  {"id":271,"t":"roar / growl","c":"都表“吼”，roar 是大声吼叫、轰鸣，growl 是低沉的吼。","n":"说狮子咆哮、引擎轰鸣用 roar；说狗低吼、肚子咕咕叫用 growl。","m":[
+    {"w":"roar","c":"吼叫、轰鸣","f":"音量大的持续声"},
+    {"w":"growl","c":"低吼、咆哮","f":"低沉、带威胁"}
+  ]},
+  {"id":273,"t":"brisk / high-spirited","c":"都表“有活力”，brisk 是行动轻快、生意兴隆，high-spirited 是情绪高涨。","n":"说步伐轻快、市场活跃用 brisk；说马、孩子兴奋用 high-spirited。","m":[
+    {"w":"brisk","c":"轻快的、兴旺的","f":"行动或市场"},
+    {"w":"high-spirited","c":"生气勃勃的、兴高采烈的","f":"情绪"}
+  ]},
+  {"id":274,"t":"grateful / indebted","c":"都表“感激”，grateful 是心里感谢，indebted 是欠人情、受恩惠。","n":"说谢谢帮助用 grateful；说欠某人人情、必须报答用 indebted to。","m":[
+    {"w":"grateful","c":"感激的","f":"情感"},
+    {"w":"indebted","c":"感激的；负债的","f":"欠人情或钱"}
+  ]},
+  {"id":275,"t":"steep / perpendicular","c":"都跟“陡”有关，steep 是坡度陡，perpendicular 是垂直成直角。","n":"说山坡陡、价格暴涨用 steep；说墙面与地面垂直用 perpendicular。","m":[
+    {"w":"steep","c":"陡峭的；急剧的","f":"坡度"},
+    {"w":"perpendicular","c":"垂直的、成直角的","f":"几何"}
+  ]},
+  {"id":276,"t":"pledge / vow","c":"都表“誓言”，pledge 是正式承诺、保证，vow 是庄严誓约。","n":"说捐款承诺、政治保证用 pledge；说婚誓、誓言用 vow。","m":[
+    {"w":"pledge","c":"承诺、保证；誓言","f":"正式"},
+    {"w":"vow","c":"誓言、誓约","f":"庄严、情感重"}
+  ]},
+  {"id":277,"t":"ferment / unrest","c":"都表“动荡”，ferment 是情绪、社会的酝酿动荡，unrest 是不安、动乱。","n":"说社会暗流涌动用 ferment；说罢工、抗议的动乱用 unrest。","m":[
+    {"w":"ferment","c":"动荡、骚动","f":"情绪酝酿"},
+    {"w":"unrest","c":"不安、动乱","f":"社会秩序"}
+  ]},
+  {"id":278,"t":"moor / heath","c":"都指“荒野”，moor 是英式高沼荒原，heath 是灌木荒地。","n":"说英格兰荒原用 moor；说石楠荒地用 heath。","m":[
+    {"w":"moor","c":"荒野、沼地","f":"英式，多雾"},
+    {"w":"heath","c":"荒地、荒野","f":"灌木植被"}
+  ]},
+  {"id":279,"t":"preface / foreword","c":"都是“前言”，preface 是作者自序，foreword 是他人作序。","n":"说作者说明写作缘由用 preface；说名家作序用 foreword。","m":[
+    {"w":"preface","c":"前言、序","f":"作者本人写"},
+    {"w":"foreword","c":"前言、序言","f":"他人撰写"}
+  ]},
+  {"id":280,"t":"dock / quay / wharf","c":"都指“码头”，dock 是船坞、装卸区，quay 是沿岸码头，wharf 是突堤码头。","n":"说修船船坞、集装箱码头用 dock；说沿河的石砌码头用 quay；说伸入水中的装卸码头用 wharf。","m":[
+    {"w":"dock","c":"船坞、码头","f":"修船或装卸区"},
+    {"w":"quay","c":"码头","f":"沿岸平行"},
+    {"w":"wharf","c":"码头","f":"突堤，装卸用"}
+  ]},
+  {"id":281,"t":"slander / blacken","c":"都表“诋毁”，slander 是口头诽谤，blacken 是抹黑名声。","n":"说造谣中伤、诽谤用 slander；说抹黑某人名誉用 blacken sb's name。","m":[
+    {"w":"slander","c":"诽谤、诋毁","f":"口头，法律意义"},
+    {"w":"blacken","c":"抹黑、诋毁","f":"名誉"}
+  ]},
+  {"id":282,"t":"vein / mode","c":"都表“方式”，vein 是风格、脉络（in the same vein），mode 是模式、方式。","n":"说风格延续、语气一致用 vein；说交通方式、运行模式用 mode。","m":[
+    {"w":"vein","c":"风格、脉络；静脉","f":"in the same vein"},
+    {"w":"mode","c":"方式、模式","f":"运行或行为方式"}
+  ]},
+  {"id":283,"t":"stall / booth","c":"都指“摊位”，stall 是集市摊位，booth 是亭子、隔间、展位。","n":"说菜市场摊位、货摊用 stall；说电话亭、投票亭、展位用 booth。","m":[
+    {"w":"stall","c":"摊位、货摊","f":"集市"},
+    {"w":"booth","c":"亭、隔间、展位","f":"围合空间"}
+  ]},
+  {"id":285,"t":"landmark / signpost","c":"都跟“路标”有关，landmark 是地标、里程碑，signpost 是指示牌。","n":"说城市地标、历史里程碑用 landmark；说路口指示方向的牌用 signpost。","m":[
+    {"w":"landmark","c":"地标；里程碑","f":"显著标志或事件"},
+    {"w":"signpost","c":"路标、指示牌","f":"指路"}
+  ]},
+  {"id":287,"t":"gale / gust","c":"都表“风”，gale 是八级大风，gust 是一阵突发的风。","n":"说气象预警的大风用 gale；说突然刮起的一阵风用 gust。","m":[
+    {"w":"gale","c":"大风","f":"持续、强度大"},
+    {"w":"gust","c":"阵风","f":"短促、突发"}
+  ]},
+  {"id":288,"t":"gulf / bay","c":"都指“海湾”，gulf 是大型海湾，bay 是较小的海湾。","n":"说波斯湾、墨西哥湾用 gulf；说小海湾、停泊湾用 bay。","m":[
+    {"w":"gulf","c":"海湾；鸿沟","f":"规模大，也可指分歧"},
+    {"w":"bay","c":"海湾；隔间","f":"规模较小"}
+  ]},
+  {"id":289,"t":"creek / brook","c":"都指“小溪”，creek 是美式小溪、英式小河口，brook 是小溪。","n":"说美式乡间小溪用 creek；说英式文学描写的小溪用 brook。","m":[
+    {"w":"creek","c":"小溪；小湾","f":"美式常用"},
+    {"w":"brook","c":"小溪","f":"英式，文学色彩"}
+  ]},
+  {"id":291,"t":"molecule / atom / speck","c":"三个都表“微粒”，molecule 是分子，atom 是原子，speck 是微小颗粒。","n":"说化学分子用 molecule；说原子能、原子用 atom；说一粒灰尘、一点污渍用 speck。","m":[
+    {"w":"molecule","c":"分子","f":"化学结构"},
+    {"w":"atom","c":"原子","f":"物质基本单位"},
+    {"w":"speck","c":"微粒、斑点","f":"肉眼可见的小点"}
+  ]},
+  {"id":292,"t":"generator / dynamo","c":"都指“发电机”，generator 是通用发电机，dynamo 是旧式直流发电机、也指精力充沛的人。","n":"说备用发电机、代码生成器用 generator；说自行车发电机、活力人物用 dynamo。","m":[
+    {"w":"generator","c":"发电机、发生器","f":"通用"},
+    {"w":"dynamo","c":"发电机；精力充沛的人","f":"旧称或比喻"}
+  ]},
+  {"id":293,"t":"proverb / axiom","c":"都指“格言”，proverb 是民间谚语，axiom 是自明的公理。","n":"说“早起的鸟儿有虫吃”用 proverb；说数学、逻辑公理用 axiom。","m":[
+    {"w":"proverb","c":"谚语、格言","f":"民间流传"},
+    {"w":"axiom","c":"公理、格言","f":"不证自明"}
+  ]},
+  {"id":294,"t":"discourse / thesis","c":"都跟“论述”有关，discourse 是话语、论述（正式），thesis 是论文、论点。","n":"说学术话语、公开论述用 discourse；说学位论文、核心论点是 thesis。","m":[
+    {"w":"discourse","c":"论述、话语","f":"正式，语言层面"},
+    {"w":"thesis","c":"论文；论点","f":"学术"}
+  ]},
+  {"id":296,"t":"leaflet / handout","c":"都指“传单”，leaflet 是单页印刷品，handout 是免费散发的材料、讲义。","n":"说街头派发的单页传单用 leaflet；说会上发的讲义、救济品用 handout。","m":[
+    {"w":"leaflet","c":"传单、小册子","f":"单页印刷"},
+    {"w":"handout","c":"散发材料、讲义；施舍物","f":"免费发放"}
+  ]},
+  {"id":297,"t":"removal / deposition","c":"都含“免职”，removal 是撤职、移走，deposition 是免职、作证、沉积。","n":"说撤职、搬迁用 removal；说法律证词、沉积物用 deposition。","m":[
+    {"w":"removal","c":"移除、免职","f":"通用"},
+    {"w":"deposition","c":"免职；证词；沉积","f":"正式或地质"}
+  ]},
+  {"id":298,"t":"tumult / uproar","c":"都表“喧闹”，tumult 是嘈杂骚动（也可指心绪），uproar 是喧嚷、强烈抗议。","n":"说人群骚动、心绪翻腾用 tumult；说公众哗然、会场大乱用 uproar。","m":[
+    {"w":"tumult","c":"喧哗、骚动","f":"混乱嘈杂"},
+    {"w":"uproar","c":"喧闹、哗然","f":"含抗议"}
+  ]},
+  {"id":299,"t":"overjoyed / hearty","c":"都含“高兴”，overjoyed 是狂喜，hearty 是热情爽朗、丰盛的。","n":"说听到好消息欣喜若狂用 overjoyed；说热情的欢迎、丰盛的一餐用 hearty。","m":[
+    {"w":"overjoyed","c":"兴高采烈的、狂喜的","f":"情绪极强"},
+    {"w":"hearty","c":"热情友好的；丰盛的","f":"态度或饭菜"}
+  ]},
+  {"id":301,"t":"barbaric / ferocious","c":"都表“残暴”，barbaric 是野蛮、不文明，ferocious 是凶猛、攻击性强。","n":"说野蛮刑罚、粗野行为用 barbaric；说猛兽、猛烈攻击用 ferocious。","m":[
+    {"w":"barbaric","c":"野蛮的、残暴的","f":"不文明"},
+    {"w":"ferocious","c":"凶猛的、残暴的","f":"攻击性"}
+  ]},
+  {"id":302,"t":"courageous / valiant","c":"都表“勇敢”，courageous 是面对危险有勇气，valiant 是英勇（战斗、崇高）。","n":"说敢于发声、面对疾病用 courageous；说英勇作战、奋力抢救用 valiant。","m":[
+    {"w":"courageous","c":"勇敢的、无畏的","f":"面对危险"},
+    {"w":"valiant","c":"英勇的","f":"战斗、壮举"}
+  ]},
+  {"id":303,"t":"steadfast / sturdy","c":"都表“坚定”，steadfast 是信念、忠诚不动摇，sturdy 是结构结实，也可指坚定。","n":"说立场坚定、忠贞不渝用 steadfast；说桌子结实、体格健壮用 sturdy。","m":[
+    {"w":"steadfast","c":"坚定的、不动摇的","f":"信念、忠诚"},
+    {"w":"sturdy","c":"结实的、强健的","f":"结构、身体"}
+  ]},
+  {"id":304,"t":"lofty / high-rise","c":"都表“高”，lofty 是高耸、崇高或高傲，high-rise 是高层的（建筑）。","n":"说崇高理想、高耸山峰用 lofty；说高层公寓、高楼用 high-rise。","m":[
+    {"w":"lofty","c":"高耸的；崇高的；高傲的","f":"多义"},
+    {"w":"high-rise","c":"高层的、高耸的","f":"建筑"}
+  ]},
+  {"id":305,"t":"credulous / gullible","c":"都表“易受骗”，credulous 是轻信（容易相信说法），gullible 是易上当（容易被人骗）。","n":"说轻信谣言用 credulous；说被骗子耍得团团转用 gullible。","m":[
+    {"w":"credulous","c":"轻信的","f":"容易相信"},
+    {"w":"gullible","c":"易受骗的","f":"容易上当"}
+  ]},
+  {"id":306,"t":"impersonal / aloof","c":"都表“冷淡”，impersonal 是无人情味、客观，aloof 是疏远、保持距离。","n":"说公文冷淡、制度无人情用 impersonal；说某人不合群、冷淡用 aloof。","m":[
+    {"w":"impersonal","c":"无人情味的、客观的","f":"态度或氛围"},
+    {"w":"aloof","c":"冷淡的、疏远的","f":"人际距离"}
+  ]},
+  {"id":307,"t":"hypocritical / pious","c":"都含“伪”，hypocritical 是伪善、言行不一，pious 是虔诚（也可讽指伪虔诚）。","n":"说当面一套背后一套用 hypocritical；说表面虔诚用 pious。","m":[
+    {"w":"hypocritical","c":"伪善的、虚伪的","f":"言行不一"},
+    {"w":"pious","c":"虔诚的；伪虔诚的","f":"宗教表象"}
+  ]},
+  {"id":308,"t":"conceited / complacent","c":"都表“自满”，conceited 是自负、自视过高，complacent 是安于现状、不思进取。","n":"说某人爱炫耀、看不起人用 conceited；说满足于现有成绩、放松警惕用 complacent。","m":[
+    {"w":"conceited","c":"自负的、自满的","f":"骄傲，与人比较"},
+    {"w":"complacent","c":"自满的、自得的","f":"安于现状"}
+  ]},
+  {"id":309,"t":"cordial / hearty","c":"都表“热情”，cordial 是诚恳友好（正式），hearty 是爽朗热情、丰盛。","n":"说正式会见、友好关系用 cordial；说爽朗的笑声、丰盛的一餐用 hearty。","m":[
+    {"w":"cordial","c":"热情友好的、热诚的","f":"正式"},
+    {"w":"hearty","c":"热情友好的；丰盛的","f":"爽朗或饭菜"}
+  ]},
+  {"id":310,"t":"thoroughfare / boulevard","c":"都指“大街”，thoroughfare 是通道、主干道，boulevard 是林荫大道。","n":"说交通干道、禁止通行用 thoroughfare；说城市宽阔的林荫大道用 boulevard。","m":[
+    {"w":"thoroughfare","c":"大街、通道","f":"交通功能"},
+    {"w":"boulevard","c":"林荫大道","f":"宽阔、景观"}
+  ]}
+]

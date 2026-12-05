@@ -1,0 +1,5388 @@
+{
+ "groups": [
+  {
+   "id": 1,
+   "t": "resistant / proof",
+   "c": "两者都能表示“抗、防”，但 resistant 说“有抵抗力”，proof 说“经得住、防得住”。",
+   "n": "resistant 常接 to（be resistant to disease）；proof 常接 against，更多以 -proof 构成复合形容词（waterproof、fireproof）。",
+   "m": [
+    {
+     "w": "resistant",
+     "c": "有抵抗力的、抗…的",
+     "f": "主语多为人、植物、材料，强调能抵抗"
+    },
+    {
+     "w": "proof",
+     "c": "防…的、耐…的",
+     "f": "强调经得住、不被穿透，多构成复合词"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "t": "license / permission",
+   "c": "都能译“许可”，但 license 是官方发给的证照，permission 是别人给的允许。",
+   "n": "要“执照、许可证”用 license（英式名词拼 licence）；只是“同意你做”用 permission",
+   "m": [
+    {
+     "w": "license",
+     "c": "许可证、执照；批准",
+     "f": "官方、可出示的凭证"
+    },
+    {
+     "w": "permission",
+     "c": "允许、准许",
+     "f": "口头或书面的同意，不可数"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "t": "respectable / honourable",
+   "c": "都含褒义，respectable 是“受人尊重、体面”，honourable 是“品格正直、光荣”。",
+   "n": "评价社会身份与体统用 respectable；评价道德品格用 honourable",
+   "m": [
+    {
+     "w": "respectable",
+     "c": "可敬的、体面的",
+     "f": "社会评价：身份、行为合乎体统"
+    },
+    {
+     "w": "honourable",
+     "c": "光荣的、正直的",
+     "f": "道德品格：诚实、守约、有尊严"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "t": "essential / indispensable",
+   "c": "都表“必不可少”，essential 侧重“本质必需”，indispensable 侧重“不可替代”。",
+   "n": "说某要素缺了就不成立用 essential；说某人某物无可替代用 indispensable",
+   "m": [
+    {
+     "w": "essential",
+     "c": "必不可少的；本质的",
+     "f": "缺了就不成立，也可指核心要素"
+    },
+    {
+     "w": "indispensable",
+     "c": "不可或缺的",
+     "f": "人或物不可替代，常指帮手、工具"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "t": "prohibit / forbid / ban",
+   "c": "三者都“禁止”，差别在谁禁止、怎么禁。",
+   "n": "法规条文用 prohibit；家长、校规用 forbid；官方全面取缔用 ban",
+   "m": [
+    {
+     "w": "prohibit",
+     "c": "依法规、规章禁止",
+     "f": "正式，prohibit sb from doing"
+    },
+    {
+     "w": "forbid",
+     "c": "不许、禁止",
+     "f": "个人或规定，forbid sb to do"
+    },
+    {
+     "w": "ban",
+     "c": "明令取缔",
+     "f": "官方全面禁止某物、某行为"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "t": "custody / detention",
+   "c": "都涉及“关押”，custody 是扣留或监护权，detention 是被拘留的状态。",
+   "n": "警方扣人、父母监护用 custody；强调被关着的期间用 detention",
+   "m": [
+    {
+     "w": "custody",
+     "c": "监护权；拘留",
+     "f": "警方扣留、父母监护"
+    },
+    {
+     "w": "detention",
+     "c": "拘留、关押",
+     "f": "被限制自由的期间，也可指课后留堂"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "t": "moreover / furthermore",
+   "c": "都是书面递进，moreover 更强调“而且更进一步”，furthermore 更中性正式。",
+   "n": "追加更强的理由用 moreover；平铺列举论据用 furthermore",
+   "m": [
+    {
+     "w": "moreover",
+     "c": "而且、此外",
+     "f": "在前述基础上再加一层理由"
+    },
+    {
+     "w": "furthermore",
+     "c": "此外、而且",
+     "f": "正式列举，追加论据"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "t": "distinct / definite",
+   "c": "distinct 是“分得清、明显不同”，definite 是“确定、不含糊”。",
+   "n": "强调可区分用 distinct；强调不模糊、有定论用 definite",
+   "m": [
+    {
+     "w": "distinct",
+     "c": "清楚的；截然不同的",
+     "f": "可辨、可区分"
+    },
+    {
+     "w": "definite",
+     "c": "明确的、确定的",
+     "f": "边界清楚、不留疑问"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "t": "separate / respective",
+   "c": "separate 说“分开的”，respective 说“各自的”，位置和用法都不同。",
+   "n": "respective 只作定语，后接复数名词；separate 还可作动词",
+   "m": [
+    {
+     "w": "separate",
+     "c": "分开的、单独的",
+     "f": "彼此分离，可作动词"
+    },
+    {
+     "w": "respective",
+     "c": "各自的",
+     "f": "只作定语，后接复数名词"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "t": "revise / amend",
+   "c": "都指“改”，revise 改内容、改版，amend 改条款、改法案。",
+   "n": "改书稿、改计划用 revise；改法律条文、合同条款用 amend",
+   "m": [
+    {
+     "w": "revise",
+     "c": "修订、修改；复习",
+     "f": "内容调整、出新版"
+    },
+    {
+     "w": "amend",
+     "c": "修正、修订",
+     "f": "正式文本、法律条款的小幅修改"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "t": "apply / implement",
+   "c": "apply 是“用上去”，implement 是“落下来”。",
+   "n": "把理论、方法用于某处用 apply；让政策、方案真正运行用 implement",
+   "m": [
+    {
+     "w": "apply",
+     "c": "应用、适用；申请",
+     "f": "把理论、规则用于实际"
+    },
+    {
+     "w": "implement",
+     "c": "实施、执行",
+     "f": "让政策、计划真正运行"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "t": "abound / teem",
+   "c": "都表“大量存在”，abound 可抽象可具体，teem 强调密集涌动。",
+   "n": "机会、资源多用 abound；鱼群、人流密集用 teem",
+   "m": [
+    {
+     "w": "abound",
+     "c": "大量存在、富于",
+     "f": "abound in/with，可指机会、资源"
+    },
+    {
+     "w": "teem",
+     "c": "充满、密集",
+     "f": "teem with，多指生物、人流密集"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "t": "sufficient / ample",
+   "c": "sufficient 是“够用”，ample 是“富余”。",
+   "n": "刚好达标用 sufficient；明显有余用 ample",
+   "m": [
+    {
+     "w": "sufficient",
+     "c": "足够的",
+     "f": "达到需要的下限"
+    },
+    {
+     "w": "ample",
+     "c": "充足的、宽裕的",
+     "f": "有余量，也指空间宽敞"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "t": "criterion / yardstick",
+   "c": "都是“标准”，criterion 是评判依据，yardstick 是衡量的尺子（比喻）。",
+   "n": "学术、正式场合的判断依据用 criterion（复数 criteria）；比喻衡量尺度用 yardstick",
+   "m": [
+    {
+     "w": "criterion",
+     "c": "标准、准则",
+     "f": "判断优劣的依据，复数 criteria"
+    },
+    {
+     "w": "yardstick",
+     "c": "衡量标准、尺度",
+     "f": "比喻用法，用来量度其他事物"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "t": "feasible / practicable",
+   "c": "feasible 是“做得到”，practicable 是“行得通”。",
+   "n": "技术上、条件上能实现用 feasible；实际可操作、不违现实用 practicable",
+   "m": [
+    {
+     "w": "feasible",
+     "c": "可行的",
+     "f": "技术上、条件上能实现"
+    },
+    {
+     "w": "practicable",
+     "c": "行得通的",
+     "f": "实际可操作，不违背现实条件"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "t": "emphasize / underline",
+   "c": "都表“强调”，emphasize 靠说，underline 靠标出来。",
+   "n": "用言语突出用 emphasize；让某点更醒目、或字面划线用 underline",
+   "m": [
+    {
+     "w": "emphasize",
+     "c": "强调",
+     "f": "用言语、行动突出重要性"
+    },
+    {
+     "w": "underline",
+     "c": "强调；在…下划线",
+     "f": "让某点更醒目，也指字面划线"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "t": "strain / breed",
+   "c": "都指“品种”，strain 多为微生物、植物品系，breed 多为动物品种。",
+   "n": "病毒、细菌、作物变种用 strain；狗、马、牛的培育品种用 breed",
+   "m": [
+    {
+     "w": "strain",
+     "c": "品系、品种",
+     "f": "病毒、细菌、植物的变种"
+    },
+    {
+     "w": "breed",
+     "c": "品种",
+     "f": "动物（尤指狗、马、牛）的培育品种"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "t": "consistent / congruent",
+   "c": "consistent 说“前后一致”，congruent 说“彼此相合”。",
+   "n": "言行、数据不矛盾用 consistent；两者吻合、几何全等用 congruent",
+   "m": [
+    {
+     "w": "consistent",
+     "c": "一致的、连贯的",
+     "f": "言行、数据前后不矛盾"
+    },
+    {
+     "w": "congruent",
+     "c": "相合的、全等的",
+     "f": "两者吻合，几何中指全等"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "t": "obvious / evident / manifest",
+   "c": "都表“明显”，obvious 一眼看出，evident 有据可证，manifest 公开显露。",
+   "n": "不需解释用 obvious；有迹象、证据用 evident；正式文书说公开显露用 manifest",
+   "m": [
+    {
+     "w": "obvious",
+     "c": "显而易见的",
+     "f": "不需要解释"
+    },
+    {
+     "w": "evident",
+     "c": "明显的",
+     "f": "有证据、迹象支撑"
+    },
+    {
+     "w": "manifest",
+     "c": "明显的、显露的",
+     "f": "正式，已公开呈现"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "t": "substantial / massive",
+   "c": "都表“大”，substantial 是可观、实质的，massive 是体量巨大。",
+   "n": "数量、程度可观用 substantial；体积、规模、力度巨大用 massive",
+   "m": [
+    {
+     "w": "substantial",
+     "c": "大量的、实质的",
+     "f": "数量、程度可观"
+    },
+    {
+     "w": "massive",
+     "c": "巨大的、大规模的",
+     "f": "体积、规模、力度"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "t": "crude / rude",
+   "c": "都译“粗”，crude 粗在质地和做法，rude 粗在态度。",
+   "n": "未加工、不精细用 crude；待人没礼貌用 rude",
+   "m": [
+    {
+     "w": "crude",
+     "c": "粗糙的、粗陋的",
+     "f": "未加工、不精细"
+    },
+    {
+     "w": "rude",
+     "c": "粗鲁的、无礼的",
+     "f": "待人接物没礼貌"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "t": "defect / handicap",
+   "c": "defect 是“缺陷”，handicap 是“障碍”。",
+   "n": "产品、器官、制度本身的毛病用 defect；使人处于劣势的外部条件用 handicap",
+   "m": [
+    {
+     "w": "defect",
+     "c": "缺陷、瑕疵",
+     "f": "产品、器官、制度本身有问题"
+    },
+    {
+     "w": "handicap",
+     "c": "障碍、不利条件",
+     "f": "使人处于劣势的因素"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "t": "accordance / harmony / congruence",
+   "c": "三个都表“一致”，用法分别是“依照”“和谐”“吻合”。",
+   "n": "in accordance with 依照；in harmony with 和谐；congruence 多用于学术",
+   "m": [
+    {
+     "w": "accordance",
+     "c": "一致",
+     "f": "in accordance with 依照、按照"
+    },
+    {
+     "w": "harmony",
+     "c": "和谐、协调",
+     "f": "in harmony with 与…和谐一致"
+    },
+    {
+     "w": "congruence",
+     "c": "一致性、相合",
+     "f": "学术语，指两者吻合"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "t": "accidental / unexpected",
+   "c": "accidental 是“非故意”，unexpected 是“没料到”。",
+   "n": "强调不是有意造成用 accidental；强调事先没预料用 unexpected",
+   "m": [
+    {
+     "w": "accidental",
+     "c": "意外的、偶然的",
+     "f": "不是有意造成"
+    },
+    {
+     "w": "unexpected",
+     "c": "出乎意料的",
+     "f": "事先没预料到"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "t": "accurate / precise",
+   "c": "accurate 求“对”，precise 求“细”。",
+   "n": "与事实相符用 accurate；细节、数值严密用 precise",
+   "m": [
+    {
+     "w": "accurate",
+     "c": "准确的",
+     "f": "与事实、目标相符"
+    },
+    {
+     "w": "precise",
+     "c": "精确的",
+     "f": "细节严密、数值精确"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "t": "eventual / ultimate",
+   "c": "eventual 是“最终发生的”，ultimate 是“终极的、根本的”。",
+   "n": "经过一系列过程后出现用 eventual；终点、最高程度用 ultimate",
+   "m": [
+    {
+     "w": "eventual",
+     "c": "最终的",
+     "f": "经过一系列过程后出现"
+    },
+    {
+     "w": "ultimate",
+     "c": "终极的、根本的",
+     "f": "终点、最高程度，也可指根本原因"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "t": "engage / involve",
+   "c": "engage 是“使人参与”，involve 是“把人卷进去”。",
+   "n": "主动投入用 engage in；被动牵连用 be involved in",
+   "m": [
+    {
+     "w": "engage",
+     "c": "使参与、从事",
+     "f": "engage in，主动投入"
+    },
+    {
+     "w": "involve",
+     "c": "涉及、使卷入",
+     "f": "be involved in，牵连其中"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "t": "concerning / regarding",
+   "c": "都是“关于”，concerning 略正式，regarding 多用于商务与公文。",
+   "n": "两者常可互换；函件、会议引出事项多用 regarding",
+   "m": [
+    {
+     "w": "concerning",
+     "c": "关于",
+     "f": "引出话题，语气偏正式"
+    },
+    {
+     "w": "regarding",
+     "c": "关于、就…而言",
+     "f": "函件、会议中引出事项"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "t": "summarize / generalize",
+   "c": "summarize 是“压缩要点”，generalize 是“由个别推一般”。",
+   "n": "概括全文用 summarize；从个案推普遍结论用 generalize",
+   "m": [
+    {
+     "w": "summarize",
+     "c": "总结、概述",
+     "f": "保留主干，去掉细节"
+    },
+    {
+     "w": "generalize",
+     "c": "概括、归纳；泛化",
+     "f": "从个案推出普遍结论"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "t": "sum / amount",
+   "c": "sum 是“一笔钱、总和”，amount 是“数量、总额”。",
+   "n": "具体钱数、相加结果用 sum；不可数事物的量用 amount",
+   "m": [
+    {
+     "w": "sum",
+     "c": "金额、总数",
+     "f": "具体钱数或相加结果"
+    },
+    {
+     "w": "amount",
+     "c": "数量、总额",
+     "f": "不可数事物的量"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "t": "disorder / chaos",
+   "c": "disorder 是“秩序被打乱”，chaos 是“彻底无序”。",
+   "n": "原本有序、现被打乱用 disorder；完全失控用 chaos",
+   "m": [
+    {
+     "w": "disorder",
+     "c": "混乱、失调",
+     "f": "原本有序，现被打乱"
+    },
+    {
+     "w": "chaos",
+     "c": "混乱、无秩序",
+     "f": "完全失控，程度最重"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "t": "physical / corporal",
+   "c": "physical 泛指“身体的、物质的”，corporal 专指“肉体的”。",
+   "n": "与精神、心理相对用 physical；体罚等肉体意义用 corporal",
+   "m": [
+    {
+     "w": "physical",
+     "c": "身体的；物理的；物质的",
+     "f": "与精神、心理相对"
+    },
+    {
+     "w": "corporal",
+     "c": "肉体的",
+     "f": "多指体罚，corporal punishment"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "t": "basis / foundation / cornerstone / groundwork",
+   "c": "四个都表“基础”，basis 是依据，foundation 是地基，cornerstone 是奠基石，groundwork 是前期铺垫。",
+   "n": "on the basis of 根据；foundation 撑整体；cornerstone 最关键；groundwork 是先期准备",
+   "m": [
+    {
+     "w": "basis",
+     "c": "基础、依据",
+     "f": "on the basis of 根据"
+    },
+    {
+     "w": "foundation",
+     "c": "地基、基础",
+     "f": "支撑整体的底层"
+    },
+    {
+     "w": "cornerstone",
+     "c": "奠基石、基石",
+     "f": "最关键的那一块"
+    },
+    {
+     "w": "groundwork",
+     "c": "基础工作、铺垫",
+     "f": "为后续做准备的前期工作"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "t": "fundamental / radical",
+   "c": "都表“根本”，fundamental 是“基础的”，radical 是“彻底的、激进的”。",
+   "n": "构成基础、不可省略用 fundamental；触及根源、彻底改变用 radical",
+   "m": [
+    {
+     "w": "fundamental",
+     "c": "基本的、根本的",
+     "f": "构成基础，不可省略"
+    },
+    {
+     "w": "radical",
+     "c": "根本的；激进的",
+     "f": "触及根源、彻底改变"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "t": "primary / foremost",
+   "c": "primary 是“首要的、初级的”，foremost 是“最杰出的、领头的”。",
+   "n": "排序第一、发展阶段最早用 primary；地位领先、最杰出用 foremost",
+   "m": [
+    {
+     "w": "primary",
+     "c": "首要的；初级的",
+     "f": "排序第一，或发展阶段最早"
+    },
+    {
+     "w": "foremost",
+     "c": "最重要的、最杰出的",
+     "f": "地位领先"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "t": "spectator / audience",
+   "c": "都指“看的人”，spectator 是个体，audience 是群体。",
+   "n": "体育赛事现场的单个观众用 spectator；演出、媒体的受众整体用 audience",
+   "m": [
+    {
+     "w": "spectator",
+     "c": "观众",
+     "f": "个体，多指体育赛事现场"
+    },
+    {
+     "w": "audience",
+     "c": "观众、听众",
+     "f": "集合名词，演出、媒体受众"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "t": "glitter / glisten",
+   "c": "都表“闪光”，glitter 是华丽反射，glisten 是湿润发亮。",
+   "n": "珠宝、灯光耀眼用 glitter；泪光、露水、汗湿用 glisten",
+   "m": [
+    {
+     "w": "glitter",
+     "c": "闪闪发光",
+     "f": "强光反射，华丽耀眼"
+    },
+    {
+     "w": "glisten",
+     "c": "闪亮",
+     "f": "湿表面反光，如泪、露水"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "t": "eminent / brilliant",
+   "c": "都指“出众”，eminent 是地位声望卓著，brilliant 是才华耀眼。",
+   "n": "形容学者、科学家、医生用 eminent；形容才华、头脑、表现用 brilliant。",
+   "m": [
+    {
+     "w": "eminent",
+     "c": "卓越的、著名的",
+     "f": "地位高、业内公认"
+    },
+    {
+     "w": "brilliant",
+     "c": "才华横溢的；明亮的",
+     "f": "聪明出众，也可指光线"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "t": "proficient / skilled",
+   "c": "都表“熟练”，proficient 是“达到精通”，skilled 是“受过训练、有技术”。",
+   "n": "proficient 常接 in/at，强调水平；skilled 常修饰工人、工种，强调技能资格。",
+   "m": [
+    {
+     "w": "proficient",
+     "c": "精通的、熟练的",
+     "f": "水平达到精通"
+    },
+    {
+     "w": "skilled",
+     "c": "熟练的、有技能的",
+     "f": "受过训练、能胜任技术工作"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "t": "disgrace / stigma",
+   "c": "都指“耻辱”，disgrace 是丢脸的状态或事，stigma 是社会贴上的污名。",
+   "n": "说某人使家族蒙羞用 disgrace；说某种身份、疾病被污名化用 stigma。",
+   "m": [
+    {
+     "w": "disgrace",
+     "c": "耻辱、丢脸",
+     "f": "因行为失当而失体面"
+    },
+    {
+     "w": "stigma",
+     "c": "污名、耻辱标记",
+     "f": "社会偏见附着的标签"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "t": "intensify / reinforce / amplify",
+   "c": "三个都表“加强”，intensify 加强程度，reinforce 加固结构或论点，amplify 放大声音与效果。",
+   "n": "矛盾、感受变强用 intensify；加固墙体、巩固观点用 reinforce；放大声音、影响用 amplify。",
+   "m": [
+    {
+     "w": "intensify",
+     "c": "加剧、强化",
+     "f": "程度变强"
+    },
+    {
+     "w": "reinforce",
+     "c": "加固、强化",
+     "f": "结构、论点、兵力"
+    },
+    {
+     "w": "amplify",
+     "c": "放大、增强",
+     "f": "声音、信号、效果"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "t": "grave / tomb",
+   "c": "都是“坟墓”，grave 是挖出来的墓穴，tomb 是修起来的墓室、陵墓。",
+   "n": "单个土葬坑用 grave；有建筑结构的陵墓、石墓用 tomb。",
+   "m": [
+    {
+     "w": "grave",
+     "c": "坟墓、墓穴",
+     "f": "地下挖出的坑"
+    },
+    {
+     "w": "tomb",
+     "c": "陵墓、墓室",
+     "f": "有建筑结构"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "t": "utilize / deploy",
+   "c": "都表“用”，utilize 是“加以利用”，deploy 是“部署、施展”。",
+   "n": "利用资源、数据用 utilize；部署兵力、人力、策略用 deploy。",
+   "m": [
+    {
+     "w": "utilize",
+     "c": "利用",
+     "f": "把闲置资源派上用场，正式"
+    },
+    {
+     "w": "deploy",
+     "c": "部署、施展",
+     "f": "兵力、人员、手段的有组织使用"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "t": "marvelous / breathtaking",
+   "c": "都表“令人惊叹”，marvelous 是“极好、奇妙”，breathtaking 是“美得让人屏息”。",
+   "n": "说事物很棒用 marvelous；说景色、速度、胆量惊人用 breathtaking。",
+   "m": [
+    {
+     "w": "marvelous",
+     "c": "极好的、奇妙的",
+     "f": "好到令人赞叹"
+    },
+    {
+     "w": "breathtaking",
+     "c": "惊人的、令人屏息的",
+     "f": "视觉或程度上的震撼"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "t": "controversy / dispute / discord / contention",
+   "c": "四个都涉及“争”，controversy 是舆论争议，dispute 是双方争执，discord 是不和，contention 是论点或争辩。",
+   "n": "公众话题用 controversy；劳资、贸易双方用 dispute；关系失和用 discord；争论中的主张用 contention。",
+   "m": [
+    {
+     "w": "controversy",
+     "c": "争议、争论",
+     "f": "公众舆论层面的分歧"
+    },
+    {
+     "w": "dispute",
+     "c": "争执、纠纷",
+     "f": "双方各执一词"
+    },
+    {
+     "w": "discord",
+     "c": "不和、不一致",
+     "f": "关系或意见的失和"
+    },
+    {
+     "w": "contention",
+     "c": "争论；论点",
+     "f": "争辩中提出的主张"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "t": "signal / cue / code",
+   "c": "都表“信号”，signal 传递信息，cue 是提示该行动的暗号，code 是成套编码。",
+   "n": "电子、交通信号用 signal；舞台、行动提示用 cue；密码、编码用 code。",
+   "m": [
+    {
+     "w": "signal",
+     "c": "信号、标志",
+     "f": "传递信息的动作或波"
+    },
+    {
+     "w": "cue",
+     "c": "提示、暗示",
+     "f": "提示下一步行动"
+    },
+    {
+     "w": "code",
+     "c": "代码、密码；法典",
+     "f": "成套的符号系统"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "t": "urge / hustle",
+   "c": "都表“催促”，urge 是力劝、敦促，hustle 是连推带催地赶。",
+   "n": "正式劝告用 urge sb to do；口语中催人快走用 hustle。",
+   "m": [
+    {
+     "w": "urge",
+     "c": "敦促、力劝",
+     "f": "郑重劝说"
+    },
+    {
+     "w": "hustle",
+     "c": "催促、推搡",
+     "f": "口语，带赶时间的意味"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "t": "overthrow / reverse",
+   "c": "都表“推翻”，overthrow 推翻政权、制度，reverse 撤销决定或使方向相反。",
+   "n": "用武力、革命推翻用 overthrow；法院、上级撤销裁决用 reverse。",
+   "m": [
+    {
+     "w": "overthrow",
+     "c": "推翻、打倒",
+     "f": "政权、制度"
+    },
+    {
+     "w": "reverse",
+     "c": "撤销；颠倒",
+     "f": "决定、判决、方向"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "t": "inner / inward",
+   "c": "都指“内”，inner 是位置或心里的内部，inward 是方向朝内。",
+   "n": "inner 多作定语（inner peace）；inward 可作形容词或副词，强调向内。",
+   "m": [
+    {
+     "w": "inner",
+     "c": "内部的、内心的",
+     "f": "定语，位置或心理"
+    },
+    {
+     "w": "inward",
+     "c": "向内的、内心的",
+     "f": "方向朝里"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "t": "unique / sole",
+   "c": "都表“唯一”，unique 是独一无二，sole 是仅有的一个。",
+   "n": "强调没有第二个用 unique；强调只剩这一个用 sole（sole purpose、sole survivor）。",
+   "m": [
+    {
+     "w": "unique",
+     "c": "独特的、唯一的",
+     "f": "独一无二，不可比较"
+    },
+    {
+     "w": "sole",
+     "c": "唯一的、单独的",
+     "f": "仅此一个"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "t": "generalize / deduce / infer / conclude",
+   "c": "四个都属推理，generalize 由个案归纳，deduce 由前提演绎，infer 由迹象推断，conclude 得出结论。",
+   "n": "从个别到一般用 generalize；从一般到个别用 deduce；据迹象推测用 infer；最终判定用 conclude。",
+   "m": [
+    {
+     "w": "generalize",
+     "c": "概括、归纳",
+     "f": "由个案推普遍"
+    },
+    {
+     "w": "deduce",
+     "c": "演绎、推断",
+     "f": "由前提推出结论"
+    },
+    {
+     "w": "infer",
+     "c": "推断",
+     "f": "依据迹象推出"
+    },
+    {
+     "w": "conclude",
+     "c": "得出结论、结束",
+     "f": "推理的终点"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "t": "barren / desolate",
+   "c": "都表“荒”，barren 是贫瘠、不能生长，desolate 是荒凉、无人烟。",
+   "n": "土地不长庄稼用 barren；地方破败凄凉、没人住用 desolate。",
+   "m": [
+    {
+     "w": "barren",
+     "c": "贫瘠的、荒芜的",
+     "f": "无法生长作物"
+    },
+    {
+     "w": "desolate",
+     "c": "荒凉的、荒废的",
+     "f": "无人烟、凄凉"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "t": "severe / drastic / harsh / stern",
+   "c": "四个都表“严厉”，severe 严厉或严重，drastic 激烈、极端，harsh 严酷、刺耳，stern 表情或态度严峻。",
+   "n": "惩罚、病情用 severe；措施力度大用 drastic；条件、批评用 harsh；脸色、目光用 stern。",
+   "m": [
+    {
+     "w": "severe",
+     "c": "严厉的、严重的",
+     "f": "程度重"
+    },
+    {
+     "w": "drastic",
+     "c": "激烈的、极端的",
+     "f": "措施力度大"
+    },
+    {
+     "w": "harsh",
+     "c": "严酷的、刺耳的",
+     "f": "条件、言辞"
+    },
+    {
+     "w": "stern",
+     "c": "严厉的、严峻的",
+     "f": "表情、态度"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "t": "extreme / utmost",
+   "c": "都表“极端”，extreme 是程度到极点，utmost 是最大可能、极限。",
+   "n": "极端天气、极端观点用 extreme；尽最大努力、最高重要性用 utmost。",
+   "m": [
+    {
+     "w": "extreme",
+     "c": "极端的、极度的",
+     "f": "程度到极点"
+    },
+    {
+     "w": "utmost",
+     "c": "极度的、最大的",
+     "f": "最大可能，utmost importance"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "t": "recreation / pastime",
+   "c": "都指“消遣”，recreation 是恢复精力的娱乐活动，pastime 是打发时间的爱好。",
+   "n": "泛指休闲活动、设施用 recreation；具体某项业余爱好用 pastime。",
+   "m": [
+    {
+     "w": "recreation",
+     "c": "娱乐、消遣",
+     "f": "工作之外的恢复性活动"
+    },
+    {
+     "w": "pastime",
+     "c": "消遣、业余爱好",
+     "f": "具体爱好"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "t": "confirm / affirm",
+   "c": "都表“确认”，confirm 是核实后确认，affirm 是坚定申明。",
+   "n": "核实消息、预订用 confirm；公开申明立场、信念用 affirm。",
+   "m": [
+    {
+     "w": "confirm",
+     "c": "证实、确认",
+     "f": "核实后认定"
+    },
+    {
+     "w": "affirm",
+     "c": "断言、申明",
+     "f": "坚定表态，不需外部核实"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "t": "confirm / approve / authorize / sanction",
+   "c": "四个都含“批准”，confirm 是确认任命，approve 是上级同意，authorize 是授权，sanction 是正式批准或制裁。",
+   "n": "任命、任命状用 confirm；方案、预算用 approve；授权他人行动用 authorize；官方正式认可用 sanction。",
+   "m": [
+    {
+     "w": "confirm",
+     "c": "确认、批准任命",
+     "f": "走完程序正式认定"
+    },
+    {
+     "w": "approve",
+     "c": "赞成、批准",
+     "f": "上级同意"
+    },
+    {
+     "w": "authorize",
+     "c": "授权、批准",
+     "f": "赋予权力"
+    },
+    {
+     "w": "sanction",
+     "c": "批准；制裁",
+     "f": "正式认可，也可指制裁"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "t": "intention / intent",
+   "c": "都是“意图”，intention 是打算，intent 更正式，也用于法律。",
+   "n": "日常表达打算用 intention；法律、正式文书用 intent（with intent to）。",
+   "m": [
+    {
+     "w": "intention",
+     "c": "意图、打算",
+     "f": "常用名词"
+    },
+    {
+     "w": "intent",
+     "c": "意图、目的",
+     "f": "正式、法律语境"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "t": "acceptance / reception",
+   "c": "都含“接受”，acceptance 是被接纳、认可，reception 是接待、招待会或接收效果。",
+   "n": "观念被接受、录取用 acceptance；接待客人、欢迎会用 reception。",
+   "m": [
+    {
+     "w": "acceptance",
+     "c": "接受、认可",
+     "f": "态度上的接纳"
+    },
+    {
+     "w": "reception",
+     "c": "接待、招待会；接收效果",
+     "f": "接待行为或信号质量"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "t": "specialty / expertise",
+   "c": "都表“专长”，specialty 是专攻的领域或特产，expertise 是专业知识与技能。",
+   "n": "说某人的专业方向用 specialty；说知识与技能本身用 expertise。",
+   "m": [
+    {
+     "w": "specialty",
+     "c": "专业、专长；特产",
+     "f": "领域或特色产品"
+    },
+    {
+     "w": "expertise",
+     "c": "专门知识、专长",
+     "f": "技能与经验"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "t": "economical / frugal",
+   "c": "都表“省”，economical 是省钱、省事的，frugal 是人节俭。",
+   "n": "形容方法、车、房子省钱用 economical；形容人生活俭朴用 frugal。",
+   "m": [
+    {
+     "w": "economical",
+     "c": "节约的、经济的",
+     "f": "物或方法省成本"
+    },
+    {
+     "w": "frugal",
+     "c": "节俭的",
+     "f": "人的生活作风"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "t": "vehicle / lever",
+   "c": "都可用作“工具”的比喻，vehicle 是传播媒介，lever 是施加影响的手段。",
+   "n": "传播思想、疾病的媒介用 vehicle；撬动局面的手段用 lever。",
+   "m": [
+    {
+     "w": "vehicle",
+     "c": "媒介、工具；车辆",
+     "f": "承载并传播某物"
+    },
+    {
+     "w": "lever",
+     "c": "手段、杠杆",
+     "f": "用来施加影响或撬动"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "t": "suburb / outskirts",
+   "c": "都指“郊区”，suburb 是城市外围的居住区，outskirts 是城市边缘地带。",
+   "n": "说住在某郊区用 suburb（可数）；说城市外围、边缘用 outskirts（复数）。",
+   "m": [
+    {
+     "w": "suburb",
+     "c": "郊区、近郊",
+     "f": "成片的居住区"
+    },
+    {
+     "w": "outskirts",
+     "c": "郊外、外围",
+     "f": "城市边缘，常用复数"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "t": "urban / civic",
+   "c": "都跟城市有关，urban 是“城市的”，civic 是“市民的、公民的”。",
+   "n": "与乡村相对用 urban；市民责任、城市自豪感用 civic。",
+   "m": [
+    {
+     "w": "urban",
+     "c": "城市的",
+     "f": "与乡村相对"
+    },
+    {
+     "w": "civic",
+     "c": "市民的、公民的",
+     "f": "市民身份与公共事务"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "t": "educate / instruct",
+   "c": "都表“教”，educate 是全面培养，instruct 是教授技能或下达指示。",
+   "n": "学校教育、育人用 educate；教操作、发指令用 instruct。",
+   "m": [
+    {
+     "w": "educate",
+     "c": "教育、培养",
+     "f": "长期、全面"
+    },
+    {
+     "w": "instruct",
+     "c": "指导、指示",
+     "f": "教具体技能或下命令"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "t": "receipt / voucher",
+   "c": "都跟“凭据”有关，receipt 是付款收据，voucher 是可兑换的凭单、代金券。",
+   "n": "付钱后拿到的凭证用 receipt；可抵钱、可兑换的券用 voucher。",
+   "m": [
+    {
+     "w": "receipt",
+     "c": "收据、发票",
+     "f": "付款凭证"
+    },
+    {
+     "w": "voucher",
+     "c": "代金券、凭单",
+     "f": "可兑换或抵扣"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "t": "renowned / noted",
+   "c": "都表“有名”，renowned 是享有盛誉，noted 是因某事知名。",
+   "n": "声望很高用 renowned；因某特点被注意到用 noted for。",
+   "m": [
+    {
+     "w": "renowned",
+     "c": "著名的、享有盛誉的",
+     "f": "声望高"
+    },
+    {
+     "w": "noted",
+     "c": "知名的",
+     "f": "因某方面被注意"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "t": "fame / reputation",
+   "c": "都译“名声”，fame 是出名、名气，reputation 是外界评价，可好可坏。",
+   "n": "说走红、成名用 fame；说声誉好坏用 reputation。",
+   "m": [
+    {
+     "w": "fame",
+     "c": "名声、名气",
+     "f": "被很多人知道"
+    },
+    {
+     "w": "reputation",
+     "c": "声誉、名声",
+     "f": "公众评价，可好可坏"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "t": "remote / far-off",
+   "c": "都表“远”，remote 是偏远、偏僻，也可指可能性小；far-off 是远方的（距离或时间）。",
+   "n": "交通不便的偏远地区用 remote；文学性说远方、遥远的过去用 far-off。",
+   "m": [
+    {
+     "w": "remote",
+     "c": "偏远的、遥远的",
+     "f": "也可指机会渺茫"
+    },
+    {
+     "w": "far-off",
+     "c": "远方的、遥远的",
+     "f": "距离或时间"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "t": "monarch / sovereign",
+   "c": "都指“君主”，monarch 是国王、女王，sovereign 是元首、君主，也指主权国家。",
+   "n": "说王位继承、君主制用 monarch；法律、政治文本用 sovereign。",
+   "m": [
+    {
+     "w": "monarch",
+     "c": "君主、帝王",
+     "f": "王位的持有者"
+    },
+    {
+     "w": "sovereign",
+     "c": "君主、元首；有主权的",
+     "f": "也指国家"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "t": "scope / opportunity / occasion",
+   "c": "三个都含“机会”，scope 是余地、范围，opportunity 是良机，occasion 是场合、时机。",
+   "n": "说发挥空间用 scope for；说机会难得用 opportunity；说在某场合用 occasion。",
+   "m": [
+    {
+     "w": "scope",
+     "c": "范围、余地",
+     "f": "发挥或发展的空间"
+    },
+    {
+     "w": "opportunity",
+     "c": "机会",
+     "f": "有利的时机"
+    },
+    {
+     "w": "occasion",
+     "c": "场合、时机",
+     "f": "特定时刻或事件"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "t": "magnificent / superb / fabulous",
+   "c": "三个都表“极好”，magnificent 是宏伟壮丽，superb 是质量极佳，fabulous 是口语里的“棒极了”。",
+   "n": "建筑、景色、仪式用 magnificent；质量、表现用 superb；口语称赞用 fabulous。",
+   "m": [
+    {
+     "w": "magnificent",
+     "c": "宏伟的、壮丽的",
+     "f": "规模与气势"
+    },
+    {
+     "w": "superb",
+     "c": "极好的、卓越的",
+     "f": "质量"
+    },
+    {
+     "w": "fabulous",
+     "c": "极好的；神话般的",
+     "f": "口语，也可指虚构"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "t": "afterward(s) / thereafter",
+   "c": "都表“之后”，afterward 是一般叙述，thereafter 是正式书面“此后”。",
+   "n": "日常叙事用 afterward(s)；法律、史书等书面语用 thereafter。",
+   "m": [
+    {
+     "w": "afterward",
+     "c": "以后、后来",
+     "f": "一般叙述"
+    },
+    {
+     "w": "thereafter",
+     "c": "此后、其后",
+     "f": "正式书面"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "t": "circumstance / environment / atmosphere",
+   "c": "三个都译“环境”，circumstance 是处境、情况，environment 是周围条件或自然环境，atmosphere 是气氛、大气。",
+   "n": "说经济、家庭处境用 circumstances；说自然、工作环境用 environment；说现场气氛用 atmosphere。",
+   "m": [
+    {
+     "w": "circumstance",
+     "c": "情况、境况",
+     "f": "常用复数，指处境"
+    },
+    {
+     "w": "environment",
+     "c": "环境",
+     "f": "自然或周围的客观条件"
+    },
+    {
+     "w": "atmosphere",
+     "c": "气氛；大气",
+     "f": "感受层面的氛围"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "t": "grudge / envy",
+   "c": "都跟“妒”有关，grudge 是怨恨、不情愿，envy 是羡慕、眼红。",
+   "n": "记恨某人用 bear a grudge；想要别人的东西用 envy。",
+   "m": [
+    {
+     "w": "grudge",
+     "c": "怨恨、妒忌；吝惜",
+     "f": "带敌意的记恨"
+    },
+    {
+     "w": "envy",
+     "c": "羡慕、妒忌",
+     "f": "想要别人拥有的"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "t": "outlook / standpoint / viewpoint / notion",
+   "c": "四个都跟“看法”有关，outlook 是世界观或前景，standpoint 是立场，viewpoint 是观点，notion 是想法、概念。",
+   "n": "说人生观、前景用 outlook；说站在谁的立场用 standpoint；说某个看法用 viewpoint；说模糊想法用 notion。",
+   "m": [
+    {
+     "w": "outlook",
+     "c": "观点；前景；景色",
+     "f": "对世界的总体看法"
+    },
+    {
+     "w": "standpoint",
+     "c": "立场、观点",
+     "f": "所处位置决定的态度"
+    },
+    {
+     "w": "viewpoint",
+     "c": "观点、视角",
+     "f": "看问题的角度"
+    },
+    {
+     "w": "notion",
+     "c": "概念、想法",
+     "f": "常指未证实或模糊的想法"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "t": "scare / dismay",
+   "c": "都表负面情绪，scare 是惊吓，dismay 是惊愕加沮丧。",
+   "n": "突然被吓用 scare；听到坏消息既惊又失望用 dismay。",
+   "m": [
+    {
+     "w": "scare",
+     "c": "惊吓、恐慌",
+     "f": "突然的害怕"
+    },
+    {
+     "w": "dismay",
+     "c": "沮丧、惊愕",
+     "f": "失望与震惊交织"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "t": "threat / omen",
+   "c": "都涉及“坏兆头”，threat 是威胁或凶兆，omen 是预兆，可好可坏。",
+   "n": "说构成危险用 threat；说预示吉凶的征兆用 omen。",
+   "m": [
+    {
+     "w": "threat",
+     "c": "威胁；凶兆",
+     "f": "危险本身或迹象"
+    },
+    {
+     "w": "omen",
+     "c": "预兆、征兆",
+     "f": "吉凶未定"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "t": "indicate / instruct",
+   "c": "都含“指示”，indicate 是指出、表明，instruct 是指示、命令或教授。",
+   "n": "数据、箭头表明用 indicate；上级吩咐、教操作用 instruct。",
+   "m": [
+    {
+     "w": "indicate",
+     "c": "表明、指示",
+     "f": "显示某种情况"
+    },
+    {
+     "w": "instruct",
+     "c": "指示、指导",
+     "f": "下达命令或教授"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "t": "essay / prose",
+   "c": "都跟“文章”有关，essay 是随笔、议论文，prose 是散文（与诗歌相对）。",
+   "n": "一篇学生作文、评论文章用 essay；文体分类说散文用 prose。",
+   "m": [
+    {
+     "w": "essay",
+     "c": "散文、随笔；论文",
+     "f": "一篇具体文章"
+    },
+    {
+     "w": "prose",
+     "c": "散文",
+     "f": "与韵文相对的文体"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "t": "fragment / splinter",
+   "c": "都是“碎片”，fragment 是破碎的一部分，splinter 是细长的尖片。",
+   "n": "泛指碎片、片段用 fragment；木刺、玻璃碴等尖细碎片用 splinter。",
+   "m": [
+    {
+     "w": "fragment",
+     "c": "碎片、片段",
+     "f": "整体破碎的一部分"
+    },
+    {
+     "w": "splinter",
+     "c": "尖片、碎片",
+     "f": "细长锋利"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "t": "abandon / discard",
+   "c": "都表“弃”，abandon 是放弃、遗弃，discard 是丢弃不用。",
+   "n": "放弃计划、抛弃人用 abandon；扔掉旧物、旧观念用 discard。",
+   "m": [
+    {
+     "w": "abandon",
+     "c": "放弃、抛弃",
+     "f": "人或计划"
+    },
+    {
+     "w": "discard",
+     "c": "丢弃、抛弃",
+     "f": "物或过时观念"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "t": "assign / allocate / allot / dispense",
+   "c": "四个都表“分配”，assign 分派任务，allocate 分配资源额度，allot 分配份额时间，dispense 分发、配药。",
+   "n": "派任务、派人用 assign；预算、资源用 allocate；时间、份额用 allot；发药、发物资用 dispense。",
+   "m": [
+    {
+     "w": "assign",
+     "c": "分配、分派",
+     "f": "任务、人员"
+    },
+    {
+     "w": "allocate",
+     "c": "分配、拨给",
+     "f": "资源、资金、额度"
+    },
+    {
+     "w": "allot",
+     "c": "分配、拨给",
+     "f": "份额、时间"
+    },
+    {
+     "w": "dispense",
+     "c": "分发、配药",
+     "f": "实物发放"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "t": "inform / notify",
+   "c": "都表“通知”，inform 是告知情况，notify 是正式通知。",
+   "n": "告知消息用 inform sb of；正式通知、公告用 notify sb of。",
+   "m": [
+    {
+     "w": "inform",
+     "c": "告知、通知",
+     "f": "提供信息"
+    },
+    {
+     "w": "notify",
+     "c": "通知、通报",
+     "f": "正式、程序性"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "t": "startle / terrify",
+   "c": "都表“吓”，startle 是使一惊，terrify 是使极度恐惧。",
+   "n": "突然的动作、声音用 startle；持续的、强烈的恐惧用 terrify。",
+   "m": [
+    {
+     "w": "startle",
+     "c": "使惊吓、使一惊",
+     "f": "突然"
+    },
+    {
+     "w": "terrify",
+     "c": "使恐惧、吓坏",
+     "f": "强烈而持续"
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "t": "transfer / shift",
+   "c": "都表“转移”，transfer 是转移、调动（正式），shift 是移动、转变。",
+   "n": "调动工作、转账、移交权利用 transfer；挪位置、转移注意力用 shift。",
+   "m": [
+    {
+     "w": "transfer",
+     "c": "转移、调动",
+     "f": "正式，位置、权利、资金"
+    },
+    {
+     "w": "shift",
+     "c": "移动、转变",
+     "f": "位置、注意力、立场"
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "t": "convert / switch",
+   "c": "都表“转变”，convert 是改变形式、用途或信仰，switch 是转换、切换。",
+   "n": "改用途、改信仰、转换格式用 convert；换频道、换方案、切换用 switch。",
+   "m": [
+    {
+     "w": "convert",
+     "c": "转变、改变",
+     "f": "形式、用途、信仰"
+    },
+    {
+     "w": "switch",
+     "c": "转换、切换",
+     "f": "选项、频道、方式"
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "t": "succession / sequence",
+   "c": "都表“连续”，succession 是一连串接连发生，sequence 是有先后次序的一串。",
+   "n": "强调接连不断用 a succession of；强调顺序、次序用 sequence。",
+   "m": [
+    {
+     "w": "succession",
+     "c": "连续、一连串",
+     "f": "接连发生，不强调顺序"
+    },
+    {
+     "w": "sequence",
+     "c": "顺序、一连串",
+     "f": "有先后次序"
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "t": "predominant / notable / marked",
+   "c": "三个都表“显著”，predominant 是占主导，notable 是值得注意，marked 是变化明显。",
+   "n": "说影响力最大用 predominant；说值得一提用 notable；说变化、差异明显用 marked。",
+   "m": [
+    {
+     "w": "predominant",
+     "c": "占主导的、主要的",
+     "f": "力量或数量占优"
+    },
+    {
+     "w": "notable",
+     "c": "显著的、值得注意的",
+     "f": "值得一提"
+    },
+    {
+     "w": "marked",
+     "c": "明显的、显著的",
+     "f": "变化、差异"
+    }
+   ]
+  },
+  {
+   "id": 127,
+   "t": "recognize / identify",
+   "c": "都表“认出”，recognize 是认出曾见过的人或物，identify 是辨明身份、确认是什么。",
+   "n": "见到熟人用 recognize；辨认尸体、嫌犯、问题根源用 identify。",
+   "m": [
+    {
+     "w": "recognize",
+     "c": "认出、识别",
+     "f": "曾经见过"
+    },
+    {
+     "w": "identify",
+     "c": "辨认、确认",
+     "f": "确定身份或性质"
+    }
+   ]
+  },
+  {
+   "id": 128,
+   "t": "ability / capacity / faculty",
+   "c": "都表“能力”，ability 是做事的能力，capacity 是容量或潜力，faculty 是心智官能。",
+   "n": "说会做什么用 ability；说容纳量、潜力用 capacity；说记忆、判断等官能用 faculty。",
+   "m": [
+    {
+     "w": "ability",
+     "c": "能力、才能",
+     "f": "已具备的做事本领"
+    },
+    {
+     "w": "capacity",
+     "c": "容量；能力",
+     "f": "容纳量或潜在能力"
+    },
+    {
+     "w": "faculty",
+     "c": "官能、能力",
+     "f": "心智、感官的功能"
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "t": "capable / competent",
+   "c": "都表“有能力”，capable 是“做得到”，competent 是“够格、胜任”。",
+   "n": "capable of doing 强调有能力做到；competent 强调达到岗位要求。",
+   "m": [
+    {
+     "w": "capable",
+     "c": "有能力的",
+     "f": "capable of，能做到"
+    },
+    {
+     "w": "competent",
+     "c": "能胜任的、合格的",
+     "f": "达到工作要求"
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "t": "arrogant / haughty",
+   "c": "都表“傲慢”，arrogant 是自大看不起人，haughty 是出身优越的高傲。",
+   "n": "因权势、成功而自大用 arrogant；带贵族式轻蔑用 haughty。",
+   "m": [
+    {
+     "w": "arrogant",
+     "c": "傲慢的、自大的",
+     "f": "看不起别人"
+    },
+    {
+     "w": "haughty",
+     "c": "高傲的、目中无人的",
+     "f": "带身份优越感"
+    }
+   ]
+  },
+  {
+   "id": 132,
+   "t": "modest / humble",
+   "c": "都表“谦虚”，modest 是不自夸，humble 是谦逊，也可指地位低。",
+   "n": "说自己成绩用 modest；说某人出身卑微、态度谦卑用 humble。",
+   "m": [
+    {
+     "w": "modest",
+     "c": "谦虚的；适度的",
+     "f": "不夸耀"
+    },
+    {
+     "w": "humble",
+     "c": "谦逊的；卑微的",
+     "f": "态度或地位"
+    }
+   ]
+  },
+  {
+   "id": 133,
+   "t": "access / inlet",
+   "c": "都涉及“入口”，access 是进入的通道或机会，inlet 是水湾、入口。",
+   "n": "说进入权、接近机会用 access；说海湾、机械进气口用 inlet。",
+   "m": [
+    {
+     "w": "access",
+     "c": "通道；接近的机会",
+     "f": "不可数，偏抽象"
+    },
+    {
+     "w": "inlet",
+     "c": "水湾；入口",
+     "f": "具体，地理或机械"
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "t": "contact / connection",
+   "c": "都表“联系”，contact 是接触、联络，connection 是关系、连接。",
+   "n": "说保持联络用 contact；说人脉、线路连接用 connection。",
+   "m": [
+    {
+     "w": "contact",
+     "c": "联系、接触",
+     "f": "联络行为"
+    },
+    {
+     "w": "connection",
+     "c": "联系、关系；连接",
+     "f": "人脉或物理连接"
+    }
+   ]
+  },
+  {
+   "id": 135,
+   "t": "intimate / private",
+   "c": "都表“私”，intimate 是亲密、深入，private 是私人、非公开。",
+   "n": "说关系亲密、细节深入用 intimate；说私人财产、私密空间用 private。",
+   "m": [
+    {
+     "w": "intimate",
+     "c": "亲密的；私人的",
+     "f": "关系深"
+    },
+    {
+     "w": "private",
+     "c": "私人的、私密的",
+     "f": "非公开"
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "t": "assess / evaluate",
+   "c": "都表“评估”，assess 是估算价值、损失、风险，evaluate 是评价优劣。",
+   "n": "估损失、估税额用 assess；评价方案、表现用 evaluate。",
+   "m": [
+    {
+     "w": "assess",
+     "c": "评估、估算",
+     "f": "价值、损失、风险"
+    },
+    {
+     "w": "evaluate",
+     "c": "评价、评估",
+     "f": "优劣、效果"
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "t": "asset / advantage / virtue",
+   "c": "三个都表“优点”，asset 是有价值的人或条件，advantage 是竞争优势，virtue 是美德。",
+   "n": "说某人、某资源是财富用 asset；说比对手强用 advantage；说品格优点用 virtue。",
+   "m": [
+    {
+     "w": "asset",
+     "c": "资产；有利条件",
+     "f": "人或物有价值"
+    },
+    {
+     "w": "advantage",
+     "c": "优势、有利条件",
+     "f": "竞争中占优"
+    },
+    {
+     "w": "virtue",
+     "c": "美德、优点",
+     "f": "道德品质"
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "t": "property / belongings",
+   "c": "都表“财产”，property 是财产、房产（法律意义），belongings 是随身物品。",
+   "n": "说房产、知识产权用 property；说行李、私人物品用 belongings。",
+   "m": [
+    {
+     "w": "property",
+     "c": "财产、房产",
+     "f": "法律意义，不可数"
+    },
+    {
+     "w": "belongings",
+     "c": "所有物、随身物品",
+     "f": "可数复数"
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "t": "trumpet / horn / bugle",
+   "c": "都指“号”，trumpet 是小号，horn 是号角或汽车喇叭，bugle 是军号。",
+   "n": "乐队小号用 trumpet；汽车喇叭、动物角用 horn；军营作息用 bugle。",
+   "m": [
+    {
+     "w": "trumpet",
+     "c": "小号、喇叭",
+     "f": "乐器"
+    },
+    {
+     "w": "horn",
+     "c": "号角；喇叭；角",
+     "f": "多义"
+    },
+    {
+     "w": "bugle",
+     "c": "军号",
+     "f": "军队乐器"
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "t": "toe / digit",
+   "c": "都指“趾”，toe 是脚趾，digit 是手指或脚趾的术语。",
+   "n": "日常说脚趾用 toe；医学、解剖说指/趾用 digit。",
+   "m": [
+    {
+     "w": "toe",
+     "c": "脚趾",
+     "f": "日常"
+    },
+    {
+     "w": "digit",
+     "c": "手指、脚趾；数字",
+     "f": "术语，也指数字"
+    }
+   ]
+  },
+  {
+   "id": 142,
+   "t": "locate / situate",
+   "c": "都表“位于”，locate 是确定位置或使坐落，situate 是使位于（正式）。",
+   "n": "找位置、选址用 locate；正式描述建筑、城市位于何处用 situate。",
+   "m": [
+    {
+     "w": "locate",
+     "c": "找出位置；使坐落",
+     "f": "也指定位"
+    },
+    {
+     "w": "situate",
+     "c": "使位于",
+     "f": "正式描述位置"
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "t": "immense / gigantic / tremendous",
+   "c": "三个都表“巨大”，immense 是程度极大，gigantic 是体积巨大，tremendous 是巨大或极好。",
+   "n": "说压力、价值、耐心用 immense；说建筑、动物体型用 gigantic；说影响、成功用 tremendous。",
+   "m": [
+    {
+     "w": "immense",
+     "c": "巨大的、极大的",
+     "f": "程度"
+    },
+    {
+     "w": "gigantic",
+     "c": "巨大的",
+     "f": "体积"
+    },
+    {
+     "w": "tremendous",
+     "c": "巨大的；极好的",
+     "f": "程度或评价"
+    }
+   ]
+  },
+  {
+   "id": 144,
+   "t": "potential / latent",
+   "c": "都表“潜在”，potential 是有可能成为，latent 是已存在但未显现。",
+   "n": "说潜在客户、潜力用 potential；说潜伏的疾病、才能用 latent。",
+   "m": [
+    {
+     "w": "potential",
+     "c": "潜在的、可能的",
+     "f": "尚未实现"
+    },
+    {
+     "w": "latent",
+     "c": "潜伏的、潜在的",
+     "f": "已存在未显露"
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "t": "multiple / diverse",
+   "c": "都表“多”，multiple 是多个的、复合的，diverse 是种类不同的。",
+   "n": "说多重原因、多重身份用 multiple；说文化、物种多样用 diverse。",
+   "m": [
+    {
+     "w": "multiple",
+     "c": "多个的、复合的",
+     "f": "数量多"
+    },
+    {
+     "w": "diverse",
+     "c": "多样的、不同的",
+     "f": "种类不同"
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "t": "spectacular / dramatic",
+   "c": "都表“引人注目”，spectacular 是场面壮观，dramatic 是变化戏剧性。",
+   "n": "说景色、表演、失败用 spectacular；说变化、转折、下降用 dramatic。",
+   "m": [
+    {
+     "w": "spectacular",
+     "c": "壮观的、惊人的",
+     "f": "视觉或规模"
+    },
+    {
+     "w": "dramatic",
+     "c": "戏剧性的、显著的",
+     "f": "变化突然"
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "t": "thrive / flourish",
+   "c": "都表“兴旺”，thrive 是生长、经营得好，flourish 是茂盛、兴盛。",
+   "n": "说企业、植物长得好用 thrive；说文化、艺术繁荣用 flourish。",
+   "m": [
+    {
+     "w": "thrive",
+     "c": "兴旺、茁壮成长",
+     "f": "生意、植物"
+    },
+    {
+     "w": "flourish",
+     "c": "繁荣、茂盛",
+     "f": "也指挥舞"
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "t": "replace / displace",
+   "c": "都表“取代”，replace 是用新的替换旧的，displace 是把原有的挤走。",
+   "n": "换零件、换人用 replace；战争、技术使人流离失所用 displace。",
+   "m": [
+    {
+     "w": "replace",
+     "c": "取代、替换",
+     "f": "用新的顶替"
+    },
+    {
+     "w": "displace",
+     "c": "取代；迫使离开",
+     "f": "挤出原位置"
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "t": "arrange / dispose",
+   "c": "都表“布置”，arrange 是安排、排列，dispose 是布置、处理。",
+   "n": "安排座位、日程用 arrange；布置兵力、处理事务用 dispose（dispose of）。",
+   "m": [
+    {
+     "w": "arrange",
+     "c": "安排、排列",
+     "f": "计划或摆放"
+    },
+    {
+     "w": "dispose",
+     "c": "布置；处理",
+     "f": "正式，常接 of"
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "t": "verge / margin / fringe / brink",
+   "c": "四个都表“边缘”，verge 是濒临某状态，margin 是页边或差额，fringe 是外围，brink 是悬崖边、濒临。",
+   "n": "on the verge of 即将；margin 是余量；fringe 是主流之外；on the brink of 多指濒临危险。",
+   "m": [
+    {
+     "w": "verge",
+     "c": "边缘",
+     "f": "on the verge of，即将"
+    },
+    {
+     "w": "margin",
+     "c": "页边；差额；余地",
+     "f": "余量、利润"
+    },
+    {
+     "w": "fringe",
+     "c": "外围、边缘",
+     "f": "非主流"
+    },
+    {
+     "w": "brink",
+     "c": "边缘",
+     "f": "多指危险临界"
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "t": "margin / profit",
+   "c": "都跟“赚”有关，margin 是利润率、差额，profit 是利润。",
+   "n": "说毛利率、差价用 margin；说净利润用 profit。",
+   "m": [
+    {
+     "w": "margin",
+     "c": "利润空间、差额",
+     "f": "比率或差价"
+    },
+    {
+     "w": "profit",
+     "c": "利润、收益",
+     "f": "金额"
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "t": "union / conjunction",
+   "c": "都表“联合”，union 是联合、工会，conjunction 是结合、连词。",
+   "n": "说工会、联盟用 union；说 in conjunction with 与…共同用 conjunction。",
+   "m": [
+    {
+     "w": "union",
+     "c": "联合；工会",
+     "f": "组织或结合"
+    },
+    {
+     "w": "conjunction",
+     "c": "结合；连词",
+     "f": "in conjunction with"
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "t": "gasp / puff",
+   "c": "都表“喘”，gasp 是因惊讶或缺氧猛吸气，puff 是短促喷气。",
+   "n": "惊讶、溺水后喘气用 gasp；跑得气喘、抽烟喷烟用 puff。",
+   "m": [
+    {
+     "w": "gasp",
+     "c": "喘气、倒吸气",
+     "f": "突然、用力"
+    },
+    {
+     "w": "puff",
+     "c": "喘气；喷气",
+     "f": "短促，也指抽烟"
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "t": "legend / fable",
+   "c": "都指“传说”，legend 是流传的传说（多与历史人物有关），fable 是寓言（含教训）。",
+   "n": "说地方传说、传奇人物用 legend；说伊索寓言用 fable。",
+   "m": [
+    {
+     "w": "legend",
+     "c": "传说、传奇",
+     "f": "与历史人物相关"
+    },
+    {
+     "w": "fable",
+     "c": "寓言",
+     "f": "虚构，含道德教训"
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "t": "suspicion / atom",
+   "c": "都表“微量”，suspicion 是“一丝”，atom 是微粒。",
+   "n": "说一丝怀疑、一点味道用 a suspicion of；说原子、微粒用 atom。",
+   "m": [
+    {
+     "w": "suspicion",
+     "c": "怀疑；一丝",
+     "f": "微量，a suspicion of"
+    },
+    {
+     "w": "atom",
+     "c": "原子、微粒",
+     "f": "物质单位"
+    }
+   ]
+  },
+  {
+   "id": 158,
+   "t": "rob / plunder",
+   "c": "都表“抢”，rob 是抢劫某人某地，plunder 是大规模掠夺。",
+   "n": "rob sb of sth 是固定搭配；战争、暴乱中的洗劫用 plunder。",
+   "m": [
+    {
+     "w": "rob",
+     "c": "抢劫、盗窃",
+     "f": "rob sb of sth"
+    },
+    {
+     "w": "plunder",
+     "c": "掠夺、洗劫",
+     "f": "大规模"
+    }
+   ]
+  },
+  {
+   "id": 159,
+   "t": "conviction / persuasion",
+   "c": "都表“信念”，conviction 是坚定信念，persuasion 是说服或信念（正式）。",
+   "n": "说深信不疑用 conviction；说游说、说服用 persuasion。",
+   "m": [
+    {
+     "w": "conviction",
+     "c": "信念；定罪",
+     "f": "坚定相信"
+    },
+    {
+     "w": "persuasion",
+     "c": "说服；信念",
+     "f": "也指一类主张"
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "t": "rid / erase",
+   "c": "都表“清除”，rid 是摆脱，erase 是擦除。",
+   "n": "get rid of 可接具体或抽象的东西；erase 擦掉字迹、记忆、数据。",
+   "m": [
+    {
+     "w": "rid",
+     "c": "摆脱、清除",
+     "f": "get rid of"
+    },
+    {
+     "w": "erase",
+     "c": "擦除、消除",
+     "f": "字迹、记录"
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "t": "disobey / defy / revolt",
+   "c": "都表“违抗”，disobey 是不服从，defy 是公然蔑视，revolt 是反叛。",
+   "n": "不遵守规则用 disobey；公然对抗权威用 defy；武装或群体反叛用 revolt。",
+   "m": [
+    {
+     "w": "disobey",
+     "c": "不服从",
+     "f": "规则、命令"
+    },
+    {
+     "w": "defy",
+     "c": "违抗、蔑视",
+     "f": "公然挑战"
+    },
+    {
+     "w": "revolt",
+     "c": "反叛、起义",
+     "f": "群体行动"
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "t": "obedient / amenable",
+   "c": "都表“顺从”，obedient 是听话服从，amenable 是愿意接受、可被引导。",
+   "n": "说孩子、士兵听话用 obedient；说愿意接受建议、安排用 amenable to。",
+   "m": [
+    {
+     "w": "obedient",
+     "c": "服从的、顺从的",
+     "f": "听命令"
+    },
+    {
+     "w": "amenable",
+     "c": "顺从的、可接受的",
+     "f": "amenable to"
+    }
+   ]
+  },
+  {
+   "id": 164,
+   "t": "conserve / preserve",
+   "c": "都表“保存”，conserve 是节约、保护资源，preserve 是保持原样、防腐。",
+   "n": "节能、保护水源用 conserve；保存文物、腌制食品用 preserve。",
+   "m": [
+    {
+     "w": "conserve",
+     "c": "节约、保护",
+     "f": "资源、能源"
+    },
+    {
+     "w": "preserve",
+     "c": "保存、保护",
+     "f": "原状，也指腌制"
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "t": "cosy / snug",
+   "c": "都表“舒适”，cosy 是温暖舒适、惬意，snug 是紧凑保暖、贴身。",
+   "n": "说房间氛围用 cosy；说小空间紧凑、衣服贴身用 snug。",
+   "m": [
+    {
+     "w": "cosy",
+     "c": "舒适的、温馨的",
+     "f": "氛围"
+    },
+    {
+     "w": "snug",
+     "c": "温暖舒适的；紧身的",
+     "f": "小而紧凑"
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "t": "affect / govern",
+   "c": "都表“影响”，affect 是直接作用于，govern 是支配、决定。",
+   "n": "说影响结果、情绪用 affect；说规则支配行为用 govern。",
+   "m": [
+    {
+     "w": "affect",
+     "c": "影响",
+     "f": "直接作用"
+    },
+    {
+     "w": "govern",
+     "c": "统治；支配",
+     "f": "规则、力量决定"
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "t": "establish / erect",
+   "c": "都表“建立”，establish 是建立机构、制度、关系，erect 是竖起、建造。",
+   "n": "建公司、建制度用 establish；建雕像、搭帐篷用 erect。",
+   "m": [
+    {
+     "w": "establish",
+     "c": "建立、确立",
+     "f": "机构、制度、声誉"
+    },
+    {
+     "w": "erect",
+     "c": "竖立、建造",
+     "f": "建筑物、雕像"
+    }
+   ]
+  },
+  {
+   "id": 170,
+   "t": "combine / merge",
+   "c": "都表“结合”，combine 是把两者合在一起，merge 是合并成一个整体。",
+   "n": "说结合两种方法用 combine；说公司合并、文件合并用 merge。",
+   "m": [
+    {
+     "w": "combine",
+     "c": "结合、联合",
+     "f": "混合但可分辨"
+    },
+    {
+     "w": "merge",
+     "c": "合并、融合",
+     "f": "成为一个整体"
+    }
+   ]
+  },
+  {
+   "id": 171,
+   "t": "sorrow / heartbreak",
+   "c": "都表“悲痛”，sorrow 是悲伤、伤心事，heartbreak 是心碎。",
+   "n": "说长期的哀伤用 sorrow；说失恋、丧亲的剧痛用 heartbreak。",
+   "m": [
+    {
+     "w": "sorrow",
+     "c": "悲伤、悲痛",
+     "f": "较持久"
+    },
+    {
+     "w": "heartbreak",
+     "c": "心碎、极度悲痛",
+     "f": "情感打击"
+    }
+   ]
+  },
+  {
+   "id": 172,
+   "t": "concept / notion",
+   "c": "都表“概念”，concept 是明确、系统的概念，notion 是模糊的想法。",
+   "n": "学术、理论概念用 concept；说某人有个想法用 notion，常含不确定。",
+   "m": [
+    {
+     "w": "concept",
+     "c": "概念、观念",
+     "f": "明确、成体系"
+    },
+    {
+     "w": "notion",
+     "c": "概念、想法",
+     "f": "常指模糊或未证实"
+    }
+   ]
+  },
+  {
+   "id": 173,
+   "t": "concept / mentality",
+   "c": "都表“思想”，concept 是概念，mentality 是心态、思维方式。",
+   "n": "说理论概念用 concept；说群体心理、思维定式用 mentality。",
+   "m": [
+    {
+     "w": "concept",
+     "c": "概念",
+     "f": "抽象定义"
+    },
+    {
+     "w": "mentality",
+     "c": "心态、思维方式",
+     "f": "群体或个人的心理定式"
+    }
+   ]
+  },
+  {
+   "id": 174,
+   "t": "reckon / compute",
+   "c": "都表“计算”，reckon 是估算、认为（口语），compute 是精确计算。",
+   "n": "说“我估计”用 reckon；说计算机运算用 compute。",
+   "m": [
+    {
+     "w": "reckon",
+     "c": "认为；估算",
+     "f": "口语，粗略"
+    },
+    {
+     "w": "compute",
+     "c": "计算、估算",
+     "f": "精确，技术性"
+    }
+   ]
+  },
+  {
+   "id": 175,
+   "t": "fabricate / erect",
+   "c": "都表“建造”，fabricate 是制造、装配，也指捏造，erect 是竖立建造。",
+   "n": "说工厂预制、编造故事用 fabricate；说建楼、立碑用 erect。",
+   "m": [
+    {
+     "w": "fabricate",
+     "c": "制造；捏造",
+     "f": "工业或造假"
+    },
+    {
+     "w": "erect",
+     "c": "建造、竖立",
+     "f": "建筑"
+    }
+   ]
+  },
+  {
+   "id": 176,
+   "t": "abuse / maltreat",
+   "c": "都表“虐待”，abuse 是滥用或虐待，maltreat 是虐待、粗暴对待。",
+   "n": "说滥用权力、虐待儿童用 abuse；说肉体上的虐待用 maltreat。",
+   "m": [
+    {
+     "w": "abuse",
+     "c": "滥用；虐待",
+     "f": "权力、药物、人"
+    },
+    {
+     "w": "maltreat",
+     "c": "虐待、粗暴对待",
+     "f": "身体"
+    }
+   ]
+  },
+  {
+   "id": 177,
+   "t": "deceive / cheat / bluff",
+   "c": "三个都表“骗”，deceive 是使人误信，cheat 是作弊、骗取，bluff 是虚张声势。",
+   "n": "说被骗、被误导用 deceive；说考试作弊、骗钱用 cheat；说虚张声势吓唬用 bluff。",
+   "m": [
+    {
+     "w": "deceive",
+     "c": "欺骗、误导",
+     "f": "使人相信假的"
+    },
+    {
+     "w": "cheat",
+     "c": "欺骗、作弊",
+     "f": "规则、钱财"
+    },
+    {
+     "w": "bluff",
+     "c": "虚张声势",
+     "f": "假装强大"
+    }
+   ]
+  },
+  {
+   "id": 178,
+   "t": "endow / donate",
+   "c": "都表“捐赠”，endow 是捐赠基金、赋予天赋，donate 是捐钱捐物。",
+   "n": "说捐资设教授职位、天赋用 endow；说献血、捐款用 donate。",
+   "m": [
+    {
+     "w": "endow",
+     "c": "捐赠；赋予",
+     "f": "基金、天赋"
+    },
+    {
+     "w": "donate",
+     "c": "捐赠",
+     "f": "钱物、血液"
+    }
+   ]
+  },
+  {
+   "id": 179,
+   "t": "talent / aptitude",
+   "c": "都表“天资”，talent 是天赋才能，aptitude 是学习的资质、倾向。",
+   "n": "说某人有音乐天赋用 talent；说适合学语言、适合某工作用 aptitude for。",
+   "m": [
+    {
+     "w": "talent",
+     "c": "天赋、才能",
+     "f": "已显现的出众能力"
+    },
+    {
+     "w": "aptitude",
+     "c": "天资、倾向",
+     "f": "学习与适应能力"
+    }
+   ]
+  },
+  {
+   "id": 181,
+   "t": "encouragement / incentive",
+   "c": "都表“鼓励”，encouragement 是精神上的鼓励，incentive 是激励因素、诱因。",
+   "n": "说家人鼓励用 encouragement；说税收优惠、奖金激励用 incentive。",
+   "m": [
+    {
+     "w": "encouragement",
+     "c": "鼓励、激励",
+     "f": "言语与支持"
+    },
+    {
+     "w": "incentive",
+     "c": "激励、诱因",
+     "f": "利益驱动"
+    }
+   ]
+  },
+  {
+   "id": 183,
+   "t": "campaign / crusade",
+   "c": "都表“运动”，campaign 是有组织的活动，crusade 是带有强烈信念的运动。",
+   "n": "说广告、选举、环保活动用 campaign；说反腐、禁烟等道德色彩强的运动用 crusade。",
+   "m": [
+    {
+     "w": "campaign",
+     "c": "运动、战役",
+     "f": "有组织、有目标"
+    },
+    {
+     "w": "crusade",
+     "c": "运动",
+     "f": "信念色彩强"
+    }
+   ]
+  },
+  {
+   "id": 184,
+   "t": "cancel / undo",
+   "c": "都表“取消”，cancel 是取消预订、活动，undo 是撤销已做的操作或影响。",
+   "n": "说取消航班、订单用 cancel；说撤销上一步、消除影响用 undo。",
+   "m": [
+    {
+     "w": "cancel",
+     "c": "取消",
+     "f": "预订、安排"
+    },
+    {
+     "w": "undo",
+     "c": "撤销、解开",
+     "f": "已发生的操作"
+    }
+   ]
+  },
+  {
+   "id": 185,
+   "t": "compromise / concession",
+   "c": "都表“让步”，compromise 是双方各让一步的妥协，concession 是一方作出的让步。",
+   "n": "说双方达成折中方案用 compromise；说谈判中单方让步用 concession。",
+   "m": [
+    {
+     "w": "compromise",
+     "c": "妥协、折中",
+     "f": "双方"
+    },
+    {
+     "w": "concession",
+     "c": "让步、特许",
+     "f": "单方"
+    }
+   ]
+  },
+  {
+   "id": 186,
+   "t": "wage / earnings",
+   "c": "都表“工资”，wage 是按小时、按件计的工资，earnings 是收入、收益。",
+   "n": "说最低工资、日薪用 wage（常用复数）；说公司收益、个人总收入用 earnings。",
+   "m": [
+    {
+     "w": "wage",
+     "c": "工资",
+     "f": "计时计件，常用复数"
+    },
+    {
+     "w": "earnings",
+     "c": "收入、收益",
+     "f": "总额"
+    }
+   ]
+  },
+  {
+   "id": 187,
+   "t": "gloomy / dismal / overcast",
+   "c": "三个都表“阴沉”，gloomy 是光线暗或心情忧郁，dismal 是阴沉惨淡，overcast 是乌云密布。",
+   "n": "说心情、前景用 gloomy；说天气阴沉、结果惨淡用 dismal；说天空多云用 overcast。",
+   "m": [
+    {
+     "w": "gloomy",
+     "c": "阴暗的；忧郁的",
+     "f": "光线或心情"
+    },
+    {
+     "w": "dismal",
+     "c": "阴沉的、惨淡的",
+     "f": "天气、结果"
+    },
+    {
+     "w": "overcast",
+     "c": "多云的、阴天的",
+     "f": "天空"
+    }
+   ]
+  },
+  {
+   "id": 188,
+   "t": "maintain / sustain",
+   "c": "都表“维持”，maintain 是保持现状、保养，sustain 是支撑、持续供给。",
+   "n": "维持秩序、保养设备用 maintain；支撑重量、维持生命、持续增长用 sustain。",
+   "m": [
+    {
+     "w": "maintain",
+     "c": "维持、保养",
+     "f": "保持现状"
+    },
+    {
+     "w": "sustain",
+     "c": "支撑、维持",
+     "f": "持续供给或承受"
+    }
+   ]
+  },
+  {
+   "id": 190,
+   "t": "vision / illusion / delusion",
+   "c": "三个都跟“幻”有关，vision 是愿景或幻象，illusion 是感官错觉，delusion 是错误妄想。",
+   "n": "说远大愿景、宗教幻象用 vision；说视错觉、魔术用 illusion；说精神妄想用 delusion。",
+   "m": [
+    {
+     "w": "vision",
+     "c": "愿景；视力；幻象",
+     "f": "正面或超自然"
+    },
+    {
+     "w": "illusion",
+     "c": "错觉、幻觉",
+     "f": "感官被欺骗"
+    },
+    {
+     "w": "delusion",
+     "c": "妄想、错觉",
+     "f": "信念错误，多病态"
+    }
+   ]
+  },
+  {
+   "id": 191,
+   "t": "arise / emerge",
+   "c": "都表“出现”，arise 是问题、情况发生，emerge 是从隐蔽处浮现。",
+   "n": "说问题、机会出现用 arise（不及物）；说真相、新事物浮现用 emerge。",
+   "m": [
+    {
+     "w": "arise",
+     "c": "出现、发生",
+     "f": "问题、情况"
+    },
+    {
+     "w": "emerge",
+     "c": "浮现、出现",
+     "f": "从隐藏中显露"
+    }
+   ]
+  },
+  {
+   "id": 192,
+   "t": "arouse / kindle",
+   "c": "都表“激起”，arouse 是唤起情感、兴趣，kindle 是点燃激情、希望。",
+   "n": "说引起怀疑、兴趣用 arouse；说点燃热情、希望用 kindle。",
+   "m": [
+    {
+     "w": "arouse",
+     "c": "激起、唤起",
+     "f": "情感、反应"
+    },
+    {
+     "w": "kindle",
+     "c": "点燃、激起",
+     "f": "热情、希望"
+    }
+   ]
+  },
+  {
+   "id": 193,
+   "t": "permanent / everlasting",
+   "c": "都表“永久”，permanent 是长期不变、固定的，everlasting 是永不结束的。",
+   "n": "说永久居留、固定工作用 permanent；说永恒的爱、生命用 everlasting。",
+   "m": [
+    {
+     "w": "permanent",
+     "c": "永久的、固定的",
+     "f": "长期不变"
+    },
+    {
+     "w": "everlasting",
+     "c": "永恒的、持久的",
+     "f": "永不结束"
+    }
+   ]
+  },
+  {
+   "id": 194,
+   "t": "permanent / stationary",
+   "c": "都表“固定”，permanent 是永久的，stationary 是静止不动的。",
+   "n": "说固定岗位、永久居留用 permanent；说车辆、物体不动用 stationary。",
+   "m": [
+    {
+     "w": "permanent",
+     "c": "永久的、固定的",
+     "f": "时间上长期"
+    },
+    {
+     "w": "stationary",
+     "c": "静止的、固定的",
+     "f": "空间上不动"
+    }
+   ]
+  },
+  {
+   "id": 195,
+   "t": "spite / malice",
+   "c": "都表“恶意”，spite 是怨恨、赌气，malice 是蓄意伤害的恶意。",
+   "n": "说出于赌气、报复用 spite；说蓄意伤人的恶意用 malice。",
+   "m": [
+    {
+     "w": "spite",
+     "c": "恶意、怨恨",
+     "f": "带赌气成分"
+    },
+    {
+     "w": "malice",
+     "c": "恶意",
+     "f": "蓄意伤害"
+    }
+   ]
+  },
+  {
+   "id": 197,
+   "t": "region / zone",
+   "c": "都表“区域”，region 是地理或行政地区，zone 是按功能、气候划分的地带。",
+   "n": "说某个地区、区域经济用 region；说时区、战区、禁区用 zone。",
+   "m": [
+    {
+     "w": "region",
+     "c": "地区、区域",
+     "f": "地理或行政"
+    },
+    {
+     "w": "zone",
+     "c": "地带、区域",
+     "f": "功能或气候划分"
+    }
+   ]
+  },
+  {
+   "id": 198,
+   "t": "facility / gear",
+   "c": "都表“设备”，facility 是设施、场所设备，gear 是装备、用具。",
+   "n": "说公共设施、实验室设备用 facility（常用复数）；说钓鱼、登山、运动装备用 gear。",
+   "m": [
+    {
+     "w": "facility",
+     "c": "设施、设备",
+     "f": "场所与配套"
+    },
+    {
+     "w": "gear",
+     "c": "装备、用具",
+     "f": "个人或运动装备"
+    }
+   ]
+  },
+  {
+   "id": 199,
+   "t": "transaction / dealing",
+   "c": "都表“交易”，transaction 是一笔交易，dealings 是往来、业务关系。",
+   "n": "说银行交易、一笔买卖用 transaction；说与某方的往来用 dealings（复数）。",
+   "m": [
+    {
+     "w": "transaction",
+     "c": "交易、事务",
+     "f": "单笔"
+    },
+    {
+     "w": "dealing",
+     "c": "交易、往来",
+     "f": "常用复数，指关系"
+    }
+   ]
+  },
+  {
+   "id": 200,
+   "t": "terror / horror",
+   "c": "都表“恐怖”，terror 是强烈恐惧，horror 是惊恐兼厌恶。",
+   "n": "说恐怖主义、极度害怕用 terror；说看到惨状的震惊厌恶用 horror。",
+   "m": [
+    {
+     "w": "terror",
+     "c": "恐怖、恐惧",
+     "f": "强烈害怕"
+    },
+    {
+     "w": "horror",
+     "c": "恐怖、惊恐",
+     "f": "含厌恶震惊"
+    }
+   ]
+  },
+  {
+   "id": 201,
+   "t": "victim / casualty",
+   "c": "都表“受害者”，victim 是受害、牺牲的人，casualty 是伤亡人员。",
+   "n": "说诈骗、灾害的受害者用 victim；说事故、战争的伤亡用 casualty。",
+   "m": [
+    {
+     "w": "victim",
+     "c": "受害者、牺牲品",
+     "f": "犯罪、灾害"
+    },
+    {
+     "w": "casualty",
+     "c": "伤亡人员",
+     "f": "事故、战争"
+    }
+   ]
+  },
+  {
+   "id": 202,
+   "t": "virtue / goodness",
+   "c": "都表“善”，virtue 是具体美德，goodness 是善良本性。",
+   "n": "说诚实、勤俭等美德用 virtue；说心地善良用 goodness。",
+   "m": [
+    {
+     "w": "virtue",
+     "c": "美德、优点",
+     "f": "具体品质"
+    },
+    {
+     "w": "goodness",
+     "c": "善良、美德",
+     "f": "本性，也作感叹语"
+    }
+   ]
+  },
+  {
+   "id": 203,
+   "t": "dignity / majesty",
+   "c": "都表“庄严”，dignity 是尊严、庄重，majesty 是威严、雄伟。",
+   "n": "说人的尊严、仪态用 dignity；说山河、王权的雄伟用 majesty。",
+   "m": [
+    {
+     "w": "dignity",
+     "c": "尊严、庄重",
+     "f": "人的体面"
+    },
+    {
+     "w": "majesty",
+     "c": "威严、雄伟；陛下",
+     "f": "气势或尊称"
+    }
+   ]
+  },
+  {
+   "id": 205,
+   "t": "intervene / interfere",
+   "c": "都表“介入”，intervene 是介入调停，interfere 是干涉、妨碍。",
+   "n": "说第三方调停、政府干预用 intervene；说打扰、妨碍用 interfere with。",
+   "m": [
+    {
+     "w": "intervene",
+     "c": "干预、调停",
+     "f": "有目的介入"
+    },
+    {
+     "w": "interfere",
+     "c": "干涉、妨碍",
+     "f": "常含负面"
+    }
+   ]
+  },
+  {
+   "id": 206,
+   "t": "yield / submit",
+   "c": "都表“屈服”，yield 是让步、屈服于压力，submit 是服从、提交。",
+   "n": "说顶不住压力让步用 yield to；说服从权威、上交材料用 submit to。",
+   "m": [
+    {
+     "w": "yield",
+     "c": "屈服、让步；出产",
+     "f": "压力、诱惑"
+    },
+    {
+     "w": "submit",
+     "c": "服从；提交",
+     "f": "权威、文件"
+    }
+   ]
+  },
+  {
+   "id": 208,
+   "t": "typical / classic",
+   "c": "都表“典型”，typical 是有代表性的，classic 是经典的、典范的。",
+   "n": "说某地典型天气用 typical；说经典案例、典型症状用 classic。",
+   "m": [
+    {
+     "w": "typical",
+     "c": "典型的、有代表性的",
+     "f": "常见特征"
+    },
+    {
+     "w": "classic",
+     "c": "经典的、典型的",
+     "f": "典范，质量高"
+    }
+   ]
+  },
+  {
+   "id": 209,
+   "t": "endeavor / strive / exert",
+   "c": "三个都表“努力”，endeavor 是正式的努力，strive 是为目标奋斗，exert 是施加力量。",
+   "n": "说努力完成某事用 endeavor to do；说力争、奋斗用 strive for；说尽力用 exert oneself。",
+   "m": [
+    {
+     "w": "endeavor",
+     "c": "努力、尝试",
+     "f": "正式"
+    },
+    {
+     "w": "strive",
+     "c": "努力、奋斗",
+     "f": "长期目标"
+    },
+    {
+     "w": "exert",
+     "c": "施加、尽力",
+     "f": "力量、影响"
+    }
+   ]
+  },
+  {
+   "id": 210,
+   "t": "persist / persevere",
+   "c": "都表“坚持”，persist 是持续、也可指固执，persevere 是坚持不懈（褒义）。",
+   "n": "说问题持续存在、执迷不悟用 persist；说克服困难坚持到底用 persevere。",
+   "m": [
+    {
+     "w": "persist",
+     "c": "坚持、持续",
+     "f": "中性或固执"
+    },
+    {
+     "w": "persevere",
+     "c": "坚持不懈",
+     "f": "褒义，面对困难"
+    }
+   ]
+  },
+  {
+   "id": 211,
+   "t": "schedule / timetable",
+   "c": "都表“时间表”，schedule 是日程、时刻表（美式），timetable 是时刻表、课程表（英式）。",
+   "n": "说项目进度、航班时刻用 schedule；说火车时刻、课程表用 timetable。",
+   "m": [
+    {
+     "w": "schedule",
+     "c": "日程、时刻表",
+     "f": "美式，也指进度"
+    },
+    {
+     "w": "timetable",
+     "c": "时间表、时刻表",
+     "f": "英式，交通与课程"
+    }
+   ]
+  },
+  {
+   "id": 212,
+   "t": "uphold / safeguard",
+   "c": "都表“维护”，uphold 是维护法律、原则，safeguard 是保护安全。",
+   "n": "说维护裁决、捍卫权利用 uphold；说保护儿童、数据安全用 safeguard。",
+   "m": [
+    {
+     "w": "uphold",
+     "c": "支持、维护",
+     "f": "法律、原则、裁决"
+    },
+    {
+     "w": "safeguard",
+     "c": "保护、保障",
+     "f": "防范风险"
+    }
+   ]
+  },
+  {
+   "id": 213,
+   "t": "drastic / fiery",
+   "c": "都表“激烈”，drastic 是措施极端，fiery 是性格或言辞火爆。",
+   "n": "说 drastic measures 用 drastic；说脾气、演讲用 fiery。",
+   "m": [
+    {
+     "w": "drastic",
+     "c": "激烈的、极端的",
+     "f": "措施"
+    },
+    {
+     "w": "fiery",
+     "c": "火爆的、激烈的",
+     "f": "性格、言辞"
+    }
+   ]
+  },
+  {
+   "id": 214,
+   "t": "implication / cue",
+   "c": "都表“暗示”，implication 是言外之意，cue 是行动提示。",
+   "n": "说话语的隐含意义用 implication；说给演员、对方的提示用 cue。",
+   "m": [
+    {
+     "w": "implication",
+     "c": "含意、暗示",
+     "f": "言外之意"
+    },
+    {
+     "w": "cue",
+     "c": "提示、暗示",
+     "f": "行动信号"
+    }
+   ]
+  },
+  {
+   "id": 215,
+   "t": "submerge / engulf",
+   "c": "都表“淹没”，submerge 是浸入水中，engulf 是吞没、包围。",
+   "n": "说潜艇下潜、田地进水用 submerge；说火焰、洪水、黑暗吞没用 engulf。",
+   "m": [
+    {
+     "w": "submerge",
+     "c": "浸没、淹没",
+     "f": "进入水中"
+    },
+    {
+     "w": "engulf",
+     "c": "吞没、淹没",
+     "f": "包围覆盖"
+    }
+   ]
+  },
+  {
+   "id": 216,
+   "t": "counterbalance / offset",
+   "c": "都表“抵消”，counterbalance 是用相反力量平衡，offset 是弥补、抵消影响。",
+   "n": "说配重、力量平衡用 counterbalance；说抵消成本、影响用 offset。",
+   "m": [
+    {
+     "w": "counterbalance",
+     "c": "使平衡、抵消",
+     "f": "相反力量"
+    },
+    {
+     "w": "offset",
+     "c": "抵消、弥补",
+     "f": "成本、影响"
+    }
+   ]
+  },
+  {
+   "id": 217,
+   "t": "vague / illegible",
+   "c": "都表“模糊”，vague 是表达含糊，illegible 是字迹难辨。",
+   "n": "说回答含糊、记忆模糊用 vague；说手写、印刷看不清用 illegible。",
+   "m": [
+    {
+     "w": "vague",
+     "c": "含糊的、模糊的",
+     "f": "语义不清"
+    },
+    {
+     "w": "illegible",
+     "c": "难以辨认的",
+     "f": "字迹"
+    }
+   ]
+  },
+  {
+   "id": 218,
+   "t": "pollute / contaminate",
+   "c": "都表“污染”，pollute 是污染环境，contaminate 是使混入有害物。",
+   "n": "说空气、水被污染用 pollute；说食品、血液被污染用 contaminate。",
+   "m": [
+    {
+     "w": "pollute",
+     "c": "污染",
+     "f": "环境"
+    },
+    {
+     "w": "contaminate",
+     "c": "污染、玷污",
+     "f": "混入有害物"
+    }
+   ]
+  },
+  {
+   "id": 219,
+   "t": "sympathy / compassion",
+   "c": "都表“同情”，sympathy 是同情、赞同，compassion 是深切怜悯。",
+   "n": "说表示同情、支持用 sympathy；说对苦难的怜悯并想帮助用 compassion。",
+   "m": [
+    {
+     "w": "sympathy",
+     "c": "同情、赞同",
+     "f": "也指支持"
+    },
+    {
+     "w": "compassion",
+     "c": "同情、怜悯",
+     "f": "深切，含行动意愿"
+    }
+   ]
+  },
+  {
+   "id": 220,
+   "t": "brutal / ruthless",
+   "c": "都表“狠”，brutal 是残暴（暴力），ruthless 是无情（不择手段）。",
+   "n": "说殴打、镇压用 brutal；说竞争、清洗用 ruthless。",
+   "m": [
+    {
+     "w": "brutal",
+     "c": "残忍的、野蛮的",
+     "f": "暴力"
+    },
+    {
+     "w": "ruthless",
+     "c": "无情的、冷酷的",
+     "f": "不择手段"
+    }
+   ]
+  },
+  {
+   "id": 221,
+   "t": "contest / tournament",
+   "c": "都表“比赛”，contest 是单项竞赛，tournament 是多轮锦标赛。",
+   "n": "说演讲、写作比赛用 contest；说网球、足球锦标赛用 tournament。",
+   "m": [
+    {
+     "w": "contest",
+     "c": "竞赛、争夺",
+     "f": "单项"
+    },
+    {
+     "w": "tournament",
+     "c": "锦标赛",
+     "f": "多轮淘汰"
+    }
+   ]
+  },
+  {
+   "id": 222,
+   "t": "rival / antagonist",
+   "c": "都表“对手”，rival 是竞争者，antagonist 是敌对者。",
+   "n": "说商业、体育竞争用 rival；说故事、冲突中的对立面用 antagonist。",
+   "m": [
+    {
+     "w": "rival",
+     "c": "竞争对手",
+     "f": "争夺同一目标"
+    },
+    {
+     "w": "antagonist",
+     "c": "对抗者、敌人",
+     "f": "立场敌对"
+    }
+   ]
+  },
+  {
+   "id": 223,
+   "t": "moan / grumble",
+   "c": "都表“抱怨”，moan 是呻吟、哀叹，grumble 是小声咕哝不满。",
+   "n": "说痛苦呻吟、不停抱怨用 moan；说对小事嘟囔用 grumble。",
+   "m": [
+    {
+     "w": "moan",
+     "c": "呻吟；抱怨",
+     "f": "带痛苦"
+    },
+    {
+     "w": "grumble",
+     "c": "咕哝、抱怨",
+     "f": "小声不满"
+    }
+   ]
+  },
+  {
+   "id": 225,
+   "t": "genetic / hereditary",
+   "c": "都表“遗传”，genetic 是基因层面的，hereditary 是世代相传的、世袭的。",
+   "n": "说基因疾病、基因改造用 genetic；说家族遗传病、世袭头衔用 hereditary。",
+   "m": [
+    {
+     "w": "genetic",
+     "c": "遗传的、基因的",
+     "f": "生物学"
+    },
+    {
+     "w": "hereditary",
+     "c": "遗传的；世袭的",
+     "f": "世代相传"
+    }
+   ]
+  },
+  {
+   "id": 227,
+   "t": "merchant / dealer / tradesman",
+   "c": "都指“商人”，merchant 是贸易商，dealer 是经销商，tradesman 是零售商或技工。",
+   "n": "说国际贸易商用 merchant；说汽车、古董经销商用 dealer；说小店店主、手艺人用 tradesman。",
+   "m": [
+    {
+     "w": "merchant",
+     "c": "商人",
+     "f": "批发、贸易"
+    },
+    {
+     "w": "dealer",
+     "c": "经销商",
+     "f": "特定商品"
+    },
+    {
+     "w": "tradesman",
+     "c": "零售商；技工",
+     "f": "店铺或手艺"
+    }
+   ]
+  },
+  {
+   "id": 228,
+   "t": "merchandise / grocery",
+   "c": "都跟“货”有关，merchandise 是商品总称，grocery 是食品杂货。",
+   "n": "说商店陈列的商品用 merchandise；说买杂货、杂货店用 grocery。",
+   "m": [
+    {
+     "w": "merchandise",
+     "c": "商品、货物",
+     "f": "总称，不可数"
+    },
+    {
+     "w": "grocery",
+     "c": "食品杂货",
+     "f": "常用复数"
+    }
+   ]
+  },
+  {
+   "id": 229,
+   "t": "package / parcel",
+   "c": "都表“包裹”，package 是包装好的包件（美式），parcel 是包裹（英式）。",
+   "n": "说快递包裹、软件包用 package；说寄包裹（英式）用 parcel。",
+   "m": [
+    {
+     "w": "package",
+     "c": "包裹、包装",
+     "f": "美式，也指整套方案"
+    },
+    {
+     "w": "parcel",
+     "c": "包裹；一块地",
+     "f": "英式"
+    }
+   ]
+  },
+  {
+   "id": 230,
+   "t": "standstill / holdup",
+   "c": "都表“停顿”，standstill 是完全停止，holdup 是延误、阻塞。",
+   "n": "说交通完全瘫痪、谈判停滞用 standstill；说进度被延误用 holdup。",
+   "m": [
+    {
+     "w": "standstill",
+     "c": "静止、停顿",
+     "f": "完全停止"
+    },
+    {
+     "w": "holdup",
+     "c": "停顿、延误",
+     "f": "阻塞，也指抢劫"
+    }
+   ]
+  },
+  {
+   "id": 231,
+   "t": "reckless / rash",
+   "c": "都表“鲁莽”，reckless 是不顾后果，rash 是仓促轻率。",
+   "n": "说危险驾驶、不顾安全用 reckless；说没想清楚就决定用 rash。",
+   "m": [
+    {
+     "w": "reckless",
+     "c": "鲁莽的、不顾后果的",
+     "f": "行为危险"
+    },
+    {
+     "w": "rash",
+     "c": "轻率的、仓促的",
+     "f": "决定"
+    }
+   ]
+  },
+  {
+   "id": 232,
+   "t": "occurrence / happening",
+   "c": "都表“事件”，occurrence 是发生的事（中性），happening 常指不寻常的事。",
+   "n": "说常见现象、发生率用 occurrence；说离奇事件、艺术活动用 happening。",
+   "m": [
+    {
+     "w": "occurrence",
+     "c": "发生、事件",
+     "f": "中性、可计数"
+    },
+    {
+     "w": "happening",
+     "c": "事件、发生的事",
+     "f": "常指不寻常"
+    }
+   ]
+  },
+  {
+   "id": 233,
+   "t": "wander / roam",
+   "c": "都表“漫游”，wander 是无目的走、也指走神，roam 是大范围游荡。",
+   "n": "说在街上闲走、思路跑偏用 wander；说漫游世界、动物游荡用 roam。",
+   "m": [
+    {
+     "w": "wander",
+     "c": "漫步；走神",
+     "f": "无目的"
+    },
+    {
+     "w": "roam",
+     "c": "漫游、游荡",
+     "f": "范围大"
+    }
+   ]
+  },
+  {
+   "id": 234,
+   "t": "stroll / saunter",
+   "c": "都表“闲逛”，stroll 是悠闲散步，saunter 是慢悠悠地走。",
+   "n": "说饭后散步用 stroll；说带着从容姿态慢走用 saunter。",
+   "m": [
+    {
+     "w": "stroll",
+     "c": "散步、闲逛",
+     "f": "悠闲"
+    },
+    {
+     "w": "saunter",
+     "c": "漫步",
+     "f": "更慢，姿态从容"
+    }
+   ]
+  },
+  {
+   "id": 235,
+   "t": "territory / realm",
+   "c": "都表“范围”，territory 是领土、领域，realm 是领域、王国（抽象）。",
+   "n": "说国土、销售区域用 territory；说知识、艺术领域用 realm。",
+   "m": [
+    {
+     "w": "territory",
+     "c": "领土；领域",
+     "f": "地理或势力范围"
+    },
+    {
+     "w": "realm",
+     "c": "领域；王国",
+     "f": "抽象"
+    }
+   ]
+  },
+  {
+   "id": 236,
+   "t": "funeral / burial",
+   "c": "都表“葬”，funeral 是葬礼仪式，burial 是埋葬。",
+   "n": "说参加葬礼、葬礼仪式用 funeral；说土葬、海葬的方式用 burial。",
+   "m": [
+    {
+     "w": "funeral",
+     "c": "葬礼",
+     "f": "仪式"
+    },
+    {
+     "w": "burial",
+     "c": "埋葬、葬礼",
+     "f": "下葬行为"
+    }
+   ]
+  },
+  {
+   "id": 237,
+   "t": "exaggerate / brag",
+   "c": "都表“夸大”，exaggerate 是夸大事实，brag 是自夸。",
+   "n": "说描述失真用 exaggerate；说吹嘘自己用 brag about。",
+   "m": [
+    {
+     "w": "exaggerate",
+     "c": "夸大、夸张",
+     "f": "事实"
+    },
+    {
+     "w": "brag",
+     "c": "吹牛、自夸",
+     "f": "自己"
+    }
+   ]
+  },
+  {
+   "id": 238,
+   "t": "proposition / contention",
+   "c": "都表“主张”，proposition 是提议、命题，contention 是争论中的论点。",
+   "n": "说商业提案、逻辑命题用 proposition；说争辩中提出的观点用 contention。",
+   "m": [
+    {
+     "w": "proposition",
+     "c": "主张、提议；命题",
+     "f": "待讨论"
+    },
+    {
+     "w": "contention",
+     "c": "论点、争论",
+     "f": "争辩中"
+    }
+   ]
+  },
+  {
+   "id": 239,
+   "t": "veto / overrule",
+   "c": "都表“否决”，veto 是行使否决权，overrule 是上级驳回。",
+   "n": "说总统、安理会否决用 veto；说法官驳回异议用 overrule。",
+   "m": [
+    {
+     "w": "veto",
+     "c": "否决、否决权",
+     "f": "权力"
+    },
+    {
+     "w": "overrule",
+     "c": "驳回、否决",
+     "f": "上级裁定"
+    }
+   ]
+  },
+  {
+   "id": 240,
+   "t": "forum / symposium",
+   "c": "都表“讨论会”，forum 是公开论坛，symposium 是学术研讨会。",
+   "n": "说网络论坛、公众讨论用 forum；说专题学术会议用 symposium。",
+   "m": [
+    {
+     "w": "forum",
+     "c": "论坛、讨论会",
+     "f": "公开"
+    },
+    {
+     "w": "symposium",
+     "c": "研讨会",
+     "f": "学术"
+    }
+   ]
+  },
+  {
+   "id": 241,
+   "t": "chart / graph",
+   "c": "都表“图表”，chart 是图表、航图，graph 是数据曲线图。",
+   "n": "说流程图、航海图、排行榜用 chart；说坐标曲线用 graph。",
+   "m": [
+    {
+     "w": "chart",
+     "c": "图表、航图",
+     "f": "多种图示"
+    },
+    {
+     "w": "graph",
+     "c": "图表、曲线图",
+     "f": "数据关系"
+    }
+   ]
+  },
+  {
+   "id": 242,
+   "t": "cheat / swindle",
+   "c": "都表“骗”，cheat 是欺骗、作弊，swindle 是诈骗钱财。",
+   "n": "说考试作弊、占便宜用 cheat；说被骗走一大笔钱用 swindle。",
+   "m": [
+    {
+     "w": "cheat",
+     "c": "欺骗、作弊",
+     "f": "通用"
+    },
+    {
+     "w": "swindle",
+     "c": "诈骗、骗取",
+     "f": "钱财"
+    }
+   ]
+  },
+  {
+   "id": 243,
+   "t": "divert / deflect",
+   "c": "都表“转向”，divert 是转移方向、注意力，deflect 是使偏转。",
+   "n": "说改道、转移资金、转移注意力用 divert；说光线、子弹、批评偏转用 deflect。",
+   "m": [
+    {
+     "w": "divert",
+     "c": "转移、改道",
+     "f": "主动改变方向"
+    },
+    {
+     "w": "deflect",
+     "c": "使偏转、挡开",
+     "f": "外力使其偏离"
+    }
+   ]
+  },
+  {
+   "id": 244,
+   "t": "cereal / grain",
+   "c": "都表“谷物”，cereal 是谷类食品、麦片，grain 是谷物、颗粒。",
+   "n": "说早餐麦片、谷类作物用 cereal；说一粒谷物、粮食用 grain。",
+   "m": [
+    {
+     "w": "cereal",
+     "c": "谷物；麦片",
+     "f": "食品"
+    },
+    {
+     "w": "grain",
+     "c": "谷物、颗粒",
+     "f": "作物与颗粒"
+    }
+   ]
+  },
+  {
+   "id": 245,
+   "t": "futile / invalid",
+   "c": "都表“无效”，futile 是徒劳无功，invalid 是法律、证件无效。",
+   "n": "说努力白费用 futile；说合同、票证、论证无效用 invalid。",
+   "m": [
+    {
+     "w": "futile",
+     "c": "徒劳的、无效的",
+     "f": "努力"
+    },
+    {
+     "w": "invalid",
+     "c": "无效的、作废的",
+     "f": "法律、证件"
+    }
+   ]
+  },
+  {
+   "id": 246,
+   "t": "layout / format",
+   "c": "都表“版式”，layout 是版面布局，format 是格式、样式。",
+   "n": "说页面排版、房间布局用 layout；说文件格式、节目形式用 format。",
+   "m": [
+    {
+     "w": "layout",
+     "c": "布局、版面设计",
+     "f": "空间排列"
+    },
+    {
+     "w": "format",
+     "c": "格式、样式",
+     "f": "规格"
+    }
+   ]
+  },
+  {
+   "id": 247,
+   "t": "structure / make-up / fabric",
+   "c": "都表“构造”，structure 是结构，make-up 是构成、性格，fabric 是织物或社会结构。",
+   "n": "说建筑结构、组织架构用 structure；说人的性格、队伍构成用 make-up；说社会结构用 fabric。",
+   "m": [
+    {
+     "w": "structure",
+     "c": "结构、构造",
+     "f": "整体框架"
+    },
+    {
+     "w": "make-up",
+     "c": "构成；性格；化妆",
+     "f": "组成或天性"
+    },
+    {
+     "w": "fabric",
+     "c": "织物；结构",
+     "f": "社会、建筑"
+    }
+   ]
+  },
+  {
+   "id": 248,
+   "t": "humane / kindhearted",
+   "c": "都表“仁慈”，humane 是人道的，kindhearted 是心肠好。",
+   "n": "说人道对待、人道主义用 humane；说某人天性善良用 kindhearted。",
+   "m": [
+    {
+     "w": "humane",
+     "c": "人道的、仁慈的",
+     "f": "对待方式"
+    },
+    {
+     "w": "kindhearted",
+     "c": "好心肠的",
+     "f": "人的天性"
+    }
+   ]
+  },
+  {
+   "id": 249,
+   "t": "conclusion / ending",
+   "c": "都表“结尾”，conclusion 是结论、正式结束，ending 是故事或事件的结局。",
+   "n": "说得出结论、会议结束用 conclusion；说小说、电影的结局用 ending。",
+   "m": [
+    {
+     "w": "conclusion",
+     "c": "结论；结尾",
+     "f": "正式收尾或推论结果"
+    },
+    {
+     "w": "ending",
+     "c": "结局、结尾",
+     "f": "故事、事件"
+    }
+   ]
+  },
+  {
+   "id": 250,
+   "t": "dispute / strife",
+   "c": "都表“争”，dispute 是具体争执，strife 是长期纷争、冲突。",
+   "n": "说劳资、贸易争执用 dispute；说社会动荡、长期不和用 strife。",
+   "m": [
+    {
+     "w": "dispute",
+     "c": "争执、纠纷",
+     "f": "具体、双方"
+    },
+    {
+     "w": "strife",
+     "c": "纷争、冲突",
+     "f": "长期、群体"
+    }
+   ]
+  },
+  {
+   "id": 251,
+   "t": "destiny / fate",
+   "c": "都表“命运”，destiny 是注定的人生走向，fate 是人力不可控的结局。",
+   "n": "说使命感、命中注定用 destiny；说厄运、无法逃脱的结局用 fate。",
+   "m": [
+    {
+     "w": "destiny",
+     "c": "命运、天命",
+     "f": "注定的走向，可含志向"
+    },
+    {
+     "w": "fate",
+     "c": "命运、结局",
+     "f": "不可控，常指厄运"
+    }
+   ]
+  },
+  {
+   "id": 253,
+   "t": "journal / log",
+   "c": "都表“日志”，journal 是日记、期刊（正式），log 是记录表、航行日志。",
+   "n": "说学术期刊、个人日记用 journal；说系统日志、值班记录用 log。",
+   "m": [
+    {
+     "w": "journal",
+     "c": "日记；期刊",
+     "f": "正式、成册"
+    },
+    {
+     "w": "log",
+     "c": "日志、记录",
+     "f": "逐条记录"
+    }
+   ]
+  },
+  {
+   "id": 254,
+   "t": "hug / embrace",
+   "c": "都表“拥抱”，hug 是亲密地紧抱，embrace 是拥抱（正式）或包含。",
+   "n": "说朋友紧抱用 hug；说正式拥抱、接受某种思想用 embrace。",
+   "m": [
+    {
+     "w": "hug",
+     "c": "拥抱、紧抱",
+     "f": "亲密、用力"
+    },
+    {
+     "w": "embrace",
+     "c": "拥抱；包含；接受",
+     "f": "正式，也可抽象"
+    }
+   ]
+  },
+  {
+   "id": 255,
+   "t": "naive / credulous",
+   "c": "都表“天真”，naive 是缺乏经验，credulous 是轻信易骗。",
+   "n": "说想法天真用 naive；说轻易相信别人用 credulous。",
+   "m": [
+    {
+     "w": "naive",
+     "c": "天真的、幼稚的",
+     "f": "缺乏经验"
+    },
+    {
+     "w": "credulous",
+     "c": "轻信的、易受骗的",
+     "f": "容易相信"
+    }
+   ]
+  },
+  {
+   "id": 256,
+   "t": "naive / childish",
+   "c": "都表“幼稚”，naive 是天真的（中性），childish 是孩子气的（贬义）。",
+   "n": "说不懂世故用 naive；说行为不成熟、耍脾气用 childish。",
+   "m": [
+    {
+     "w": "naive",
+     "c": "天真的、幼稚的",
+     "f": "中性，缺乏经验"
+    },
+    {
+     "w": "childish",
+     "c": "孩子气的、幼稚的",
+     "f": "贬义，不成熟"
+    }
+   ]
+  },
+  {
+   "id": 257,
+   "t": "astound / appall",
+   "c": "都表“使震惊”，astound 是惊讶赞叹，appall 是惊骇厌恶。",
+   "n": "说成绩、消息令人震惊用 astound；说暴行、条件令人震惊用 appall。",
+   "m": [
+    {
+     "w": "astound",
+     "c": "使震惊、使大吃一惊",
+     "f": "惊讶，可含赞叹"
+    },
+    {
+     "w": "appall",
+     "c": "使惊骇",
+     "f": "恐惧厌恶"
+    }
+   ]
+  },
+  {
+   "id": 258,
+   "t": "wrap / scarf",
+   "c": "都指“围巾”，wrap 是披肩、围裹物，scarf 是围巾。",
+   "n": "说披肩式的大围巾用 wrap；说普通围巾用 scarf。",
+   "m": [
+    {
+     "w": "wrap",
+     "c": "披肩、围巾；包装",
+     "f": "可围裹的大块织物"
+    },
+    {
+     "w": "scarf",
+     "c": "围巾、披巾",
+     "f": "颈部服饰"
+    }
+   ]
+  },
+  {
+   "id": 259,
+   "t": "classic / orthodox",
+   "c": "都表“传统”，classic 是经典的、典范的，orthodox 是正统的、公认的。",
+   "n": "说经典作品、典型案例用 classic；说正统教义、传统做法用 orthodox。",
+   "m": [
+    {
+     "w": "classic",
+     "c": "经典的、传统的",
+     "f": "典范，质量高"
+    },
+    {
+     "w": "orthodox",
+     "c": "正统的、传统的",
+     "f": "公认、合乎规范"
+    }
+   ]
+  },
+  {
+   "id": 261,
+   "t": "limp / inert",
+   "c": "都表“无生气”，limp 是身体软弱无力，inert 是惰性、不活动。",
+   "n": "说瘫软的手臂、无力的握手用 limp；说化学惰性、体制僵化用 inert。",
+   "m": [
+    {
+     "w": "limp",
+     "c": "软弱的、无生气的",
+     "f": "身体无力"
+    },
+    {
+     "w": "inert",
+     "c": "无生气的；惰性的",
+     "f": "不活动、不反应"
+    }
+   ]
+  },
+  {
+   "id": 262,
+   "t": "nasty / foul",
+   "c": "都表“令人不快”，nasty 是讨厌、恶劣，foul 是难闻、污浊、犯规。",
+   "n": "说态度恶劣、天气糟糕用 nasty；说气味、水质污浊用 foul。",
+   "m": [
+    {
+     "w": "nasty",
+     "c": "讨厌的、恶劣的",
+     "f": "态度、情况"
+    },
+    {
+     "w": "foul",
+     "c": "难闻的、污浊的；犯规",
+     "f": "气味、水质、规则"
+    }
+   ]
+  },
+  {
+   "id": 263,
+   "t": "landscape / panorama",
+   "c": "都表“景”，landscape 是陆上风景，panorama 是开阔的全景。",
+   "n": "说乡村风景、风景画用 landscape；说山顶俯瞰的全景用 panorama。",
+   "m": [
+    {
+     "w": "landscape",
+     "c": "风景、景色",
+     "f": "陆上景观"
+    },
+    {
+     "w": "panorama",
+     "c": "全景、概观",
+     "f": "开阔视野"
+    }
+   ]
+  },
+  {
+   "id": 264,
+   "t": "earnest / conscientious",
+   "c": "都表“认真”，earnest 是态度诚挚，conscientious 是尽责、一丝不苟。",
+   "n": "说诚恳的请求、认真的态度用 earnest；说工作负责、按规矩办事用 conscientious。",
+   "m": [
+    {
+     "w": "earnest",
+     "c": "认真的、诚挚的",
+     "f": "态度"
+    },
+    {
+     "w": "conscientious",
+     "c": "认真的、尽责的",
+     "f": "责任与细节"
+    }
+   ]
+  },
+  {
+   "id": 265,
+   "t": "reel / scroll",
+   "c": "都指“卷”，reel 是卷筒、线轴，scroll 是纸卷、卷轴。",
+   "n": "说胶片盘、钓线轮用 reel；说古书卷轴、页面滚动用 scroll。",
+   "m": [
+    {
+     "w": "reel",
+     "c": "卷筒、卷轴",
+     "f": "线、胶片"
+    },
+    {
+     "w": "scroll",
+     "c": "卷轴、纸卷",
+     "f": "纸张、书画"
+    }
+   ]
+  },
+  {
+   "id": 266,
+   "t": "diligent / industrious",
+   "c": "都表“勤奋”，diligent 是勤勉细心，industrious 是勤劳、不停工作。",
+   "n": "说学习用功、工作细心用 diligent；说民族勤劳、工厂不停产用 industrious。",
+   "m": [
+    {
+     "w": "diligent",
+     "c": "勤奋的、用功的",
+     "f": "细心、持续"
+    },
+    {
+     "w": "industrious",
+     "c": "勤劳的",
+     "f": "不停工作"
+    }
+   ]
+  },
+  {
+   "id": 267,
+   "t": "moist / humid",
+   "c": "都表“湿”，moist 是微湿、适宜湿润，humid 是空气潮湿闷热。",
+   "n": "说蛋糕湿润、皮肤保湿用 moist；说天气闷热潮湿用 humid。",
+   "m": [
+    {
+     "w": "moist",
+     "c": "潮湿的、湿润的",
+     "f": "程度轻，多含适宜"
+    },
+    {
+     "w": "humid",
+     "c": "潮湿的",
+     "f": "空气，闷热"
+    }
+   ]
+  },
+  {
+   "id": 268,
+   "t": "stammer / stutter",
+   "c": "都表“口吃”，stammer 是因紧张或习惯结巴，stutter 是言语障碍。",
+   "n": "说紧张得说不清用 stammer；说医学上的口吃用 stutter。",
+   "m": [
+    {
+     "w": "stammer",
+     "c": "结巴、口吃",
+     "f": "紧张或习惯"
+    },
+    {
+     "w": "stutter",
+     "c": "口吃",
+     "f": "言语障碍"
+    }
+   ]
+  },
+  {
+   "id": 269,
+   "t": "vertical / perpendicular / upright",
+   "c": "三个都表“直”，vertical 是竖直方向，perpendicular 是成直角，upright 是直立姿态。",
+   "n": "说垂直电梯、纵轴用 vertical；说两线成直角用 perpendicular；说人站直、柱子立着用 upright。",
+   "m": [
+    {
+     "w": "vertical",
+     "c": "垂直的、竖直的",
+     "f": "方向"
+    },
+    {
+     "w": "perpendicular",
+     "c": "垂直的、成直角的",
+     "f": "几何关系"
+    },
+    {
+     "w": "upright",
+     "c": "直立的；正直的",
+     "f": "姿态"
+    }
+   ]
+  },
+  {
+   "id": 271,
+   "t": "roar / growl",
+   "c": "都表“吼”，roar 是大声吼叫、轰鸣，growl 是低沉的吼。",
+   "n": "说狮子咆哮、引擎轰鸣用 roar；说狗低吼、肚子咕咕叫用 growl。",
+   "m": [
+    {
+     "w": "roar",
+     "c": "吼叫、轰鸣",
+     "f": "音量大的持续声"
+    },
+    {
+     "w": "growl",
+     "c": "低吼、咆哮",
+     "f": "低沉、带威胁"
+    }
+   ]
+  },
+  {
+   "id": 273,
+   "t": "brisk / high-spirited",
+   "c": "都表“有活力”，brisk 是行动轻快、生意兴隆，high-spirited 是情绪高涨。",
+   "n": "说步伐轻快、市场活跃用 brisk；说马、孩子兴奋用 high-spirited。",
+   "m": [
+    {
+     "w": "brisk",
+     "c": "轻快的、兴旺的",
+     "f": "行动或市场"
+    },
+    {
+     "w": "high-spirited",
+     "c": "生气勃勃的、兴高采烈的",
+     "f": "情绪"
+    }
+   ]
+  },
+  {
+   "id": 274,
+   "t": "grateful / indebted",
+   "c": "都表“感激”，grateful 是心里感谢，indebted 是欠人情、受恩惠。",
+   "n": "说谢谢帮助用 grateful；说欠某人人情、必须报答用 indebted to。",
+   "m": [
+    {
+     "w": "grateful",
+     "c": "感激的",
+     "f": "情感"
+    },
+    {
+     "w": "indebted",
+     "c": "感激的；负债的",
+     "f": "欠人情或钱"
+    }
+   ]
+  },
+  {
+   "id": 275,
+   "t": "steep / perpendicular",
+   "c": "都跟“陡”有关，steep 是坡度陡，perpendicular 是垂直成直角。",
+   "n": "说山坡陡、价格暴涨用 steep；说墙面与地面垂直用 perpendicular。",
+   "m": [
+    {
+     "w": "steep",
+     "c": "陡峭的；急剧的",
+     "f": "坡度"
+    },
+    {
+     "w": "perpendicular",
+     "c": "垂直的、成直角的",
+     "f": "几何"
+    }
+   ]
+  },
+  {
+   "id": 276,
+   "t": "pledge / vow",
+   "c": "都表“誓言”，pledge 是正式承诺、保证，vow 是庄严誓约。",
+   "n": "说捐款承诺、政治保证用 pledge；说婚誓、誓言用 vow。",
+   "m": [
+    {
+     "w": "pledge",
+     "c": "承诺、保证；誓言",
+     "f": "正式"
+    },
+    {
+     "w": "vow",
+     "c": "誓言、誓约",
+     "f": "庄严、情感重"
+    }
+   ]
+  },
+  {
+   "id": 277,
+   "t": "ferment / unrest",
+   "c": "都表“动荡”，ferment 是情绪、社会的酝酿动荡，unrest 是不安、动乱。",
+   "n": "说社会暗流涌动用 ferment；说罢工、抗议的动乱用 unrest。",
+   "m": [
+    {
+     "w": "ferment",
+     "c": "动荡、骚动",
+     "f": "情绪酝酿"
+    },
+    {
+     "w": "unrest",
+     "c": "不安、动乱",
+     "f": "社会秩序"
+    }
+   ]
+  },
+  {
+   "id": 278,
+   "t": "moor / heath",
+   "c": "都指“荒野”，moor 是英式高沼荒原，heath 是灌木荒地。",
+   "n": "说英格兰荒原用 moor；说石楠荒地用 heath。",
+   "m": [
+    {
+     "w": "moor",
+     "c": "荒野、沼地",
+     "f": "英式，多雾"
+    },
+    {
+     "w": "heath",
+     "c": "荒地、荒野",
+     "f": "灌木植被"
+    }
+   ]
+  },
+  {
+   "id": 279,
+   "t": "preface / foreword",
+   "c": "都是“前言”，preface 是作者自序，foreword 是他人作序。",
+   "n": "说作者说明写作缘由用 preface；说名家作序用 foreword。",
+   "m": [
+    {
+     "w": "preface",
+     "c": "前言、序",
+     "f": "作者本人写"
+    },
+    {
+     "w": "foreword",
+     "c": "前言、序言",
+     "f": "他人撰写"
+    }
+   ]
+  },
+  {
+   "id": 280,
+   "t": "dock / quay / wharf",
+   "c": "都指“码头”，dock 是船坞、装卸区，quay 是沿岸码头，wharf 是突堤码头。",
+   "n": "说修船船坞、集装箱码头用 dock；说沿河的石砌码头用 quay；说伸入水中的装卸码头用 wharf。",
+   "m": [
+    {
+     "w": "dock",
+     "c": "船坞、码头",
+     "f": "修船或装卸区"
+    },
+    {
+     "w": "quay",
+     "c": "码头",
+     "f": "沿岸平行"
+    },
+    {
+     "w": "wharf",
+     "c": "码头",
+     "f": "突堤，装卸用"
+    }
+   ]
+  },
+  {
+   "id": 281,
+   "t": "slander / blacken",
+   "c": "都表“诋毁”，slander 是口头诽谤，blacken 是抹黑名声。",
+   "n": "说造谣中伤、诽谤用 slander；说抹黑某人名誉用 blacken sb's name。",
+   "m": [
+    {
+     "w": "slander",
+     "c": "诽谤、诋毁",
+     "f": "口头，法律意义"
+    },
+    {
+     "w": "blacken",
+     "c": "抹黑、诋毁",
+     "f": "名誉"
+    }
+   ]
+  },
+  {
+   "id": 282,
+   "t": "vein / mode",
+   "c": "都表“方式”，vein 是风格、脉络（in the same vein），mode 是模式、方式。",
+   "n": "说风格延续、语气一致用 vein；说交通方式、运行模式用 mode。",
+   "m": [
+    {
+     "w": "vein",
+     "c": "风格、脉络；静脉",
+     "f": "in the same vein"
+    },
+    {
+     "w": "mode",
+     "c": "方式、模式",
+     "f": "运行或行为方式"
+    }
+   ]
+  },
+  {
+   "id": 283,
+   "t": "stall / booth",
+   "c": "都指“摊位”，stall 是集市摊位，booth 是亭子、隔间、展位。",
+   "n": "说菜市场摊位、货摊用 stall；说电话亭、投票亭、展位用 booth。",
+   "m": [
+    {
+     "w": "stall",
+     "c": "摊位、货摊",
+     "f": "集市"
+    },
+    {
+     "w": "booth",
+     "c": "亭、隔间、展位",
+     "f": "围合空间"
+    }
+   ]
+  },
+  {
+   "id": 285,
+   "t": "landmark / signpost",
+   "c": "都跟“路标”有关，landmark 是地标、里程碑，signpost 是指示牌。",
+   "n": "说城市地标、历史里程碑用 landmark；说路口指示方向的牌用 signpost。",
+   "m": [
+    {
+     "w": "landmark",
+     "c": "地标；里程碑",
+     "f": "显著标志或事件"
+    },
+    {
+     "w": "signpost",
+     "c": "路标、指示牌",
+     "f": "指路"
+    }
+   ]
+  },
+  {
+   "id": 287,
+   "t": "gale / gust",
+   "c": "都表“风”，gale 是八级大风，gust 是一阵突发的风。",
+   "n": "说气象预警的大风用 gale；说突然刮起的一阵风用 gust。",
+   "m": [
+    {
+     "w": "gale",
+     "c": "大风",
+     "f": "持续、强度大"
+    },
+    {
+     "w": "gust",
+     "c": "阵风",
+     "f": "短促、突发"
+    }
+   ]
+  },
+  {
+   "id": 288,
+   "t": "gulf / bay",
+   "c": "都指“海湾”，gulf 是大型海湾，bay 是较小的海湾。",
+   "n": "说波斯湾、墨西哥湾用 gulf；说小海湾、停泊湾用 bay。",
+   "m": [
+    {
+     "w": "gulf",
+     "c": "海湾；鸿沟",
+     "f": "规模大，也可指分歧"
+    },
+    {
+     "w": "bay",
+     "c": "海湾；隔间",
+     "f": "规模较小"
+    }
+   ]
+  },
+  {
+   "id": 289,
+   "t": "creek / brook",
+   "c": "都指“小溪”，creek 是美式小溪、英式小河口，brook 是小溪。",
+   "n": "说美式乡间小溪用 creek；说英式文学描写的小溪用 brook。",
+   "m": [
+    {
+     "w": "creek",
+     "c": "小溪；小湾",
+     "f": "美式常用"
+    },
+    {
+     "w": "brook",
+     "c": "小溪",
+     "f": "英式，文学色彩"
+    }
+   ]
+  },
+  {
+   "id": 291,
+   "t": "molecule / atom / speck",
+   "c": "三个都表“微粒”，molecule 是分子，atom 是原子，speck 是微小颗粒。",
+   "n": "说化学分子用 molecule；说原子能、原子用 atom；说一粒灰尘、一点污渍用 speck。",
+   "m": [
+    {
+     "w": "molecule",
+     "c": "分子",
+     "f": "化学结构"
+    },
+    {
+     "w": "atom",
+     "c": "原子",
+     "f": "物质基本单位"
+    },
+    {
+     "w": "speck",
+     "c": "微粒、斑点",
+     "f": "肉眼可见的小点"
+    }
+   ]
+  },
+  {
+   "id": 292,
+   "t": "generator / dynamo",
+   "c": "都指“发电机”，generator 是通用发电机，dynamo 是旧式直流发电机、也指精力充沛的人。",
+   "n": "说备用发电机、代码生成器用 generator；说自行车发电机、活力人物用 dynamo。",
+   "m": [
+    {
+     "w": "generator",
+     "c": "发电机、发生器",
+     "f": "通用"
+    },
+    {
+     "w": "dynamo",
+     "c": "发电机；精力充沛的人",
+     "f": "旧称或比喻"
+    }
+   ]
+  },
+  {
+   "id": 293,
+   "t": "proverb / axiom",
+   "c": "都指“格言”，proverb 是民间谚语，axiom 是自明的公理。",
+   "n": "说“早起的鸟儿有虫吃”用 proverb；说数学、逻辑公理用 axiom。",
+   "m": [
+    {
+     "w": "proverb",
+     "c": "谚语、格言",
+     "f": "民间流传"
+    },
+    {
+     "w": "axiom",
+     "c": "公理、格言",
+     "f": "不证自明"
+    }
+   ]
+  },
+  {
+   "id": 294,
+   "t": "discourse / thesis",
+   "c": "都跟“论述”有关，discourse 是话语、论述（正式），thesis 是论文、论点。",
+   "n": "说学术话语、公开论述用 discourse；说学位论文、核心论点是 thesis。",
+   "m": [
+    {
+     "w": "discourse",
+     "c": "论述、话语",
+     "f": "正式，语言层面"
+    },
+    {
+     "w": "thesis",
+     "c": "论文；论点",
+     "f": "学术"
+    }
+   ]
+  },
+  {
+   "id": 296,
+   "t": "leaflet / handout",
+   "c": "都指“传单”，leaflet 是单页印刷品，handout 是免费散发的材料、讲义。",
+   "n": "说街头派发的单页传单用 leaflet；说会上发的讲义、救济品用 handout。",
+   "m": [
+    {
+     "w": "leaflet",
+     "c": "传单、小册子",
+     "f": "单页印刷"
+    },
+    {
+     "w": "handout",
+     "c": "散发材料、讲义；施舍物",
+     "f": "免费发放"
+    }
+   ]
+  },
+  {
+   "id": 297,
+   "t": "removal / deposition",
+   "c": "都含“免职”，removal 是撤职、移走，deposition 是免职、作证、沉积。",
+   "n": "说撤职、搬迁用 removal；说法律证词、沉积物用 deposition。",
+   "m": [
+    {
+     "w": "removal",
+     "c": "移除、免职",
+     "f": "通用"
+    },
+    {
+     "w": "deposition",
+     "c": "免职；证词；沉积",
+     "f": "正式或地质"
+    }
+   ]
+  },
+  {
+   "id": 298,
+   "t": "tumult / uproar",
+   "c": "都表“喧闹”，tumult 是嘈杂骚动（也可指心绪），uproar 是喧嚷、强烈抗议。",
+   "n": "说人群骚动、心绪翻腾用 tumult；说公众哗然、会场大乱用 uproar。",
+   "m": [
+    {
+     "w": "tumult",
+     "c": "喧哗、骚动",
+     "f": "混乱嘈杂"
+    },
+    {
+     "w": "uproar",
+     "c": "喧闹、哗然",
+     "f": "含抗议"
+    }
+   ]
+  },
+  {
+   "id": 299,
+   "t": "overjoyed / hearty",
+   "c": "都含“高兴”，overjoyed 是狂喜，hearty 是热情爽朗、丰盛的。",
+   "n": "说听到好消息欣喜若狂用 overjoyed；说热情的欢迎、丰盛的一餐用 hearty。",
+   "m": [
+    {
+     "w": "overjoyed",
+     "c": "兴高采烈的、狂喜的",
+     "f": "情绪极强"
+    },
+    {
+     "w": "hearty",
+     "c": "热情友好的；丰盛的",
+     "f": "态度或饭菜"
+    }
+   ]
+  },
+  {
+   "id": 301,
+   "t": "barbaric / ferocious",
+   "c": "都表“残暴”，barbaric 是野蛮、不文明，ferocious 是凶猛、攻击性强。",
+   "n": "说野蛮刑罚、粗野行为用 barbaric；说猛兽、猛烈攻击用 ferocious。",
+   "m": [
+    {
+     "w": "barbaric",
+     "c": "野蛮的、残暴的",
+     "f": "不文明"
+    },
+    {
+     "w": "ferocious",
+     "c": "凶猛的、残暴的",
+     "f": "攻击性"
+    }
+   ]
+  },
+  {
+   "id": 302,
+   "t": "courageous / valiant",
+   "c": "都表“勇敢”，courageous 是面对危险有勇气，valiant 是英勇（战斗、崇高）。",
+   "n": "说敢于发声、面对疾病用 courageous；说英勇作战、奋力抢救用 valiant。",
+   "m": [
+    {
+     "w": "courageous",
+     "c": "勇敢的、无畏的",
+     "f": "面对危险"
+    },
+    {
+     "w": "valiant",
+     "c": "英勇的",
+     "f": "战斗、壮举"
+    }
+   ]
+  },
+  {
+   "id": 303,
+   "t": "steadfast / sturdy",
+   "c": "都表“坚定”，steadfast 是信念、忠诚不动摇，sturdy 是结构结实，也可指坚定。",
+   "n": "说立场坚定、忠贞不渝用 steadfast；说桌子结实、体格健壮用 sturdy。",
+   "m": [
+    {
+     "w": "steadfast",
+     "c": "坚定的、不动摇的",
+     "f": "信念、忠诚"
+    },
+    {
+     "w": "sturdy",
+     "c": "结实的、强健的",
+     "f": "结构、身体"
+    }
+   ]
+  },
+  {
+   "id": 304,
+   "t": "lofty / high-rise",
+   "c": "都表“高”，lofty 是高耸、崇高或高傲，high-rise 是高层的（建筑）。",
+   "n": "说崇高理想、高耸山峰用 lofty；说高层公寓、高楼用 high-rise。",
+   "m": [
+    {
+     "w": "lofty",
+     "c": "高耸的；崇高的；高傲的",
+     "f": "多义"
+    },
+    {
+     "w": "high-rise",
+     "c": "高层的、高耸的",
+     "f": "建筑"
+    }
+   ]
+  },
+  {
+   "id": 305,
+   "t": "credulous / gullible",
+   "c": "都表“易受骗”，credulous 是轻信（容易相信说法），gullible 是易上当（容易被人骗）。",
+   "n": "说轻信谣言用 credulous；说被骗子耍得团团转用 gullible。",
+   "m": [
+    {
+     "w": "credulous",
+     "c": "轻信的",
+     "f": "容易相信"
+    },
+    {
+     "w": "gullible",
+     "c": "易受骗的",
+     "f": "容易上当"
+    }
+   ]
+  },
+  {
+   "id": 306,
+   "t": "impersonal / aloof",
+   "c": "都表“冷淡”，impersonal 是无人情味、客观，aloof 是疏远、保持距离。",
+   "n": "说公文冷淡、制度无人情用 impersonal；说某人不合群、冷淡用 aloof。",
+   "m": [
+    {
+     "w": "impersonal",
+     "c": "无人情味的、客观的",
+     "f": "态度或氛围"
+    },
+    {
+     "w": "aloof",
+     "c": "冷淡的、疏远的",
+     "f": "人际距离"
+    }
+   ]
+  },
+  {
+   "id": 307,
+   "t": "hypocritical / pious",
+   "c": "都含“伪”，hypocritical 是伪善、言行不一，pious 是虔诚（也可讽指伪虔诚）。",
+   "n": "说当面一套背后一套用 hypocritical；说表面虔诚用 pious。",
+   "m": [
+    {
+     "w": "hypocritical",
+     "c": "伪善的、虚伪的",
+     "f": "言行不一"
+    },
+    {
+     "w": "pious",
+     "c": "虔诚的；伪虔诚的",
+     "f": "宗教表象"
+    }
+   ]
+  },
+  {
+   "id": 308,
+   "t": "conceited / complacent",
+   "c": "都表“自满”，conceited 是自负、自视过高，complacent 是安于现状、不思进取。",
+   "n": "说某人爱炫耀、看不起人用 conceited；说满足于现有成绩、放松警惕用 complacent。",
+   "m": [
+    {
+     "w": "conceited",
+     "c": "自负的、自满的",
+     "f": "骄傲，与人比较"
+    },
+    {
+     "w": "complacent",
+     "c": "自满的、自得的",
+     "f": "安于现状"
+    }
+   ]
+  },
+  {
+   "id": 309,
+   "t": "cordial / hearty",
+   "c": "都表“热情”，cordial 是诚恳友好（正式），hearty 是爽朗热情、丰盛。",
+   "n": "说正式会见、友好关系用 cordial；说爽朗的笑声、丰盛的一餐用 hearty。",
+   "m": [
+    {
+     "w": "cordial",
+     "c": "热情友好的、热诚的",
+     "f": "正式"
+    },
+    {
+     "w": "hearty",
+     "c": "热情友好的；丰盛的",
+     "f": "爽朗或饭菜"
+    }
+   ]
+  },
+  {
+   "id": 310,
+   "t": "thoroughfare / boulevard",
+   "c": "都指“大街”，thoroughfare 是通道、主干道，boulevard 是林荫大道。",
+   "n": "说交通干道、禁止通行用 thoroughfare；说城市宽阔的林荫大道用 boulevard。",
+   "m": [
+    {
+     "w": "thoroughfare",
+     "c": "大街、通道",
+     "f": "交通功能"
+    },
+    {
+     "w": "boulevard",
+     "c": "林荫大道",
+     "f": "宽阔、景观"
+    }
+   ]
+  },
+  {
+   "id": 316,
+   "t": "trolley / wagon",
+   "c": "都指“车”，trolley 是手推车、无轨电车，wagon 是四轮货车、铁路货车。",
+   "n": "超市手推车、餐车用 trolley；马车、铁路货车用 wagon。",
+   "m": [
+    {
+     "w": "trolley",
+     "c": "手推车；电车",
+     "f": "超市、餐车"
+    },
+    {
+     "w": "wagon",
+     "c": "四轮货车；铁路货车",
+     "f": "载货"
+    }
+   ]
+  },
+  {
+   "id": 317,
+   "t": "bridegroom / groom",
+   "c": "都指“新郎”，bridegroom 是婚礼场合的正式称呼，groom 也可指马夫。",
+   "n": "婚礼请柬、致辞用 bridegroom；日常叙述用 groom，注意它还有马夫义。",
+   "m": [
+    {
+     "w": "bridegroom",
+     "c": "新郎",
+     "f": "正式场合"
+    },
+    {
+     "w": "groom",
+     "c": "新郎；马夫",
+     "f": "多义"
+    }
+   ]
+  },
+  {
+   "id": 318,
+   "t": "alas / gosh",
+   "c": "都是感叹词，alas 表遗憾、哀叹，gosh 表惊讶。",
+   "n": "说“可惜、唉”用 alas（略旧、文学）；说“天哪”用 gosh（口语）。",
+   "m": [
+    {
+     "w": "alas",
+     "c": "唉、哎呀",
+     "f": "遗憾"
+    },
+    {
+     "w": "gosh",
+     "c": "天哪",
+     "f": "惊讶"
+    }
+   ]
+  },
+  {
+   "id": 319,
+   "t": "snicker / chuckle",
+   "c": "都指“偷笑”，snicker 是带讥讽的暗笑，chuckle 是愉悦的轻声笑。",
+   "n": "嘲笑别人出丑用 snicker；自己想到趣事低声笑用 chuckle。",
+   "m": [
+    {
+     "w": "snicker",
+     "c": "窃笑、暗笑",
+     "f": "不怀好意"
+    },
+    {
+     "w": "chuckle",
+     "c": "轻声笑、暗自笑",
+     "f": "愉悦"
+    }
+   ]
+  },
+  {
+   "id": 320,
+   "t": "powder / gunpowder",
+   "c": "都指“粉”，powder 是粉末、爽身粉、火药，gunpowder 专指火药。",
+   "n": "说奶粉、爽身粉用 powder；说明火药、火药桶用 gunpowder。",
+   "m": [
+    {
+     "w": "powder",
+     "c": "粉末；火药",
+     "f": "多义"
+    },
+    {
+     "w": "gunpowder",
+     "c": "火药",
+     "f": "专指"
+    }
+   ]
+  },
+  {
+   "id": 321,
+   "t": "souvenir / trophy",
+   "c": "都跟“纪念”有关，souvenir 是纪念品，trophy 是奖品、战利品。",
+   "n": "旅游买回来的用 souvenir；比赛赢的、狩猎所得的用 trophy。",
+   "m": [
+    {
+     "w": "souvenir",
+     "c": "纪念品",
+     "f": "购买、赠送"
+    },
+    {
+     "w": "trophy",
+     "c": "奖品；战利品",
+     "f": "赢得"
+    }
+   ]
+  },
+  {
+   "id": 322,
+   "t": "inventory / checklist",
+   "c": "都是“清单”，inventory 是库存清单，checklist 是核对清单。",
+   "n": "盘点货物、资产用 inventory；起飞前、手术前逐项核对用 checklist。",
+   "m": [
+    {
+     "w": "inventory",
+     "c": "库存清单、盘点",
+     "f": "货物资产"
+    },
+    {
+     "w": "checklist",
+     "c": "核对清单",
+     "f": "逐项确认"
+    }
+   ]
+  },
+  {
+   "id": 324,
+   "t": "accessory / complicity",
+   "c": "都跟“同谋”有关，accessory 是从犯（人），complicity 是共谋（行为）。",
+   "n": "说某人是事后从犯用 accessory；说参与共谋用 complicity。",
+   "m": [
+    {
+     "w": "accessory",
+     "c": "从犯；配件",
+     "f": "人，法律"
+    },
+    {
+     "w": "complicity",
+     "c": "共谋、串通",
+     "f": "行为，不可数"
+    }
+   ]
+  },
+  {
+   "id": 326,
+   "t": "mode / craze",
+   "c": "都表“风尚”，mode 是方式、时尚（正式），craze 是一时狂热。",
+   "n": "说交通方式、运行模式用 mode；说全民跟风的狂热用 craze。",
+   "m": [
+    {
+     "w": "mode",
+     "c": "方式、模式；时尚",
+     "f": "正式"
+    },
+    {
+     "w": "craze",
+     "c": "狂热、时尚",
+     "f": "短暂"
+    }
+   ]
+  },
+  {
+   "id": 327,
+   "t": "nightgown / pajamas",
+   "c": "都指“睡衣”，nightgown 是睡裙（多为女性），pajamas 是成套睡衣裤。",
+   "n": "说连衣裙式睡袍用 nightgown；说上下两件的睡衣裤用 pajamas。",
+   "m": [
+    {
+     "w": "nightgown",
+     "c": "睡裙、睡衣",
+     "f": "长袍式"
+    },
+    {
+     "w": "pajamas",
+     "c": "睡衣裤",
+     "f": "成套"
+    }
+   ]
+  },
+  {
+   "id": 328,
+   "t": "cloak / gloss",
+   "c": "都可用于“掩饰”，cloak 是斗篷，比喻掩盖；gloss 是光泽，比喻粉饰。",
+   "n": "说以…为幌子掩盖用 cloak；说粉饰问题、掩盖缺陷用 gloss over。",
+   "m": [
+    {
+     "w": "cloak",
+     "c": "斗篷；掩饰",
+     "f": "遮盖"
+    },
+    {
+     "w": "gloss",
+     "c": "光泽；粉饰",
+     "f": "gloss over"
+    }
+   ]
+  },
+  {
+   "id": 329,
+   "t": "texture / fabric",
+   "c": "都跟“织物”有关，texture 是质地、纹理，fabric 是织物、结构。",
+   "n": "说布料手感、皮肤纹理用 texture；说衣料、社会结构用 fabric。",
+   "m": [
+    {
+     "w": "texture",
+     "c": "质地、纹理",
+     "f": "手感"
+    },
+    {
+     "w": "fabric",
+     "c": "织物；结构",
+     "f": "材料或框架"
+    }
+   ]
+  },
+  {
+   "id": 330,
+   "t": "silky / glossy",
+   "c": "都表“光滑”，silky 是丝般柔滑，glossy 是表面有光泽。",
+   "n": "说头发、皮肤柔顺用 silky；说杂志纸张、照片光亮用 glossy。",
+   "m": [
+    {
+     "w": "silky",
+     "c": "丝滑的、柔滑的",
+     "f": "触感"
+    },
+    {
+     "w": "glossy",
+     "c": "有光泽的、光滑的",
+     "f": "视觉"
+    }
+   ]
+  },
+  {
+   "id": 331,
+   "t": "gloss / luster",
+   "c": "都表“光泽”，gloss 是表面光亮度（也指假象），luster 是光泽、荣光。",
+   "n": "说油漆、唇彩的亮用 gloss；说珍珠、金属的光泽或“增添光彩”用 luster。",
+   "m": [
+    {
+     "w": "gloss",
+     "c": "光泽；假象",
+     "f": "表面"
+    },
+    {
+     "w": "luster",
+     "c": "光泽；荣耀",
+     "f": "持久光辉"
+    }
+   ]
+  },
+  {
+   "id": 332,
+   "t": "snug / thermal",
+   "c": "都跟“保暖”有关，snug 是温暖舒适、贴身，thermal 是热的、保暖的（技术）。",
+   "n": "说小屋温暖、毛衣贴身用 snug；说保暖内衣、热成像用 thermal。",
+   "m": [
+    {
+     "w": "snug",
+     "c": "温暖舒适的；紧身的",
+     "f": "穿着感受"
+    },
+    {
+     "w": "thermal",
+     "c": "热的、保暖的",
+     "f": "技术属性"
+    }
+   ]
+  },
+  {
+   "id": 333,
+   "t": "tyrant / despot",
+   "c": "都指“暴君”，tyrant 是滥用权力的统治者，despot 是专制君主。",
+   "n": "说压迫人民的暴君用 tyrant；说绝对专权的君主用 despot。",
+   "m": [
+    {
+     "w": "tyrant",
+     "c": "暴君、专制统治者",
+     "f": "滥用权力"
+    },
+    {
+     "w": "despot",
+     "c": "专制君主",
+     "f": "绝对权力"
+    }
+   ]
+  },
+  {
+   "id": 334,
+   "t": "deposition / sediment",
+   "c": "都跟“沉积”有关，deposition 是沉积过程或沉积物（正式），sediment 是沉淀物。",
+   "n": "说地质沉积、法庭证词用 deposition；说河底泥沙用 sediment。",
+   "m": [
+    {
+     "w": "deposition",
+     "c": "沉积；证词；免职",
+     "f": "正式、多义"
+    },
+    {
+     "w": "sediment",
+     "c": "沉淀物、沉积物",
+     "f": "物质"
+    }
+   ]
+  },
+  {
+   "id": 335,
+   "t": "nobility / nobleman",
+   "c": "都指“贵族”，nobility 是贵族阶层（集合），nobleman 是一个贵族。",
+   "n": "说贵族阶级、贵族身份用 nobility；说某位贵族用 nobleman。",
+   "m": [
+    {
+     "w": "nobility",
+     "c": "贵族阶层；高贵",
+     "f": "集合"
+    },
+    {
+     "w": "nobleman",
+     "c": "贵族",
+     "f": "个人"
+    }
+   ]
+  },
+  {
+   "id": 336,
+   "t": "attorney / solicitor",
+   "c": "都指“律师”，attorney 是美式律师、代理人，solicitor 是英式事务律师。",
+   "n": "说美国律师、委托代理人用 attorney；说英国办理非诉讼事务的律师用 solicitor。",
+   "m": [
+    {
+     "w": "attorney",
+     "c": "律师、代理人",
+     "f": "美式"
+    },
+    {
+     "w": "solicitor",
+     "c": "事务律师",
+     "f": "英式"
+    }
+   ]
+  },
+  {
+   "id": 337,
+   "t": "cannon / artillery",
+   "c": "都指“炮”，cannon 是一门大炮，artillery 是火炮总称、炮兵部队。",
+   "n": "说舰炮、加农炮用 cannon；说炮兵、火炮力量用 artillery。",
+   "m": [
+    {
+     "w": "cannon",
+     "c": "大炮",
+     "f": "单门"
+    },
+    {
+     "w": "artillery",
+     "c": "火炮；炮兵",
+     "f": "总称、兵种"
+    }
+   ]
+  },
+  {
+   "id": 340,
+   "t": "rascal / scoundrel",
+   "c": "都指“坏家伙”，rascal 是无赖、也可指小淘气（较轻），scoundrel 是恶棍（重）。",
+   "n": "说孩子调皮、男人不老实用 rascal；说道德败坏的恶棍用 scoundrel。",
+   "m": [
+    {
+     "w": "rascal",
+     "c": "无赖；小淘气",
+     "f": "较轻"
+    },
+    {
+     "w": "scoundrel",
+     "c": "恶棍、流氓",
+     "f": "重"
+    }
+   ]
+  },
+  {
+   "id": 342,
+   "t": "balcony / veranda",
+   "c": "都指“阳台”，balcony 是楼房的阳台，veranda 是平房的游廊。",
+   "n": "说高层公寓阳台用 balcony；说带顶的走廊式门廊用 veranda。",
+   "m": [
+    {
+     "w": "balcony",
+     "c": "阳台；楼厅",
+     "f": "悬挑，楼层"
+    },
+    {
+     "w": "veranda",
+     "c": "游廊、阳台",
+     "f": "落地，带顶"
+    }
+   ]
+  },
+  {
+   "id": 343,
+   "t": "aisle / corridor",
+   "c": "都指“通道”，aisle 是座位间的过道，corridor 是建筑内的走廊。",
+   "n": "说飞机、剧院、超市的过道用 aisle；说酒店、学校的走廊用 corridor。",
+   "m": [
+    {
+     "w": "aisle",
+     "c": "过道",
+     "f": "座位之间"
+    },
+    {
+     "w": "corridor",
+     "c": "走廊",
+     "f": "建筑通道"
+    }
+   ]
+  },
+  {
+   "id": 346,
+   "t": "beacon / lighthouse",
+   "c": "都跟“灯塔”有关，beacon 是信标、灯塔（可指信号），lighthouse 是灯塔建筑。",
+   "n": "说无线电信标、警示灯用 beacon；说海边白色灯塔用 lighthouse。",
+   "m": [
+    {
+     "w": "beacon",
+     "c": "信标、灯塔",
+     "f": "信号"
+    },
+    {
+     "w": "lighthouse",
+     "c": "灯塔",
+     "f": "建筑"
+    }
+   ]
+  },
+  {
+   "id": 347,
+   "t": "smudge / blot / stigma",
+   "c": "都表“污点”，smudge 是擦出的污渍，blot 是墨渍、污点，stigma 是耻辱标记。",
+   "n": "说玻璃手印、脸上污渍用 smudge；说墨渍、名誉污点用 blot；说社会污名用 stigma。",
+   "m": [
+    {
+     "w": "smudge",
+     "c": "污渍、污痕",
+     "f": "擦抹"
+    },
+    {
+     "w": "blot",
+     "c": "墨渍；污点",
+     "f": "液体"
+    },
+    {
+     "w": "stigma",
+     "c": "耻辱、污名",
+     "f": "社会评价"
+    }
+   ]
+  },
+  {
+   "id": 348,
+   "t": "grocery / foodstuff",
+   "c": "都指“食品”，grocery 是食品杂货（店），foodstuff 是食料、原料。",
+   "n": "说杂货店、买杂货用 grocery；说粮食、原料等食料用 foodstuff。",
+   "m": [
+    {
+     "w": "grocery",
+     "c": "食品杂货",
+     "f": "常用复数"
+    },
+    {
+     "w": "foodstuff",
+     "c": "食料、食品原料",
+     "f": "原料"
+    }
+   ]
+  },
+  {
+   "id": 350,
+   "t": "jelly / marmalade",
+   "c": "都指“果酱”，jelly 是果冻、透明果酱，marmalade 是橘子酱。",
+   "n": "说果冻、葡萄果酱用 jelly；说早餐的橘子酱用 marmalade。",
+   "m": [
+    {
+     "w": "jelly",
+     "c": "果冻、果酱",
+     "f": "透明"
+    },
+    {
+     "w": "marmalade",
+     "c": "橘子酱",
+     "f": "柑橘类"
+    }
+   ]
+  },
+  {
+   "id": 351,
+   "t": "oval / elliptical",
+   "c": "都表“椭圆”，oval 是卵形、椭圆形，elliptical 是几何椭圆，也可指省略的。",
+   "n": "说脸型、镜框用 oval；说几何椭圆轨道、省略句用 elliptical。",
+   "m": [
+    {
+     "w": "oval",
+     "c": "椭圆形的、卵形的",
+     "f": "日常"
+    },
+    {
+     "w": "elliptical",
+     "c": "椭圆的；省略的",
+     "f": "几何或语言"
+    }
+   ]
+  },
+  {
+   "id": 352,
+   "t": "width / breadth",
+   "c": "都表“宽”，width 是具体宽度，breadth 是宽度、广度（抽象）。",
+   "n": "说门宽、布料幅宽用 width；说知识面、胸怀的广度用 breadth。",
+   "m": [
+    {
+     "w": "width",
+     "c": "宽度",
+     "f": "具体尺寸"
+    },
+    {
+     "w": "breadth",
+     "c": "宽度；广度",
+     "f": "抽象范围"
+    }
+   ]
+  },
+  {
+   "id": 353,
+   "t": "trio / trinity",
+   "c": "都表“三”，trio 是三人组、三重奏，trinity 是三位一体。",
+   "n": "说三人乐队、三件套用 trio；说基督教三位一体用 trinity。",
+   "m": [
+    {
+     "w": "trio",
+     "c": "三人组、三重奏",
+     "f": "组合"
+    },
+    {
+     "w": "trinity",
+     "c": "三位一体、三合一",
+     "f": "宗教"
+    }
+   ]
+  },
+  {
+   "id": 354,
+   "t": "binary / dual",
+   "c": "都表“二”，binary 是二元的、二进制的，dual 是双重的、两方面的。",
+   "n": "说二进制、二元选择用 binary；说双重身份、双重用途用 dual。",
+   "m": [
+    {
+     "w": "binary",
+     "c": "二元的、二进制的",
+     "f": "两个互斥"
+    },
+    {
+     "w": "dual",
+     "c": "双重的、双的",
+     "f": "并存"
+    }
+   ]
+  },
+  {
+   "id": 356,
+   "t": "pottery / ceramic",
+   "c": "都指“陶瓷”，pottery 是陶器（制品），ceramic 是陶瓷材料、制品。",
+   "n": "说手工陶罐、陶艺用 pottery；说工业陶瓷、陶瓷材料用 ceramic。",
+   "m": [
+    {
+     "w": "pottery",
+     "c": "陶器、陶艺",
+     "f": "制品"
+    },
+    {
+     "w": "ceramic",
+     "c": "陶瓷、陶瓷制品",
+     "f": "材料"
+    }
+   ]
+  },
+  {
+   "id": 357,
+   "t": "dummy / puppet",
+   "c": "都指“假物/傀儡”，dummy 是假人、仿制品，puppet 是木偶、受人操纵的傀儡。",
+   "n": "说橱窗假人、样张用 dummy；说被操纵的政权、提线木偶用 puppet。",
+   "m": [
+    {
+     "w": "dummy",
+     "c": "假人；仿制品",
+     "f": "替代物"
+    },
+    {
+     "w": "puppet",
+     "c": "木偶；傀儡",
+     "f": "被操纵"
+    }
+   ]
+  },
+  {
+   "id": 359,
+   "t": "bacteria / germ",
+   "c": "都指“细菌”，bacteria 是细菌（复数，科学用语），germ 是病菌（日常）。",
+   "n": "说细菌培养、菌群用 bacteria；说手上病菌、germs 用 germ。",
+   "m": [
+    {
+     "w": "bacteria",
+     "c": "细菌",
+     "f": "复数，科学"
+    },
+    {
+     "w": "germ",
+     "c": "病菌；胚芽",
+     "f": "日常"
+    }
+   ]
+  },
+  {
+   "id": 360,
+   "t": "pharmacy / dispensary",
+   "c": "都指“药房”，pharmacy 是药店、药学，dispensary 是机构内的发药处。",
+   "n": "说街边药店、药学专业用 pharmacy；说医院、学校的发药室用 dispensary。",
+   "m": [
+    {
+     "w": "pharmacy",
+     "c": "药房；药学",
+     "f": "商业或学科"
+    },
+    {
+     "w": "dispensary",
+     "c": "药房、发药处",
+     "f": "机构内"
+    }
+   ]
+  },
+  {
+   "id": 363,
+   "t": "corpse / carcass",
+   "c": "都指“尸体”，corpse 是人的尸体，carcass 是动物尸体。",
+   "n": "说人的遗体用 corpse；说牛羊、野兽的尸体用 carcass。",
+   "m": [
+    {
+     "w": "corpse",
+     "c": "尸体",
+     "f": "人"
+    },
+    {
+     "w": "carcass",
+     "c": "尸体、残骸",
+     "f": "动物"
+    }
+   ]
+  },
+  {
+   "id": 364,
+   "t": "brow / eyebrow",
+   "c": "都指“眉”，brow 是额头、眉（文学），eyebrow 是眉毛。",
+   "n": "说眉头紧锁、额头上用 brow；说修眉、眉毛用 eyebrow。",
+   "m": [
+    {
+     "w": "brow",
+     "c": "额头；眉毛",
+     "f": "文学、整体"
+    },
+    {
+     "w": "eyebrow",
+     "c": "眉毛",
+     "f": "具体部位"
+    }
+   ]
+  },
+  {
+   "id": 365,
+   "t": "smith / blacksmith",
+   "c": "都跟“铁匠”有关，smith 是工匠（构成复合词），blacksmith 是铁匠。",
+   "n": "说 goldsmith、silversmith 等复合词用 -smith；说打铁的匠人用 blacksmith。",
+   "m": [
+    {
+     "w": "smith",
+     "c": "工匠、铁匠",
+     "f": "构词成分"
+    },
+    {
+     "w": "blacksmith",
+     "c": "铁匠",
+     "f": "打铁"
+    }
+   ]
+  },
+  {
+   "id": 366,
+   "t": "hairdresser / barber",
+   "c": "都指“理发师”，hairdresser 是发型师（男女客都接），barber 是男理发师。",
+   "n": "说沙龙发型师用 hairdresser；说街边男士理发店用 barber。",
+   "m": [
+    {
+     "w": "hairdresser",
+     "c": "发型师、理发师",
+     "f": "沙龙"
+    },
+    {
+     "w": "barber",
+     "c": "理发师",
+     "f": "男士"
+    }
+   ]
+  }
+ ]
+}
