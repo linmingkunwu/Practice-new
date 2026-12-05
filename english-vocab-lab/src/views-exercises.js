@@ -74,7 +74,7 @@ function exChoiceOptions(correct, pool, n = 3) {
 }
 
 function buildExItems(mode, count) {
-  const words = shuffle(STATE.words);
+  const words = shuffle(visibleWords());
   if (mode === 'synonym') {
     const pool = shuffle(STATE.groups.flatMap(g => (g.exercises || []).map((ex, i) => ({ g, ex, i }))));
     return pool.slice(0, count).map(({ g, ex, i }) => {
