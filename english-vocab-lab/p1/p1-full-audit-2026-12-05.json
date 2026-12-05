@@ -1,0 +1,158 @@
+{
+ "at": "2026-12-05T07:12:02.382Z",
+ "data": {
+  "pages": 430,
+  "pageTypes": {
+   "cover_frontmatter": 3,
+   "toc": 2,
+   "vocabulary_lesson": 335,
+   "exam_exercise": 62,
+   "other": 2,
+   "cognitive_wordlist": 4,
+   "appendix": 4,
+   "wordlist_preview": 6,
+   "index": 12
+  },
+  "entries": 4427,
+  "confirmed": 4427,
+  "reviewStatus": {
+   "not_reviewed": 4417,
+   "verified": 10
+  },
+  "emptyMeaning": 2,
+  "emptyPhonetic": 10,
+  "emptyPos": 10,
+  "noExample": 1685,
+  "needsReview": 563,
+  "openIssues": 0,
+  "words": 4425,
+  "cognitive": 1914,
+  "origins": {
+   "seed": 36,
+   "textbook": 4389
+  },
+  "orphan": 14,
+  "wordsWithExamples": 2518,
+  "phrases": 284,
+  "phraseSources": {
+   "ai_supplement": 260,
+   "seed": 24
+  },
+  "groups": 322,
+  "groupSources": {
+   "seed": 5,
+   "ai_supplement": 302,
+   "user_notes": 15
+  },
+  "groupExercises": 656,
+  "mistakes": 2,
+  "due": 2,
+  "studyCore": 2497,
+  "studyCog": 4411,
+  "storage": {
+   "usageMB": 394,
+   "quotaMB": 10634
+  },
+  "dictAllItems": 50,
+  "dictAllCognitive": 0,
+  "includeCognitive": false
+ },
+ "consoleErrors": [],
+ "routes": [
+  {
+   "route": "dashboard",
+   "len": 639,
+   "errs": []
+  },
+  {
+   "route": "vocabulary",
+   "len": 1965,
+   "errs": []
+  },
+  {
+   "route": "word",
+   "len": 182,
+   "errs": []
+  },
+  {
+   "route": "synonyms",
+   "len": 33656,
+   "errs": []
+  },
+  {
+   "route": "synonymGroup",
+   "len": 182,
+   "errs": []
+  },
+  {
+   "route": "collocations",
+   "len": 42159,
+   "errs": []
+  },
+  {
+   "route": "sentences",
+   "len": 299325,
+   "errs": []
+  },
+  {
+   "route": "dictation",
+   "len": 1660,
+   "errs": []
+  },
+  {
+   "route": "paper",
+   "len": 462,
+   "errs": []
+  },
+  {
+   "route": "exercises",
+   "len": 468,
+   "errs": []
+  },
+  {
+   "route": "ocr",
+   "len": 1725,
+   "errs": []
+  },
+  {
+   "route": "history",
+   "len": 247,
+   "errs": []
+  },
+  {
+   "route": "mistakes",
+   "len": 649,
+   "errs": []
+  },
+  {
+   "route": "review",
+   "len": 738,
+   "errs": []
+  },
+  {
+   "route": "myvocab",
+   "len": 2194,
+   "errs": []
+  },
+  {
+   "route": "analytics",
+   "len": 795,
+   "errs": []
+  },
+  {
+   "route": "settings",
+   "len": 2038,
+   "errs": []
+  },
+  {
+   "route": "textbooks",
+   "len": 605,
+   "errs": []
+  },
+  {
+   "route": "textbook",
+   "len": 184,
+   "errs": []
+  }
+ ]
+}
