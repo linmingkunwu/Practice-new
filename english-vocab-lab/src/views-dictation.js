@@ -242,7 +242,23 @@ async function buildDictItems(o) {
       const allow = new Set(o.tbMistakeWordIds);
       entries = entries.filter(e => allow.has(e.masterWordId));
     }
-    if (!entries.length) { toast('这个教材范围没有已确认词条，请先完成校对', 'warn', 4000); return []; }
+    if (!entries.length) {
+      let why = '这个教材范围没有已确认词条，请先完成校对';
+      /* 先看“整段、不筛错词、不勾认知”时是否本来就没词，再判断是分段还是错词导致为空。
+         顺序错了会把 L1 的错词问题误报成认知词问题。 */
+      const base = await TB.studyEntries(tbBook.id, { partId: o.tbPart, lessonIds, level: o.tbLevel, mode: 'original' });
+      if (!base.length && !o.includeCognitive) {
+        const withCog = await TB.studyEntries(tbBook.id, { partId: o.tbPart, lessonIds, level: o.tbLevel, includeCognitive: true, mode: 'original' });
+        if (withCog.length) why = '所选范围属于 Part IV 认知词汇，请勾选“包含 Part IV 认知词汇”';
+      }
+      if (why.startsWith('这个教材范围') && Array.isArray(o.tbMistakeWordIds) && o.tbMistakeWordIds.length) {
+        why = '这些错词不在当前分段或筛选范围内：请把“每课分段”改为整课、词汇等级改为全部等级后再试';
+      }
+      if (why.startsWith('这个教材范围') && lessonHalf) {
+        why = '这一段没有可用词条：换“前半/后半”，或把“每课分段”改为整课';
+      }
+      toast(why, 'warn', 6000); return [];
+    }
     entries.forEach(e => tbMeta.set(e.masterWordId, e));
     words = entries.map(e => wordById(e.masterWordId)).filter(Boolean);
     if (!words.length) { toast('教材词条尚未合并到全局词库，请在校对页确认', 'warn', 4000); return []; }
@@ -550,6 +566,9 @@ function mountDictResult() {
   btn.addEventListener('click', () => {
     const opts = Object.assign({}, dictOptions(), {
       source: 'textbook', textbookId: wrong[0].item.bookId, tbPart: '', tbLessonIds: [lessonId],
+      /* 错词是按 id 精确重练：必须解除分段、等级、认知层限制，
+         否则“前半”会把这些词切掉，结果一条都取不到。 */
+      tbLessonFrom: '', tbLessonTo: '', tbLessonHalf: 'all', tbLevel: '', includeCognitive: true,
       tbMistakeWordIds: ids, tbOrder: 'original', mode: 'en', count: ids.length, shuffle: false
     });
     DICT = null;
@@ -600,7 +619,7 @@ function renderDictResult() {
 /* ============================================================
    纸笔试卷生成
    ============================================================ */
-let PAPER_OPTS = { title: '英语听写练习', count: 20, source: 'all', category: '四级词汇', type: 'zh', perPage: 10, showNumber: true, blanks: true, includeAnswerSheet: true, textbookId: '', tbPart: '', tbLessonIds: [], tbLessonFrom: '', tbLessonTo: '', tbLessonHalf: 'all', tbOrder: 'original', tbLevel: '' };
+let PAPER_OPTS = { title: '英语听写练习', count: 20, source: 'all', category: '四级词汇', type: 'zh', perPage: 10, showNumber: true, blanks: true, includeAnswerSheet: true, textbookId: '', tbPart: '', tbLessonIds: [], tbLessonFrom: '', tbLessonTo: '', tbLessonHalf: 'all', tbOrder: 'original', tbLevel: '', includeCognitive: false };
 
 VIEWS.paper = {
   title: '纸笔试卷',
@@ -637,6 +656,7 @@ VIEWS.paper = {
                 </select></div>
                 <div class="field"><label>顺序</label><select class="select" id="pp-tb-order"><option value="original" ${PAPER_OPTS.tbOrder === 'original' ? 'selected' : ''}>原书顺序</option><option value="random" ${PAPER_OPTS.tbOrder === 'random' ? 'selected' : ''}>随机抽取</option></select></div>
                 <div class="field"><label>词汇等级</label><select class="select" id="pp-tb-level"><option value="">全部等级</option>${tb ? TB.levels(tb).map(lv => `<option value="${esc(lv)}" ${PAPER_OPTS.tbLevel === lv ? 'selected' : ''}>${esc(lv)}</option>`).join('') : ''}</select></div>
+                <div class="field"><label>认知词表</label><label class="check"><input type="checkbox" id="pp-tb-cognitive" ${PAPER_OPTS.includeCognitive ? 'checked' : ''}><span>包含 Part IV 认知词汇</span></label></div>
               </div><div class="hint" style="margin-top:6px">每道题会保存 bookId、lessonId、wordId 与题号，批改时按任务 ID 匹配。</div>`;
             })() : '<div class="explain">还没有教材，请先到教材中心导入。</div>'}
           </div>
@@ -685,6 +705,7 @@ VIEWS.paper = {
     $('#pp-tb-level')?.addEventListener('change', e => { PAPER_OPTS.tbLevel = e.target.value; });
     $('#pp-tb-to')?.addEventListener('change', e => { PAPER_OPTS.tbLessonTo = e.target.value; PAPER_OPTS.tbLessonIds = []; });
     $('#pp-tb-half')?.addEventListener('change', e => { PAPER_OPTS.tbLessonHalf = e.target.value; });
+    $('#pp-tb-cognitive')?.addEventListener('change', e => { PAPER_OPTS.includeCognitive = e.target.checked; });
     [['#pp-num', 'showNumber'], ['#pp-blanks', 'blanks'], ['#pp-ans', 'includeAnswerSheet']].forEach(([sel, k]) => {
       const el = $(sel); if (el) el.addEventListener('change', () => { PAPER_OPTS[k] = el.checked; });
     });
@@ -723,8 +744,17 @@ async function generatePaper(opts) {
       lessonIds = all.slice(a, b + 1).map(l => l.id);
     }
     const lessonHalf = opts.tbLessonHalf === 'first' || opts.tbLessonHalf === 'second' ? opts.tbLessonHalf : '';
-    tbEntries = await TB.studyEntries(tbBook.id, { partId: opts.tbPart, lessonIds, level: opts.tbLevel, lessonHalf, mode: opts.tbOrder === 'random' ? 'random' : 'original' });
-    if (!tbEntries.length) { toast('教材范围没有已确认词条，请先完成校对', 'warn', 4000); return; }
+    tbEntries = await TB.studyEntries(tbBook.id, { partId: opts.tbPart, lessonIds, level: opts.tbLevel, lessonHalf, includeCognitive: !!opts.includeCognitive, mode: opts.tbOrder === 'random' ? 'random' : 'original' });
+    if (!tbEntries.length) {
+      let why = '教材范围没有已确认词条，请先完成校对';
+      const base = await TB.studyEntries(tbBook.id, { partId: opts.tbPart, lessonIds, level: opts.tbLevel, mode: 'original' });
+      if (!base.length && !opts.includeCognitive) {
+        const withCog = await TB.studyEntries(tbBook.id, { partId: opts.tbPart, lessonIds, level: opts.tbLevel, includeCognitive: true, mode: 'original' });
+        if (withCog.length) why = '所选范围属于 Part IV 认知词汇，请勾选“包含 Part IV 认知词汇”';
+      }
+      if (why.startsWith('教材范围没有') && lessonHalf) why = '这一段没有可用词条：换“前半/后半”，或把“每课分段”改为整课';
+      toast(why, 'warn', 6000); return;
+    }
     pool = tbEntries.map(e => wordById(e.masterWordId)).filter(Boolean);
   } else {
     pool = paperPool(opts.source, opts.category);
