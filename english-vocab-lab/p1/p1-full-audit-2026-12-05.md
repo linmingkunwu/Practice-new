@@ -322,12 +322,44 @@ P1 文档里的“五层分离、字段级来源、问题生命周期”目前**
 | 释义含英文长串 | **0** |
 | 词条 / 主档词 | 4,424 / 4,423 |
 
-### 10.7 仍未处理
+### 10.7 fieldSources（16:10）
+
+只给“新增”和“确实改过”的条目补来源，不对 4,154 条未修订核心词造假：
+
+| 范围 | 条目 | 写入 |
+|---|---|---|
+| 新增：认知词表（`bulk-mwxlnn2f-x7s`） | 270 | 各字段 `textbook` |
+| 修改：本轮清理过的条目 | 259（其中 13 条属于认知词表，同时有 textbook 与 user_added） | 变更字段 `user_added` |
+| **合计有来源** | **516 / 4,424** | — |
+| 未修订核心词 | 3,908 | 保持缺失（未知），不伪造 |
+
+字段级分布：
+
+| 字段 | 条数 |
+|---|---|
+| 释义 | 406 |
+| 词性 | 396 |
+| 音标 | 277 |
+| 词头 | 271 |
+| 定义 / 例句 | 0（未改，不写） |
+
+两条规则避免夸大：
+
+1. `originalFields` 是全字段快照，不是修改清单；只标“当前值 ≠ 快照且当前有值”的字段。
+2. 被清空的字段（如 64 条 `definition`）不算人工改写，不写 `user_added`。
+
+样本：
+
+- `gorilla`：word/pos/meaning = textbook，phonetic = user_added（音标修正过）
+- `supreme`：meaning/pos = user_added（本次补录）
+- `abandon`：无 fieldSources（未改过）
+
+### 10.8 仍未处理
 
 | 项 | 说明 |
 |---|---|
+| `sourceType` / 全量 `schemaVersion` | 仍未迁移；`fieldSources` 只覆盖新增与修改条目 |
 | 释义带【同 X】标注（31 条） | 视为有用的近义提示，保留 |
-| `fieldSources` / `sourceType` / 全量 `schemaVersion` | 结构性迁移，影响面大，未动 |
 | 词条级人工核对（reviewStatus） | 4,415 条仍是 `bulk_import`，没有逐条人工核对 |
 
 数据快照：`p1/p1-meaning-clean-2026-12-05.json`、`p1/p1-delete-abandon-2026-12-05.json`；对照清单 `p1/p1-meaning-clean-2026-12-05.csv`、`p1/p1-empty-field-fix-2026-12-05.csv`。
