@@ -184,6 +184,7 @@ VIEWS.settings = {
             </div>
             <div class="hr" style="margin:2px 0"></div>
             <div class="row"><div style="flex:1"><b class="small">显示音标</b><div class="hint">在词卡与听写提示中显示 IPA。</div></div><label class="switch"><input type="checkbox" id="set-phonetic" ${s.showPhonetic ? 'checked' : ''}><span></span></label></div>
+            <div class="row"><div style="flex:1"><b class="small">学习范围包含认知词</b><div class="hint">默认排除 Part IV 认知词汇；开启后首页、单词学习、复习与听写都会包含它们。</div></div><label class="switch"><input type="checkbox" id="set-cognitive" ${s.includeCognitive ? 'checked' : ''}><span></span></label></div>
             <div class="row"><div style="flex:1"><b class="small">侧边栏折叠</b><div class="hint">折叠后只显示图标，桌面端可用。</div></div><label class="switch"><input type="checkbox" id="set-collapse" ${s.sidebarCollapsed ? 'checked' : ''}><span></span></label></div>
           </div>
         </div>
@@ -319,6 +320,7 @@ VIEWS.settings = {
   mount() {
     $$('[data-theme-set]').forEach(b => b.addEventListener('click', () => { saveSettings({ theme: b.dataset.themeSet }); renderRoute(); }));
     $('#set-phonetic')?.addEventListener('change', e => saveSettings({ showPhonetic: e.target.checked }));
+    $('#set-cognitive')?.addEventListener('change', e => saveSettings({ includeCognitive: e.target.checked }));
     $('#set-collapse')?.addEventListener('change', e => { saveSettings({ sidebarCollapsed: e.target.checked }); applySidebar(); });
     $('#set-save-goal')?.addEventListener('click', () => {
       saveSettings({

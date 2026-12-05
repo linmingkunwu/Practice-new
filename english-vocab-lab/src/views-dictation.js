@@ -31,6 +31,7 @@ function dictOptions() {
         const ls = TB.lessons(bk);
         o.source = 'textbook';
         o.textbookId = bk.id;
+        o.includeCognitive = !!SETTINGS.includeCognitive;
         if (ls.some(l => l.id === 'L1')) { o.tbLessonFrom = 'L1'; o.tbLessonTo = 'L1'; }
       } else {
         o.source = 'all';

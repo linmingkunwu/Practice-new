@@ -124,8 +124,8 @@ VIEWS.review = {
   render() {
     if (REVIEW) return REVIEW.stage === 'result' ? renderReviewResult() : renderReviewQuestion();
     const due = SRS.due();
-    const shaky = STATE.mistakes.filter(m => m.status === 'shaky');
-    const favs = STATE.words.filter(w => w.favorite);
+    const shaky = visibleMistakes(STATE.mistakes.filter(m => m.status === 'shaky'));
+    const favs = visibleWords().filter(w => w.favorite);
     const intervals = SRS_INTERVALS.map((d, i) => `${d === 0 ? '当天' : '第 ' + d + ' 天'}`).join(' → ');
     return `
     ${pageHead('间隔复习', '答对会逐步拉长间隔，答错会重置并提高优先级。复习内容来自真实答题记录，而不是随机抽查。', `<button class="btn" data-nav="#/mistakes">${icon('alert')} 错题本</button>`)}
@@ -133,7 +133,7 @@ VIEWS.review = {
       ${statCard('今日到期', due.length, '建议先清空这一组', { icon: 'clock', accent: due.length > 0 })}
       ${statCard('尚未掌握', shaky.length, '答错过的项目', { icon: 'alert' })}
       ${statCard('收藏单词', favs.length, '可单独复习', { icon: 'star' })}
-      ${statCard('累计错题', STATE.mistakes.length, `已攻克 ${STATE.mistakes.filter(m => m.status === 'mastered').length}`, { icon: 'target' })}
+      ${statCard('累计错题', visibleMistakes(STATE.mistakes).length, `已攻克 ${visibleMistakes(STATE.mistakes).filter(m => m.status === 'mastered').length}`, { icon: 'target' })}
     </div>
     <div class="grid" style="grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)">
       <div class="card">
@@ -171,11 +171,11 @@ VIEWS.review = {
 function buildReviewItems(mode) {
   let list = [];
   if (mode === 'favorites') {
-    list = STATE.words.filter(w => w.favorite).map(w => ({ kind: 'word', refId: w.id, prompt: w.meaning, answer: w.word, type: 'word', word: w }));
+    list = visibleWords().filter(w => w.favorite).map(w => ({ kind: 'word', refId: w.id, prompt: w.meaning, answer: w.word, type: 'word', word: w }));
   } else if (mode === 'random') {
-    list = sample(STATE.words, 10).map(w => ({ kind: 'word', refId: w.id, prompt: w.meaning, answer: w.word, type: 'word', word: w }));
+    list = sample(visibleWords(), 10).map(w => ({ kind: 'word', refId: w.id, prompt: w.meaning, answer: w.word, type: 'word', word: w }));
   } else {
-    let ms = STATE.mistakes.slice();
+    let ms = visibleMistakes(STATE.mistakes);
     if (mode === 'due') ms = SRS.due();
     if (mode === 'shaky') ms = ms.filter(m => m.status === 'shaky');
     if (mode === 'history') ms = ms.filter(m => m.wrongCount >= 2).sort((a, b) => b.wrongCount - a.wrongCount);

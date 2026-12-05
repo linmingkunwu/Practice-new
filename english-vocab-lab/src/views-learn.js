@@ -55,7 +55,7 @@ function studyMinutes() {
 
 function statusCounts() {
   const c = { new: 0, learning: 0, shaky: 0, basic: 0, mastered: 0 };
-  STATE.words.forEach(w => { c[w.status || 'new'] = (c[w.status || 'new'] || 0) + 1; });
+  visibleWords().forEach(w => { c[w.status || 'new'] = (c[w.status || 'new'] || 0) + 1; });
   return c;
 }
 
@@ -93,7 +93,7 @@ VIEWS.dashboard = {
     const counts = statusCounts();
     const hour = new Date().getHours();
     const greet = hour < 6 ? '夜深了' : hour < 11 ? '早上好' : hour < 14 ? '中午好' : hour < 18 ? '下午好' : '晚上好';
-    const nextWord = STATE.words.filter(w => (w.status || 'new') !== 'mastered').sort((a, b) => (a.stats?.seen || 0) - (b.stats?.seen || 0))[0];
+    const nextWord = visibleWords().filter(w => (w.status || 'new') !== 'mastered').sort((a, b) => (a.stats?.seen || 0) - (b.stats?.seen || 0))[0];
     const recentHw = STATE.homework.slice().sort((a, b) => b.createdAt - a.createdAt).slice(0, 3);
     const weak = STATE.mistakes.filter(m => m.type === 'word' && m.status === 'shaky').slice(0, 6).map(m => wordById(m.refId)).filter(Boolean);
     return `
@@ -133,7 +133,7 @@ VIEWS.dashboard = {
     </div>
 
     <div class="grid g4" style="margin-top:16px">
-      ${statCard('词库单词', STATE.words.length, `词组 ${STATE.phrases.length} · 辨析 ${STATE.groups.length} 组`, { icon: 'library' })}
+      ${statCard('词库单词', visibleWords().length, `词组 ${STATE.phrases.length} · 辨析 ${STATE.groups.length} 组${STATE.words.filter(isCognitiveWord).length ? ` · 认知词 ${STATE.words.filter(isCognitiveWord).length} 未计入` : ''}`, { icon: 'library' })}
       ${statCard('今日正确率', studied ? pct(t.rate) : '—', studied ? `${t.correct} / ${t.total} 题` : '完成一组后显示', { icon: 'target' })}
       ${statCard('错题总数', STATE.mistakes.length, `其中 ${STATE.mistakes.filter(m => m.status === 'shaky').length} 个待攻克`, { icon: 'alert' })}
       ${statCard('最长连续', computeStreak() + ' 天', '每天完成任意练习即计入', { icon: 'flame' })}
@@ -207,7 +207,7 @@ VIEWS.vocabulary = {
     const filtered = filterWords();
     const shown = filtered.slice(0, VOCAB.limit);
     return `
-    ${pageHead('单词学习', `共 ${STATE.words.length} 个词条。按分类进入，或直接搜索英文、中文、词性或标签。`, `
+    ${pageHead('单词学习', `共 ${visibleWords().length} 个词条${STATE.words.filter(isCognitiveWord).length ? `（另有 ${STATE.words.filter(isCognitiveWord).length} 个认知词未计入，可在设置中开启）` : ''}。按分类进入，或直接搜索英文、中文、词性或标签。`, `
       <button class="btn" data-nav="#/myvocab">${icon('library')} 个人词库</button>
       <button class="btn primary" data-nav="#/dictation">${icon('headphones')} 听写练习</button>`)}
     <div class="card pad" style="margin-bottom:16px">
@@ -226,7 +226,7 @@ VIEWS.vocabulary = {
         </select>
       </div>
       <div class="chip-row" style="margin-top:12px">
-        ${cats.map(c => `<button class="chip ${VOCAB.cat === c ? 'on' : ''}" data-cat="${esc(c)}">${esc(c)}${c !== '全部' ? `<span style="opacity:.6;font-size:10px">${STATE.words.filter(w => (w.category || []).includes(c)).length}</span>` : ''}</button>`).join('')}
+        ${cats.map(c => `<button class="chip ${VOCAB.cat === c ? 'on' : ''}" data-cat="${esc(c)}">${esc(c)}${c !== '全部' ? `<span style="opacity:.6;font-size:10px">${visibleWords().filter(w => (w.category || []).includes(c)).length}</span>` : ''}</button>`).join('')}
       </div>
     </div>
     <div class="row" style="justify-content:space-between;margin-bottom:10px">
@@ -254,7 +254,7 @@ VIEWS.vocabulary = {
 
 function filterWords() {
   const q = VOCAB.q.trim().toLowerCase();
-  let list = STATE.words.filter(w => {
+  let list = visibleWords().filter(w => {
     if (VOCAB.cat !== '全部' && !(w.category || []).includes(VOCAB.cat)) return false;
     if (VOCAB.status !== '全部' && (w.status || 'new') !== VOCAB.status) return false;
     if (!q) return true;

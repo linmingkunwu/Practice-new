@@ -122,6 +122,7 @@ const DEFAULT_SETTINGS = {
   autoNext: true,
   dailyGoal: 20,
   showPhonetic: true,
+  includeCognitive: false,
   ocrProvider: 'gemini',
   geminiModel: 'gemini-3.5-flash-lite',
   geminiEndpoint: 'https://generativelanguage.googleapis.com/v1beta',
@@ -185,6 +186,22 @@ function loadSettings() {
   } catch (e) { return { ...DEFAULT_SETTINGS }; }
 }
 let SETTINGS = loadSettings();
+
+/* 认知层（Part IV）默认不进入学习范围；开关在设置里。 */
+function isCognitiveWord(w) { return !!(w && w.vocabularyLayer === 'cognitive'); }
+function visibleWords() {
+  const list = STATE.words || [];
+  return SETTINGS.includeCognitive ? list : list.filter(w => !isCognitiveWord(w));
+}
+function visibleMistakes(list) {
+  const arr = list || [];
+  if (SETTINGS.includeCognitive) return arr;
+  return arr.filter(m => {
+    if (m.type !== 'word') return true;
+    const w = (STATE.words || []).find(x => x.id === m.refId);
+    return !isCognitiveWord(w);
+  });
+}
 function sanitizeSettingsPatch(patch) {
   if (!patch || typeof patch !== 'object') return {};
   const p = {};
@@ -199,7 +216,7 @@ function sanitizeSettingsPatch(patch) {
   if ('rate' in patch) p.rate = num(patch.rate, 0.4, 1.6, 0.8);
   if ('repeat' in patch) p.repeat = Math.round(num(patch.repeat, 1, 3, 1));
   if ('dailyGoal' in patch) p.dailyGoal = Math.round(num(patch.dailyGoal, 5, 200, 20));
-  ['sidebarCollapsed', 'autoNext', 'showPhonetic', 'allowCloudUpload', 'keepImagesLocal'].forEach(k => { if (k in patch) p[k] = !!patch[k]; });
+  ['sidebarCollapsed', 'autoNext', 'showPhonetic', 'allowCloudUpload', 'keepImagesLocal', 'includeCognitive'].forEach(k => { if (k in patch) p[k] = !!patch[k]; });
   if ('geminiModel' in patch) { const m = String(patch.geminiModel || '').trim(); p.geminiModel = /^[A-Za-z0-9._-]{1,80}$/.test(m) ? m : DEFAULT_SETTINGS.geminiModel; }
   if ('geminiEndpoint' in patch) p.geminiEndpoint = url(patch.geminiEndpoint, DEFAULT_SETTINGS.geminiEndpoint);
   if ('paddleUrl' in patch) p.paddleUrl = patch.paddleUrl ? url(patch.paddleUrl, '') : '';
@@ -810,7 +827,7 @@ const SRS = {
   },
   due(extra = {}) {
     const now = Date.now();
-    return STATE.mistakes.filter(m => (m.dueAt || 0) <= now)
+    return visibleMistakes(STATE.mistakes.filter(m => (m.dueAt || 0) <= now))
       .filter(m => !extra.type || m.type === extra.type)
       .sort((a, b) => (a.dueAt || 0) - (b.dueAt || 0));
   },
