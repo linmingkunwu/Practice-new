@@ -1,0 +1,168 @@
+{
+  "groups": [
+    {
+      "title": "quit / resign",
+      "core": "两者都可表示“离开职位”，但 quit 更口语、可指任何“停止/放弃”，resign 专指正式辞去职务。",
+      "note": "戒烟、戒酒、停止某事只能用 quit；向公司正式提出辞职用 resign 更准确。",
+      "members": [
+        { "word": "quit", "core": "停止；放弃；离开", "focus": "主动停止某事或离开工作，口语化", "context": "quit smoking / quit one's job" },
+        { "word": "resign", "core": "正式辞职；放弃", "focus": "通过正式程序辞去职务", "context": "resign from a post / resign as manager" }
+      ]
+    },
+    {
+      "title": "decent / respectable",
+      "core": "都可指“体面的”，decent 强调“合乎标准、不让人难堪”，respectable 强调“受人尊敬、社会评价高”。",
+      "note": "形容收入、衣服、住处“还过得去”用 decent；形容职业、家庭、品行“受人尊敬”用 respectable。",
+      "members": [
+        { "word": "decent", "core": "像样的；正派的；得体的", "focus": "达到基本标准，不算差", "context": "a decent job / decent clothes" },
+        { "word": "respectable", "core": "可敬的；体面的", "focus": "因品行或地位赢得尊重", "context": "a respectable family / respectable occupation" }
+      ]
+    },
+    {
+      "title": "irritate / upset",
+      "core": "irritate 是“激怒、惹恼”，upset 是“使心烦、打乱情绪”，不一定生气。",
+      "note": "反复的小事让人烦躁用 irritate；坏消息让人难过、计划被打乱用 upset。",
+      "members": [
+        { "word": "irritate", "core": "使恼怒；刺激", "focus": "因小事引起烦躁或生气", "context": "His remarks irritated her." },
+        { "word": "upset", "core": "使心烦意乱；打乱", "focus": "消息或事件让人不安、难过", "context": "The news upset her." }
+      ]
+    },
+    {
+      "title": "holy / sacred",
+      "core": "都与“神圣”有关，holy 更带宗教、教会色彩，sacred 强调“不可侵犯、值得敬畏”。",
+      "note": "holy 常用于宗教人物、经典、节日；sacred 常用于圣地、仪式、誓言。",
+      "members": [
+        { "word": "holy", "core": "神圣的；虔诚的", "focus": "与神或宗教直接相关", "context": "the Holy Bible / holy place" },
+        { "word": "sacred", "core": "神圣的；宗教的", "focus": "被敬奉、不可亵渎", "context": "sacred cows / a sacred promise" }
+      ]
+    },
+    {
+      "title": "defect / flaw",
+      "core": "defect 指产品、系统“缺陷、故障”，flaw 指“瑕疵、漏洞”，也可指性格或论证。",
+      "note": "机器、流程不能正常工作用 defect；花瓶的瑕疵、计划的漏洞用 flaw。",
+      "members": [
+        { "word": "defect", "core": "缺陷；缺点", "focus": "功能不完整或出现故障", "context": "a birth defect / a design defect" },
+        { "word": "flaw", "core": "缺点；瑕疵", "focus": "完美性上的小缺口", "context": "a flaw in the vase / a flaw in the plan" }
+      ]
+    },
+    {
+      "title": "coarse / vulgar",
+      "core": "coarse 可指质地“粗糙”，也可指言行“粗俗”；vulgar 主要指“粗野、下流”，贬义更强。",
+      "note": "皮肤、布料、颗粒用 coarse；言语、笑话、举止冒犯他人用 vulgar。",
+      "members": [
+        { "word": "coarse", "core": "粗糙的；粗俗的", "focus": "质地不精细，或言行不文雅", "context": "coarse skin / coarse language" },
+        { "word": "vulgar", "core": "粗野的；粗俗的", "focus": "品味低下、令人反感", "context": "a vulgar joke / vulgar behavior" }
+      ]
+    },
+    {
+      "title": "intense / intensive",
+      "core": "intense 是“强度大、强烈”，intensive 是“密集的、集约的”，强调单位时间内投入大。",
+      "note": "疼痛、感情、竞争用 intense；培训、护理、农业用 intensive。",
+      "members": [
+        { "word": "intense", "core": "强烈的；紧张的", "focus": "感受或程度很强", "context": "intense pain / intense competition" },
+        { "word": "intensive", "core": "密集的；集约的", "focus": "短时间高投入、高强度", "context": "intensive care / intensive training" }
+      ]
+    },
+    {
+      "title": "label / tag",
+      "core": "label 是贴在物品上说明信息的“标签”，tag 是系上或附上的“小牌、标记”，也可指电子标签。",
+      "note": "瓶子上印成分、价格用 label；行李牌、价签、电子标签用 tag。",
+      "members": [
+        { "word": "label", "core": "标签；标注", "focus": "说明名称、成分或价格", "context": "a price label / a warning label" },
+        { "word": "tag", "core": "标签；标牌", "focus": "系挂的识别牌或价签", "context": "a name tag / a price tag" }
+      ]
+    },
+    {
+      "title": "absurd / ridiculous",
+      "core": "absurd 强调“不合逻辑、荒唐”，ridiculous 强调“可笑、令人发笑”。",
+      "note": "违背常理、自相矛盾用 absurd；引人嘲笑、显得愚蠢用 ridiculous。",
+      "members": [
+        { "word": "absurd", "core": "荒谬的", "focus": "违背逻辑或常理", "context": "an absurd idea / it is absurd that..." },
+        { "word": "ridiculous", "core": "可笑的；荒谬的", "focus": "令人发笑、显得愚蠢", "context": "a ridiculous suggestion / look ridiculous" }
+      ]
+    },
+    {
+      "title": "confess / acknowledge",
+      "core": "confess 是“坦白（罪行、隐私）”，acknowledge 是“承认（事实、责任）”，不一定有错。",
+      "note": "承认过错、秘密用 confess；承认事实、收到来信、承担责任用 acknowledge。",
+      "members": [
+        { "word": "confess", "core": "坦白；承认", "focus": "承认过错或隐藏的事", "context": "confess to a crime / confess that..." },
+        { "word": "acknowledge", "core": "承认", "focus": "认可事实或责任", "context": "acknowledge responsibility / acknowledge receipt" }
+      ]
+    },
+    {
+      "title": "opportunity / occasion",
+      "core": "opportunity 是“机会”，occasion 是“场合、时刻”，偶尔可指机会但更强调时机。",
+      "note": "有利条件、成功机会用 opportunity；仪式、聚会、特定时刻用 occasion。",
+      "members": [
+        { "word": "opportunity", "core": "机会", "focus": "有利条件或时机", "context": "a golden opportunity / take the opportunity to..." },
+        { "word": "occasion", "core": "时刻；场合；机会", "focus": "特定事件或仪式", "context": "on this occasion / a formal occasion" }
+      ]
+    },
+    {
+      "title": "invaluable / priceless",
+      "core": "两者都表示“极宝贵”，invaluable 强调“价值高到无法估量”，priceless 强调“无价、不能买卖”，也可指“极可笑”。",
+      "note": "帮助、经验、建议用 invaluable；文物、艺术品、传家宝用 priceless。",
+      "members": [
+        { "word": "invaluable", "core": "非常宝贵的", "focus": "帮助、经验、建议价值极高", "context": "invaluable advice / invaluable experience" },
+        { "word": "priceless", "core": "无价的；极其珍贵的", "focus": "艺术品、文物不可标价", "context": "priceless treasures / a priceless painting" }
+      ]
+    },
+    {
+      "title": "worthy / worthwhile",
+      "core": "worthy 是“值得的”，常接 of 或 to do；worthwhile 是“值得花时间/精力”，可单独作定语。",
+      "note": "worthy of praise / worthy to be praised；a worthwhile job / it is worthwhile doing。",
+      "members": [
+        { "word": "worthy", "core": "值得的；可敬的", "focus": "配得上某种待遇", "context": "worthy of praise / worthy to be praised" },
+        { "word": "worthwhile", "core": "值得做的", "focus": "投入时间精力有回报", "context": "a worthwhile cause / worthwhile reading" }
+      ]
+    },
+    {
+      "title": "ability / capacity",
+      "core": "ability 是“能力、才能”，capacity 是“容量；能力上限”，强调容纳或产出上限。",
+      "note": "会做某事、有天赋用 ability；体育场容量、工厂产能、理解上限用 capacity。",
+      "members": [
+        { "word": "ability", "core": "能力；才能", "focus": "具备做某事的本领", "context": "the ability to do sth. / musical ability" },
+        { "word": "capacity", "core": "容量；能力；职位", "focus": "最大容纳或生产上限", "context": "seating capacity / productive capacity" }
+      ]
+    },
+    {
+      "title": "disappear / vanish",
+      "core": "disappear 是“消失、不见”，中性；vanish 是“突然消失、不复存在”，更文学、更彻底。",
+      "note": "从视野中不见、数据丢失用 disappear；神秘消失、物种绝迹用 vanish。",
+      "members": [
+        { "word": "disappear", "core": "消失", "focus": "从视野或记录中不见", "context": "disappear behind a cloud / disappear from view" },
+        { "word": "vanish", "core": "消失；绝迹", "focus": "突然或神秘地消失", "context": "vanish into thin air / vanish without a trace" }
+      ]
+    },
+    {
+      "title": "bias / prejudice",
+      "core": "bias 是“偏向、偏见”，可中性（偏好）；prejudice 是“成见、歧视”，贬义。",
+      "note": "统计、判断中的系统性偏差用 bias；种族、性别歧视用 prejudice。",
+      "members": [
+        { "word": "bias", "core": "偏见；偏重", "focus": "不公允的倾向或系统误差", "context": "gender bias / a bias toward..." },
+        { "word": "prejudice", "core": "偏见", "focus": "基于刻板印象的歧视", "context": "racial prejudice / free from prejudice" }
+      ]
+    },
+    {
+      "title": "leaflet / booklet / brochure",
+      "core": "leaflet 是“传单、单页”，booklet 是“薄册子”，brochure 是“宣传册、指南”，印刷更精美。",
+      "note": "街头派发的单页用 leaflet；说明书、小册子用 booklet；旅游、产品宣传册用 brochure。",
+      "members": [
+        { "word": "leaflet", "core": "传单；小册子", "focus": "单页或少量页的宣传品", "context": "hand out leaflets" },
+        { "word": "booklet", "core": "小册子", "focus": "薄本说明或指南", "context": "an instruction booklet" },
+        { "word": "brochure", "core": "小册子，指南", "focus": "旅游或产品宣传册", "context": "a travel brochure" }
+      ]
+    },
+    {
+      "title": "fort / fortress / stronghold",
+      "core": "fort 是“堡垒、驻地”，fortress 是“大型要塞”，stronghold 是“据点、根据地”，可比喻。",
+      "note": "小型军事驻地用 fort；坚固的大要塞用 fortress；势力据点、根据地用 stronghold。",
+      "members": [
+        { "word": "fort", "core": "要塞；堡垒", "focus": "军事驻地或小堡垒", "context": "build a fort / hold the fort" },
+        { "word": "fortress", "core": "城堡；要塞", "focus": "坚固的大型防御工事", "context": "a mountain fortress" },
+        { "word": "stronghold", "core": "要塞；堡垒；根据地", "focus": "势力或武装的据点", "context": "a rebel stronghold" }
+      ]
+    }
+  ]
+}
