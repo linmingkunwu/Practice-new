@@ -222,12 +222,39 @@ P1 文档里的“五层分离、字段级来源、问题生命周期”目前**
 
 **④ 辨析跟随认知开关**：默认排除含认知词的组，167 组 / 346 题可用；开启“学习范围包含认知词”恢复 322 组 / 656 题。实测抽取 10 题，认知词 0 条。
 
-### 10.3 仍未处理
+### 10.3 空字段补录（15:35 完成）
+
+16 条空字段全部按原页处理，逐条看原图，不猜：
+
+| 类型 | 数量 | 处理 |
+|---|---|---|
+| 空中文释义 | 2 | 按原页补：supreme「最高的，至上的；极度的」、recite「背诵，朗诵；逐一列举」 |
+| 空词性 | 8 | 按原页补：a. / v. / vt. / vt.\u00a0a. 等 |
+| 空音标 | 8 | **原页本来就没有**（派生词或短语），标记 `not_applicable`，不编造 |
+| 短语无词性 | 2 | broad grin、poverty-stricken 标记 `not_applicable` |
+
+依据示例：
+
+| 页 | 词 | 原页依据 |
+|---|---|---|
+| 221 | supreme | `a. ①最高的，至上的 ②极度的` |
+| 329 | recite | `v. ①背诵，朗诵 ②逐一说出，列举` |
+| 218 | select | `vt. 挑选`；`a. ①精选的 ②优等的` → `vt. / a.` |
+| 232 | easygoing | P233 接续：`a. 随和的，随便的，随遇而安的` |
+| 175 | in vain | 【短语】in vain，无独立音标 |
+| 356 | screwdriver | 【派生】screwdriver n.，无音标 |
+| 407 | poverty-stricken | 【短语】poverty-stricken，无音标/词性 |
+
+同步把 18 条对应的“为空”问题标记为 resolved，剩余 open issue **79 条（1 条 blocking）**。
+
+唯一 blocking：`p209 abandon` 原页不存在（幻觉词），仍待删除确认。
+
+### 10.4 仍未处理
 
 | 项 | 原因 |
 |---|---|
-| 2 条空释义（supreme、recite） | 需对照原页补录，不能猜；已挂 blocking issue |
-| 10 条空音标 / 10 条空词性 | 需逐页核对原图 |
+| p209 abandon 幻觉词 | 涉及 12 个来源，删除需你确认 |
+| 释义混入助记/例句（约 47 条 open issue） | 需要逐条改写释义，不是补空字段 |
 | `fieldSources` / `sourceType` / 全量 `schemaVersion` | 结构性迁移，影响面大，未动 |
 
-数据快照：`p1/p1-data-fix-2026-12-05.json`；执行脚本 `tools/p1-data-fix.mjs`。
+数据快照：`p1/p1-data-fix-2026-12-05.json`、`p1/p1-empty-field-fix-2026-12-05.json`；对照清单 `p1/p1-empty-field-fix-2026-12-05.csv`。
