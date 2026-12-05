@@ -1,0 +1,554 @@
+{
+ "at": "2026-11-26T12:43:41.218Z",
+ "profile": "E:/Git/english-vocab-lab/p-full-import",
+ "before": {
+  "at": "2026-11-26T12:43:35.398Z",
+  "words": 36,
+  "textbookWords": 0,
+  "confirmed": 0,
+  "withMaster": 0,
+  "hash": "b43dbd3a",
+  "entries": [
+   {
+    "id": "book-mwtdff39-e3b5:e:6:0:imq",
+    "word": "accomplish",
+    "phonetic": "/əˈkʌmplɪʃ/",
+    "pos": "vt.",
+    "meaning": "完成，实现（计划、诺言等）",
+    "definition": "to succeed in doing sth.",
+    "confirmed": false,
+    "masterWordId": "",
+    "reviewStatus": null
+   },
+   {
+    "id": "book-mwtdff39-e3b5:e:6:1:b3n",
+    "word": "frustrate",
+    "phonetic": "/frʌˈstreɪt/",
+    "pos": "vt.",
+    "meaning": "①使沮丧 ②挫败",
+    "definition": "①to cause feelings of discouragement ②to prevent sb.'s plans, efforts, or attempts from succeeding",
+    "confirmed": false,
+    "masterWordId": "",
+    "reviewStatus": null
+   },
+   {
+    "id": "book-mwtdff39-e3b5:e:6:2:s9w",
+    "word": "disrupt",
+    "phonetic": "/dɪsˈrʌpt/",
+    "pos": "vt.",
+    "meaning": "使中断，扰乱",
+    "definition": "to cause sth. to be unable to continue in the normal way",
+    "confirmed": false,
+    "masterWordId": "",
+    "reviewStatus": null
+   },
+   {
+    "id": "book-mwtdff39-e3b5:e:6:3:fno",
+    "word": "discourage",
+    "phonetic": "/dɪsˈkʌrɪdʒ/",
+    "pos": "vt.",
+    "meaning": "①使泄气 ②阻止",
+    "definition": "①to make sb. less determined or hopeful ②to try to prevent by expressing disapproval or raising objections",
+    "confirmed": false,
+    "masterWordId": "",
+    "reviewStatus": null
+   },
+   {
+    "id": "book-mwtdff39-e3b5:e:6:4:nul",
+    "word": "entail",
+    "phonetic": "/ɪnˈteɪl/",
+    "pos": "vt.",
+    "meaning": "使承担，需要",
+    "definition": "to involve sth. as a necessary part or result",
+    "confirmed": false,
+    "masterWordId": "",
+    "reviewStatus": null
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step": "0. 核对前准入",
+   "at": "2026-11-26T12:43:35.398Z",
+   "gate": [
+    {
+     "word": "accomplish",
+     "ok": false,
+     "codes": [
+      "not_verified",
+      "word_not_verified",
+      "phonetic_unhandled",
+      "pos_unverified",
+      "meaning_incomplete_unaccepted"
+     ]
+    },
+    {
+     "word": "frustrate",
+     "ok": false,
+     "codes": [
+      "not_verified",
+      "word_not_verified",
+      "phonetic_unhandled",
+      "pos_unverified",
+      "meaning_incomplete_unaccepted"
+     ]
+    },
+    {
+     "word": "disrupt",
+     "ok": false,
+     "codes": [
+      "not_verified",
+      "word_not_verified",
+      "phonetic_unhandled",
+      "pos_unverified",
+      "meaning_incomplete_unaccepted"
+     ]
+    },
+    {
+     "word": "discourage",
+     "ok": false,
+     "codes": [
+      "not_verified",
+      "word_not_verified",
+      "phonetic_unhandled",
+      "pos_unverified",
+      "meaning_incomplete_unaccepted"
+     ]
+    },
+    {
+     "word": "entail",
+     "ok": false,
+     "codes": [
+      "not_verified",
+      "word_not_verified",
+      "phonetic_unhandled",
+      "pos_unverified",
+      "meaning_incomplete_unaccepted"
+     ]
+    }
+   ]
+  },
+  {
+   "step": "1. 标记已核对",
+   "at": "2026-11-26T12:43:36.864Z",
+   "entries": [
+    {
+     "word": "accomplish",
+     "reviewStatus": "verified",
+     "completeness": {
+      "word": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697015648,
+       "evidence": "点按“标记已核对”时确认"
+      },
+      "phonetic": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697015648,
+       "evidence": "点按“标记已核对”时确认"
+      },
+      "pos": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697015648,
+       "evidence": "点按“标记已核对”时确认"
+      },
+      "meaning": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697015648,
+       "evidence": "点按“标记已核对”时确认"
+      }
+     },
+     "confirmed": false
+    },
+    {
+     "word": "frustrate",
+     "reviewStatus": "verified",
+     "completeness": {
+      "word": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697015904,
+       "evidence": "点按“标记已核对”时确认"
+      },
+      "phonetic": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697015904,
+       "evidence": "点按“标记已核对”时确认"
+      },
+      "pos": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697015904,
+       "evidence": "点按“标记已核对”时确认"
+      },
+      "meaning": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697015904,
+       "evidence": "点按“标记已核对”时确认"
+      }
+     },
+     "confirmed": false
+    },
+    {
+     "word": "disrupt",
+     "reviewStatus": "verified",
+     "completeness": {
+      "word": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697016138,
+       "evidence": "点按“标记已核对”时确认"
+      },
+      "phonetic": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697016138,
+       "evidence": "点按“标记已核对”时确认"
+      },
+      "pos": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697016138,
+       "evidence": "点按“标记已核对”时确认"
+      },
+      "meaning": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697016138,
+       "evidence": "点按“标记已核对”时确认"
+      }
+     },
+     "confirmed": false
+    },
+    {
+     "word": "discourage",
+     "reviewStatus": "verified",
+     "completeness": {
+      "word": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697016383,
+       "evidence": "点按“标记已核对”时确认"
+      },
+      "phonetic": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697016383,
+       "evidence": "点按“标记已核对”时确认"
+      },
+      "pos": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697016383,
+       "evidence": "点按“标记已核对”时确认"
+      },
+      "meaning": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697016383,
+       "evidence": "点按“标记已核对”时确认"
+      }
+     },
+     "confirmed": false
+    },
+    {
+     "word": "entail",
+     "reviewStatus": "verified",
+     "completeness": {
+      "word": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697016628,
+       "evidence": "点按“标记已核对”时确认"
+      },
+      "phonetic": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697016628,
+       "evidence": "点按“标记已核对”时确认"
+      },
+      "pos": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697016628,
+       "evidence": "点按“标记已核对”时确认"
+      },
+      "meaning": {
+       "state": "complete",
+       "by": "user",
+       "at": 1795697016628,
+       "evidence": "点按“标记已核对”时确认"
+      }
+     },
+     "confirmed": false
+    }
+   ],
+   "gate": [
+    {
+     "word": "accomplish",
+     "ok": true,
+     "codes": []
+    },
+    {
+     "word": "frustrate",
+     "ok": true,
+     "codes": []
+    },
+    {
+     "word": "disrupt",
+     "ok": true,
+     "codes": []
+    },
+    {
+     "word": "discourage",
+     "ok": true,
+     "codes": []
+    },
+    {
+     "word": "entail",
+     "ok": true,
+     "codes": []
+    }
+   ],
+   "logs": [
+    "vf-mwxjn0ww-y4zaa",
+    "vf-mwxjn140-x4x5r",
+    "vf-mwxjn1ah-5xktr",
+    "vf-mwxjn1hb-c2t2j",
+    "vf-mwxjn1o3-zjlqf"
+   ]
+  },
+  {
+   "step": "2. 确认入库",
+   "at": "2026-11-26T12:43:38.323Z",
+   "entries": [
+    {
+     "word": "accomplish",
+     "confirmed": true,
+     "masterWordId": "word-mwxjn21g-xnmzv"
+    },
+    {
+     "word": "frustrate",
+     "confirmed": true,
+     "masterWordId": "word-mwxjn27v-3oz1g"
+    },
+    {
+     "word": "disrupt",
+     "confirmed": true,
+     "masterWordId": "word-mwxjn2ev-4aorz"
+    },
+    {
+     "word": "discourage",
+     "confirmed": true,
+     "masterWordId": "word-mwxjn2ll-7fiq5"
+    },
+    {
+     "word": "entail",
+     "confirmed": true,
+     "masterWordId": "word-mwxjn2sl-9807d"
+    }
+   ],
+   "library": {
+    "words": 41,
+    "textbookWords": 5
+   },
+   "studyEntries": 5,
+   "logs": [
+    "cf-mwxjn21g-vun2g",
+    "cf-mwxjn27v-0zslk",
+    "cf-mwxjn2ev-vhh5b",
+    "cf-mwxjn2ll-rd3o1",
+    "cf-mwxjn2sl-wrizm"
+   ]
+  },
+  {
+   "step": "3. 撤销确认",
+   "at": "2026-11-26T12:43:39.773Z",
+   "entries": [
+    {
+     "word": "accomplish",
+     "confirmed": false,
+     "masterWordId": "",
+     "reviewStatus": "verified"
+    },
+    {
+     "word": "frustrate",
+     "confirmed": false,
+     "masterWordId": "",
+     "reviewStatus": "verified"
+    },
+    {
+     "word": "disrupt",
+     "confirmed": false,
+     "masterWordId": "",
+     "reviewStatus": "verified"
+    },
+    {
+     "word": "discourage",
+     "confirmed": false,
+     "masterWordId": "",
+     "reviewStatus": "verified"
+    },
+    {
+     "word": "entail",
+     "confirmed": false,
+     "masterWordId": "",
+     "reviewStatus": "verified"
+    }
+   ],
+   "library": {
+    "words": 36,
+    "textbookWords": 0
+   },
+   "studyEntries": 0
+  },
+  {
+   "step": "4. 撤销核对（回到原状）",
+   "at": "2026-11-26T12:43:41.217Z",
+   "entries": [
+    {
+     "word": "accomplish",
+     "confirmed": false,
+     "masterWordId": "",
+     "reviewStatus": null
+    },
+    {
+     "word": "frustrate",
+     "confirmed": false,
+     "masterWordId": "",
+     "reviewStatus": null
+    },
+    {
+     "word": "disrupt",
+     "confirmed": false,
+     "masterWordId": "",
+     "reviewStatus": null
+    },
+    {
+     "word": "discourage",
+     "confirmed": false,
+     "masterWordId": "",
+     "reviewStatus": null
+    },
+    {
+     "word": "entail",
+     "confirmed": false,
+     "masterWordId": "",
+     "reviewStatus": null
+    }
+   ],
+   "library": {
+    "words": 36,
+    "textbookWords": 0
+   }
+  }
+ ],
+ "after": {
+  "at": "2026-11-26T12:43:41.217Z",
+  "words": 36,
+  "textbookWords": 0,
+  "confirmed": 0,
+  "withMaster": 0,
+  "hash": "b43dbd3a",
+  "entries": [
+   {
+    "id": "book-mwtdff39-e3b5:e:6:0:imq",
+    "word": "accomplish",
+    "phonetic": "/əˈkʌmplɪʃ/",
+    "pos": "vt.",
+    "meaning": "完成，实现（计划、诺言等）",
+    "definition": "to succeed in doing sth.",
+    "confirmed": false,
+    "masterWordId": "",
+    "reviewStatus": null
+   },
+   {
+    "id": "book-mwtdff39-e3b5:e:6:1:b3n",
+    "word": "frustrate",
+    "phonetic": "/frʌˈstreɪt/",
+    "pos": "vt.",
+    "meaning": "①使沮丧 ②挫败",
+    "definition": "①to cause feelings of discouragement ②to prevent sb.'s plans, efforts, or attempts from succeeding",
+    "confirmed": false,
+    "masterWordId": "",
+    "reviewStatus": null
+   },
+   {
+    "id": "book-mwtdff39-e3b5:e:6:2:s9w",
+    "word": "disrupt",
+    "phonetic": "/dɪsˈrʌpt/",
+    "pos": "vt.",
+    "meaning": "使中断，扰乱",
+    "definition": "to cause sth. to be unable to continue in the normal way",
+    "confirmed": false,
+    "masterWordId": "",
+    "reviewStatus": null
+   },
+   {
+    "id": "book-mwtdff39-e3b5:e:6:3:fno",
+    "word": "discourage",
+    "phonetic": "/dɪsˈkʌrɪdʒ/",
+    "pos": "vt.",
+    "meaning": "①使泄气 ②阻止",
+    "definition": "①to make sb. less determined or hopeful ②to try to prevent by expressing disapproval or raising objections",
+    "confirmed": false,
+    "masterWordId": "",
+    "reviewStatus": null
+   },
+   {
+    "id": "book-mwtdff39-e3b5:e:6:4:nul",
+    "word": "entail",
+    "phonetic": "/ɪnˈteɪl/",
+    "pos": "vt.",
+    "meaning": "使承担，需要",
+    "definition": "to involve sth. as a necessary part or result",
+    "confirmed": false,
+    "masterWordId": "",
+    "reviewStatus": null
+   }
+  ]
+ },
+ "checks": [
+  {
+   "name": "核对前 5 条全部被拦截（not_verified）",
+   "ok": true
+  },
+  {
+   "name": "核对后 5 条准入全部通过",
+   "ok": true
+  },
+  {
+   "name": "确认后 5 条 confirmed=true 且有主档",
+   "ok": true
+  },
+  {
+   "name": "确认后主档新增 5 个教材词",
+   "ok": true
+  },
+  {
+   "name": "撤销确认后 confirmed 全部为 false",
+   "ok": true
+  },
+  {
+   "name": "撤销核对后恢复未核对状态",
+   "ok": true
+  },
+  {
+   "name": "最终词库回到 36 条、教材词 0 条",
+   "ok": true
+  },
+  {
+   "name": "5 条原始字段与试点前一致",
+   "ok": true
+  },
+  {
+   "name": "原始字段哈希一致",
+   "ok": true
+  }
+ ]
+}

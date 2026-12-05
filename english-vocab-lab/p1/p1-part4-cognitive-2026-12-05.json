@@ -1,0 +1,63 @@
+{
+ "at": "2026-12-05T01:42:21.080Z",
+ "targets": 1918,
+ "lessons": [
+  "L27",
+  "L28",
+  "L29",
+  "L30",
+  "L31",
+  "L32",
+  "L33",
+  "L34",
+  "L35",
+  "L36"
+ ],
+ "before": {
+  "core": 4156,
+  "cognitive": 271,
+  "studyCore": 4144,
+  "studyCog": 4411
+ },
+ "after": {
+  "core": 2509,
+  "cognitive": 1918,
+  "studyCore": 2497,
+  "studyCog": 4411,
+  "cognitiveWords": 1914
+ },
+ "taggedWords": 1647,
+ "sharedWords": 0,
+ "sample": [
+  {
+   "p": 379,
+   "w": "intercourse",
+   "l": "Lesson 27",
+   "layer": "cognitive"
+  },
+  {
+   "p": 379,
+   "w": "salon",
+   "l": "Lesson 27",
+   "layer": "cognitive"
+  },
+  {
+   "p": 379,
+   "w": "banquet",
+   "l": "Lesson 27",
+   "layer": "cognitive"
+  },
+  {
+   "p": 379,
+   "w": "carnival",
+   "l": "Lesson 27",
+   "layer": "cognitive"
+  },
+  {
+   "p": 379,
+   "w": "handshake",
+   "l": "Lesson 27",
+   "layer": "cognitive"
+  }
+ ]
+}

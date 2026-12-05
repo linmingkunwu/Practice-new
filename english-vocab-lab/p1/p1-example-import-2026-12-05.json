@@ -1,0 +1,100 @@
+{
+ "at": "2026-12-05T02:25:53.041Z",
+ "batchId": "ex-mx9sjadh",
+ "scanned": 2742,
+ "sentences": 3686,
+ "withZh": 3113,
+ "dup": 28,
+ "rejected": 25,
+ "rejectedSamples": [
+  {
+   "w": "quit",
+   "en": "I quit.",
+   "bad": false,
+   "words": 2
+  },
+  {
+   "w": "infect",
+   "en": "AIDS.",
+   "bad": false,
+   "words": 1
+  },
+  {
+   "w": "comment",
+   "en": "No comment.",
+   "bad": false,
+   "words": 2
+  },
+  {
+   "w": "confess",
+   "en": "Mr.",
+   "bad": false,
+   "words": 1
+  },
+  {
+   "w": "unify",
+   "en": "S.",
+   "bad": false,
+   "words": 1
+  },
+  {
+   "w": "confuse",
+   "en": "Australia.",
+   "bad": false,
+   "words": 1
+  },
+  {
+   "w": "legislation",
+   "en": "S.",
+   "bad": false,
+   "words": 1
+  },
+  {
+   "w": "legislation",
+   "en": "Congress.",
+   "bad": false,
+   "words": 1
+  }
+ ],
+ "updatedWords": 2501,
+ "addedTotal": 3675,
+ "wordsWithExamples": 2518,
+ "textbookWordsWithExamples": 2482,
+ "samples": [
+  {
+   "word": "accomplish",
+   "examples": [
+    {
+     "en": "Are you content to be a person who will never accomplish anything?",
+     "zh": "你甘心做一个永远一事无成的人吗？",
+     "source": "textbook"
+    }
+   ]
+  },
+  {
+   "word": "frustrate",
+   "examples": [
+    {
+     "en": "The child is frustrated by the problems that are hard to solve.",
+     "zh": "孩子被太难解决的问题弄得很沮丧。",
+     "source": "textbook"
+    },
+    {
+     "en": "The bad weather frustrated our hopes of going out.",
+     "zh": "恶劣的天气使我们外出的愿望无法实现。",
+     "source": "textbook"
+    }
+   ]
+  },
+  {
+   "word": "disrupt",
+   "examples": [
+    {
+     "en": "The heavy storm has disrupted telephone service.",
+     "zh": "暴风雨使电话中断了。",
+     "source": "textbook"
+    }
+   ]
+  }
+ ]
+}

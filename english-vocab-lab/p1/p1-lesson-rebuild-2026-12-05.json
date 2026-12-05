@@ -1,0 +1,271 @@
+{
+ "at": "2026-12-05T01:36:27.273Z",
+ "changed": 4427,
+ "unmatched": 0,
+ "toc": {
+  "before": 18,
+  "after": 40,
+  "lessons": 36,
+  "parts": 4
+ },
+ "perLesson": [
+  {
+   "lesson": "Lesson 1",
+   "pages": "6-18",
+   "entries": 96
+  },
+  {
+   "lesson": "Lesson 2",
+   "pages": "19-32",
+   "entries": 96
+  },
+  {
+   "lesson": "Lesson 3",
+   "pages": "33-46",
+   "entries": 97
+  },
+  {
+   "lesson": "Lesson 4",
+   "pages": "47-61",
+   "entries": 95
+  },
+  {
+   "lesson": "Lesson 5",
+   "pages": "62-76",
+   "entries": 96
+  },
+  {
+   "lesson": "Lesson 6",
+   "pages": "77-91",
+   "entries": 96
+  },
+  {
+   "lesson": "Lesson 7",
+   "pages": "92-106",
+   "entries": 96
+  },
+  {
+   "lesson": "Lesson 8",
+   "pages": "107-122",
+   "entries": 96
+  },
+  {
+   "lesson": "Lesson 9",
+   "pages": "123-137",
+   "entries": 97
+  },
+  {
+   "lesson": "Lesson 10",
+   "pages": "138-151",
+   "entries": 97
+  },
+  {
+   "lesson": "Lesson 11",
+   "pages": "152-166",
+   "entries": 96
+  },
+  {
+   "lesson": "Lesson 12",
+   "pages": "167-182",
+   "entries": 101
+  },
+  {
+   "lesson": "Lesson 13",
+   "pages": "183-197",
+   "entries": 96
+  },
+  {
+   "lesson": "Lesson 14",
+   "pages": "198-212",
+   "entries": 96
+  },
+  {
+   "lesson": "Lesson 15",
+   "pages": "213-228",
+   "entries": 98
+  },
+  {
+   "lesson": "Lesson 16",
+   "pages": "229-242",
+   "entries": 98
+  },
+  {
+   "lesson": "Lesson 17",
+   "pages": "243-256",
+   "entries": 97
+  },
+  {
+   "lesson": "Lesson 18",
+   "pages": "257-269",
+   "entries": 96
+  },
+  {
+   "lesson": "Lesson 19",
+   "pages": "270-282",
+   "entries": 97
+  },
+  {
+   "lesson": "Lesson 20",
+   "pages": "283-296",
+   "entries": 96
+  },
+  {
+   "lesson": "Lesson 21",
+   "pages": "297-310",
+   "entries": 98
+  },
+  {
+   "lesson": "Lesson 22",
+   "pages": "311-323",
+   "entries": 96
+  },
+  {
+   "lesson": "Lesson 23",
+   "pages": "324-337",
+   "entries": 97
+  },
+  {
+   "lesson": "Lesson 24",
+   "pages": "338-351",
+   "entries": 96
+  },
+  {
+   "lesson": "Lesson 25",
+   "pages": "352-365",
+   "entries": 100
+  },
+  {
+   "lesson": "Lesson 26",
+   "pages": "366-378",
+   "entries": 89
+  },
+  {
+   "lesson": "Lesson 27",
+   "pages": "379-381",
+   "entries": 196
+  },
+  {
+   "lesson": "Lesson 28",
+   "pages": "382-384",
+   "entries": 199
+  },
+  {
+   "lesson": "Lesson 29",
+   "pages": "385-387",
+   "entries": 195
+  },
+  {
+   "lesson": "Lesson 30",
+   "pages": "388-390",
+   "entries": 181
+  },
+  {
+   "lesson": "Lesson 31",
+   "pages": "391-393",
+   "entries": 183
+  },
+  {
+   "lesson": "Lesson 32",
+   "pages": "394-396",
+   "entries": 200
+  },
+  {
+   "lesson": "Lesson 33",
+   "pages": "397-399",
+   "entries": 192
+  },
+  {
+   "lesson": "Lesson 34",
+   "pages": "400-402",
+   "entries": 194
+  },
+  {
+   "lesson": "Lesson 35",
+   "pages": "403-405",
+   "entries": 196
+  },
+  {
+   "lesson": "Lesson 36",
+   "pages": "406-408",
+   "entries": 182
+  }
+ ],
+ "scope": {
+  "L1": 96,
+  "L27": 196,
+  "all": 4144
+ },
+ "sample": [
+  {
+   "p": 6,
+   "w": "accomplish",
+   "lesson": "Lesson 1",
+   "part": "Part I 专四高频词汇"
+  },
+  {
+   "p": 6,
+   "w": "frustrate",
+   "lesson": "Lesson 1",
+   "part": "Part I 专四高频词汇"
+  },
+  {
+   "p": 6,
+   "w": "disrupt",
+   "lesson": "Lesson 1",
+   "part": "Part I 专四高频词汇"
+  },
+  {
+   "p": 6,
+   "w": "discourage",
+   "lesson": "Lesson 1",
+   "part": "Part I 专四高频词汇"
+  },
+  {
+   "p": 6,
+   "w": "entail",
+   "lesson": "Lesson 1",
+   "part": "Part I 专四高频词汇"
+  },
+  {
+   "p": 379,
+   "w": "intercourse",
+   "lesson": "Lesson 27",
+   "part": "Part IV 专四认知词汇"
+  }
+ ],
+ "tocBeforeSample": [
+  {
+   "id": "toc-book-mwtdff39-e3b5-lesson-ai-1",
+   "type": "lesson",
+   "title": "Lesson 24",
+   "number": "24",
+   "startPage": null,
+   "tocPrintedPage": 333,
+   "endPage": null,
+   "partId": "",
+   "order": 1
+  },
+  {
+   "id": "toc-book-mwtdff39-e3b5-lesson-ai-2",
+   "type": "lesson",
+   "title": "Lesson 25",
+   "number": "25",
+   "startPage": null,
+   "tocPrintedPage": 347,
+   "endPage": null,
+   "partId": "",
+   "order": 2
+  },
+  {
+   "id": "toc-book-mwtdff39-e3b5-lesson-ai-3",
+   "type": "lesson",
+   "title": "Lesson 26",
+   "number": "26",
+   "startPage": null,
+   "tocPrintedPage": 361,
+   "endPage": null,
+   "partId": "",
+   "order": 3
+  }
+ ]
+}

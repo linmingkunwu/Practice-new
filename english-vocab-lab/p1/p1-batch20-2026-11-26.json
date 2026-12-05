@@ -1,0 +1,455 @@
+{
+ "at": "2026-11-26T13:03:02.580Z",
+ "profile": "E:/Git/english-vocab-lab/p-full-import",
+ "before": {
+  "words": 36,
+  "textbookWords": 0,
+  "confirmed": 0,
+  "hash": "1e940769",
+  "picked": [
+   {
+    "p": 6,
+    "word": "accomplish"
+   },
+   {
+    "p": 6,
+    "word": "frustrate"
+   },
+   {
+    "p": 6,
+    "word": "disrupt"
+   },
+   {
+    "p": 6,
+    "word": "discourage"
+   },
+   {
+    "p": 6,
+    "word": "entail"
+   },
+   {
+    "p": 7,
+    "word": "bewilder"
+   },
+   {
+    "p": 7,
+    "word": "assure"
+   },
+   {
+    "p": 7,
+    "word": "timid"
+   },
+   {
+    "p": 7,
+    "word": "confidence"
+   },
+   {
+    "p": 7,
+    "word": "confidential"
+   },
+   {
+    "p": 7,
+    "word": "resist"
+   },
+   {
+    "p": 7,
+    "word": "resistant"
+   },
+   {
+    "p": 7,
+    "word": "restrain"
+   },
+   {
+    "p": 7,
+    "word": "refrain"
+   },
+   {
+    "p": 8,
+    "word": "setback"
+   },
+   {
+    "p": 8,
+    "word": "limitation"
+   },
+   {
+    "p": 8,
+    "word": "confine"
+   },
+   {
+    "p": 8,
+    "word": "restrict"
+   },
+   {
+    "p": 8,
+    "word": "expand"
+   },
+   {
+    "p": 8,
+    "word": "expansion"
+   },
+   {
+    "p": 8,
+    "word": "stretch"
+   },
+   {
+    "p": 8,
+    "word": "finance"
+   }
+  ]
+ },
+ "gate": [
+  {
+   "word": "accomplish",
+   "p": 6,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "frustrate",
+   "p": 6,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "disrupt",
+   "p": 6,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "discourage",
+   "p": 6,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "entail",
+   "p": 6,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "bewilder",
+   "p": 7,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "assure",
+   "p": 7,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "timid",
+   "p": 7,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "confidence",
+   "p": 7,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "confidential",
+   "p": 7,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "resist",
+   "p": 7,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "resistant",
+   "p": 7,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "restrain",
+   "p": 7,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "refrain",
+   "p": 7,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "setback",
+   "p": 8,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "limitation",
+   "p": 8,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "confine",
+   "p": 8,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "restrict",
+   "p": 8,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "expand",
+   "p": 8,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "expansion",
+   "p": 8,
+   "ok": true,
+   "codes": []
+  },
+  {
+   "word": "stretch",
+   "p": 8,
+   "ok": false,
+   "codes": [
+    "not_verified",
+    "word_not_verified",
+    "phonetic_unhandled",
+    "pos_unverified",
+    "meaning_incomplete_unaccepted"
+   ]
+  },
+  {
+   "word": "finance",
+   "p": 8,
+   "ok": false,
+   "codes": [
+    "not_verified",
+    "word_not_verified",
+    "phonetic_unhandled",
+    "pos_unverified",
+    "meaning_incomplete_unaccepted"
+   ]
+  }
+ ],
+ "step2": {
+  "merged": 20,
+  "skipped": 2,
+  "blocked": [
+   {
+    "word": "stretch",
+    "page": 8,
+    "first": "not_verified"
+   },
+   {
+    "word": "finance",
+    "page": 8,
+    "first": "not_verified"
+   }
+  ],
+  "library": {
+   "words": 56,
+   "textbookWords": 20
+  },
+  "studyEntries": 20,
+  "confirmedInBatch": 20
+ },
+ "afterUndoConfirm": [
+  {
+   "word": "accomplish",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "frustrate",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "disrupt",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "discourage",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "entail",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "bewilder",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "assure",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "timid",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "confidence",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "confidential",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "resist",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "resistant",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "restrain",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "refrain",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "setback",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "limitation",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "confine",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "restrict",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "expand",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "expansion",
+   "confirmed": false,
+   "master": "",
+   "status": "verified"
+  },
+  {
+   "word": "stretch",
+   "confirmed": false,
+   "master": "",
+   "status": null
+  },
+  {
+   "word": "finance",
+   "confirmed": false,
+   "master": "",
+   "status": null
+  }
+ ],
+ "after": {
+  "words": 36,
+  "textbookWords": 0,
+  "confirmed": 0,
+  "withStatus": 0,
+  "hash": "1e940769"
+ },
+ "checks": [
+  {
+   "name": "20 条核对后准入通过、2 条未核对被拦",
+   "ok": true
+  },
+  {
+   "name": "批量结果：合并 20、拦截 2",
+   "ok": true
+  },
+  {
+   "name": "被拦条目原因含 not_verified",
+   "ok": true
+  },
+  {
+   "name": "确认后词库 36→56，教材词 20",
+   "ok": true
+  },
+  {
+   "name": "可学习词条 = 20",
+   "ok": true
+  },
+  {
+   "name": "批量内 confirmed = 20",
+   "ok": true
+  },
+  {
+   "name": "撤销确认后词库回到 36、教材词 0",
+   "ok": true
+  },
+  {
+   "name": "撤销确认后 confirmed 全部为 0",
+   "ok": true
+  },
+  {
+   "name": "撤销核对后 22 条均无 reviewStatus",
+   "ok": true
+  },
+  {
+   "name": "22 条字段哈希与试用前一致",
+   "ok": true
+  }
+ ],
+ "logs": {
+  "verify": 20,
+  "confirm": 20
+ }
+}

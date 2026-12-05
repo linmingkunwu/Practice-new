@@ -1,0 +1,28 @@
+{
+ "at": "2026-11-26T14:36:53.023Z",
+ "profile": "E:/Git/english-vocab-lab/p-full-import",
+ "batchId": "bulk-mwxnop8a-a5u",
+ "perPage": [
+  {
+   "n": 416,
+   "count": 257,
+   "usage": 8020
+  }
+ ],
+ "failures": [],
+ "before": {
+  "words": 4427,
+  "studyDefault": 4144,
+  "studyWithCognitive": 4413
+ },
+ "after": {
+  "words": 4434,
+  "textbookWords": 4398,
+  "cognitiveWords": 276,
+  "studyDefault": 4144,
+  "studyWithCognitive": 4420,
+  "cognitiveEntries": 530
+ },
+ "taggedWords": 7,
+ "totalNew": 257
+}

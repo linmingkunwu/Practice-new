@@ -1,0 +1,33 @@
+{
+ "at": "2026-11-26T15:33:51.439Z",
+ "deleted": [
+  {
+   "page": 407,
+   "order": 4070026,
+   "word": "come/bring out of the closet",
+   "pos": "",
+   "meaning": "把…)从隐蔽状态转为公开",
+   "master": "word-mwxlnnd7-q6rvv"
+  },
+  {
+   "page": 407,
+   "order": 4070053,
+   "word": "n.",
+   "pos": "n.",
+   "meaning": "真空吸尘器",
+   "master": "word-mwxlnnew-140cr"
+  }
+ ],
+ "logId": "p1cleanup:mwxppz3a",
+ "before": {
+  "words": 4427,
+  "studyDefault": 4144,
+  "studyCog": 4404
+ },
+ "after": {
+  "words": 4425,
+  "studyDefault": 4144,
+  "studyCog": 4402,
+  "cogEntries": 271
+ }
+}

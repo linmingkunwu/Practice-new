@@ -1,0 +1,1944 @@
+{
+ "at": "2026-11-26T15:20:25.870Z",
+ "pages": [
+  {
+   "n": 401,
+   "total": 72,
+   "matched": 72,
+   "rows": [
+    {
+     "order": 4010001,
+     "word": "nightingale",
+     "db": "/'naitɪŋgeɪl/",
+     "page": "/ˈnaɪtɪŋɡeɪl/",
+     "status": "diff"
+    },
+    {
+     "order": 4010002,
+     "word": "thrush",
+     "db": "/θrʌʃ/",
+     "page": "/θrʌʃ/",
+     "status": "same"
+    },
+    {
+     "order": 4010003,
+     "word": "canary",
+     "db": "/'kænəri/",
+     "page": "/ˈkænəri/",
+     "status": "same"
+    },
+    {
+     "order": 4010004,
+     "word": "robin",
+     "db": "/'rɒbɪn/",
+     "page": "/ˈrɒbɪn/",
+     "status": "same"
+    },
+    {
+     "order": 4010005,
+     "word": "owl",
+     "db": "/aʊl/",
+     "page": "/aʊl/",
+     "status": "same"
+    },
+    {
+     "order": 4010006,
+     "word": "sparrow",
+     "db": "/'spærəʊ/",
+     "page": "/ˈspærəʊ/",
+     "status": "same"
+    },
+    {
+     "order": 4010007,
+     "word": "raven",
+     "db": "/'reɪvən/",
+     "page": "/ˈreɪvən/",
+     "status": "same"
+    },
+    {
+     "order": 4010008,
+     "word": "crow",
+     "db": "/kraʊ/",
+     "page": "/kraʊ/",
+     "status": "same"
+    },
+    {
+     "order": 4010009,
+     "word": "ostrich",
+     "db": "/'ɒstrɪtʃ/",
+     "page": "/ˈɒstrɪtʃ/",
+     "status": "same"
+    },
+    {
+     "order": 4010010,
+     "word": "gull",
+     "db": "/gʌl/",
+     "page": "/ɡʌl/",
+     "status": "diff"
+    },
+    {
+     "order": 4010011,
+     "word": "seagull",
+     "db": "/'siːgʌl/",
+     "page": "/ˈsiːɡʌl/",
+     "status": "diff"
+    },
+    {
+     "order": 4010012,
+     "word": "penguin",
+     "db": "/'pɛŋgwɪn/",
+     "page": "/ˈpeŋɡwɪn/",
+     "status": "diff"
+    },
+    {
+     "order": 4010013,
+     "word": "beak",
+     "db": "/biːk/",
+     "page": "/biːk/",
+     "status": "same"
+    },
+    {
+     "order": 4010014,
+     "word": "peck",
+     "db": "/pek/",
+     "page": "/pek/",
+     "status": "same"
+    },
+    {
+     "order": 4010015,
+     "word": "paw",
+     "db": "/pɔː/",
+     "page": "/pɔː/",
+     "status": "same"
+    },
+    {
+     "order": 4010016,
+     "word": "claw",
+     "db": "/klɔː/",
+     "page": "/klɔː/",
+     "status": "same"
+    },
+    {
+     "order": 4010017,
+     "word": "plume",
+     "db": "/pluːm/",
+     "page": "/pluːm/",
+     "status": "same"
+    },
+    {
+     "order": 4010018,
+     "word": "poultry",
+     "db": "/'pəʊltri/",
+     "page": "/ˈpəʊltri/",
+     "status": "same"
+    },
+    {
+     "order": 4010019,
+     "word": "fowl",
+     "db": "/faʊl/",
+     "page": "/faʊl/",
+     "status": "same"
+    },
+    {
+     "order": 4010020,
+     "word": "rooster",
+     "db": "/'ruːstə/",
+     "page": "/ˈruːstər/",
+     "status": "minor"
+    },
+    {
+     "order": 4010021,
+     "word": "crest",
+     "db": "/krest/",
+     "page": "/krest/",
+     "status": "same"
+    },
+    {
+     "order": 4010022,
+     "word": "duckling",
+     "db": "/'dʌklɪŋ/",
+     "page": "/ˈdʌkliŋ/",
+     "status": "diff"
+    },
+    {
+     "order": 4010023,
+     "word": "dove",
+     "db": "/dʌv/",
+     "page": "/dʌv/",
+     "status": "same"
+    },
+    {
+     "order": 4010024,
+     "word": "gallop",
+     "db": "/'gæləp/",
+     "page": "/ˈɡæləp/",
+     "status": "diff"
+    },
+    {
+     "order": 4010025,
+     "word": "livestock",
+     "db": "/'laɪvstɒk/",
+     "page": "/ˈlaɪvstɒk/",
+     "status": "same"
+    },
+    {
+     "order": 4010026,
+     "word": "kitten",
+     "db": "/'kɪtən/",
+     "page": "/ˈkɪtən/",
+     "status": "same"
+    },
+    {
+     "order": 4010027,
+     "word": "puppy",
+     "db": "/'pʌpi/",
+     "page": "/ˈpʌpi/",
+     "status": "same"
+    },
+    {
+     "order": 4010028,
+     "word": "pony",
+     "db": "/'pəʊni/",
+     "page": "/ˈpəʊni/",
+     "status": "same"
+    },
+    {
+     "order": 4010029,
+     "word": "mule",
+     "db": "/mjuːl/",
+     "page": "/mjuːl/",
+     "status": "same"
+    },
+    {
+     "order": 4010030,
+     "word": "calf",
+     "db": "/kɑːf/",
+     "page": "/kɑːf/",
+     "status": "same"
+    },
+    {
+     "order": 4010031,
+     "word": "lamb",
+     "db": "/læm/",
+     "page": "/læm/",
+     "status": "same"
+    },
+    {
+     "order": 4010032,
+     "word": "ram",
+     "db": "/ræm/",
+     "page": "/ræm/",
+     "status": "same"
+    },
+    {
+     "order": 4010033,
+     "word": "fleece",
+     "db": "/fliːs/",
+     "page": "/fliːs/",
+     "status": "same"
+    },
+    {
+     "order": 4010034,
+     "word": "ass",
+     "db": "/æs/",
+     "page": "/æs/",
+     "status": "same"
+    },
+    {
+     "order": 4010035,
+     "word": "hog",
+     "db": "/hɒg/",
+     "page": "/hɒɡ/",
+     "status": "diff"
+    },
+    {
+     "order": 4010036,
+     "word": "canine",
+     "db": "/'keɪnaɪn/",
+     "page": "/ˈkeɪnaɪn/",
+     "status": "same"
+    },
+    {
+     "order": 4010037,
+     "word": "hound",
+     "db": "/haʊnd/",
+     "page": "/haʊnd/",
+     "status": "same"
+    },
+    {
+     "order": 4010038,
+     "word": "quarry",
+     "db": "/kwɒri/",
+     "page": "/ˈkwɒri/",
+     "status": "same"
+    },
+    {
+     "order": 4010039,
+     "word": "greyhound",
+     "db": "/'greɪhaʊnd/",
+     "page": "/ˈɡreɪhaʊnd/",
+     "status": "diff"
+    },
+    {
+     "order": 4010040,
+     "word": "mammal",
+     "db": "/'mæməl/",
+     "page": "/ˈmæməl/",
+     "status": "same"
+    },
+    {
+     "order": 4010041,
+     "word": "suckle",
+     "db": "/'sʌkl/",
+     "page": "/ˈsʌkl/",
+     "status": "same"
+    },
+    {
+     "order": 4010042,
+     "word": "dolphin",
+     "db": "/'dɒlfɪn/",
+     "page": "/ˈdɒlfɪn/",
+     "status": "same"
+    },
+    {
+     "order": 4010043,
+     "word": "lioness",
+     "db": "/'laɪənɪs/",
+     "page": "/ˈlaɪənəs/",
+     "status": "diff"
+    },
+    {
+     "order": 4010044,
+     "word": "leopard",
+     "db": "/'lepəd/",
+     "page": "/ˈleəpəd/",
+     "status": "diff"
+    },
+    {
+     "order": 4010045,
+     "word": "gorilla",
+     "db": "/'gɒrɪlə/",
+     "page": "/ɡəˈrɪlə/",
+     "status": "diff"
+    },
+    {
+     "order": 4010046,
+     "word": "buffalo",
+     "db": "/'bʌfələʊ/",
+     "page": "/ˈbʌfələʊ/",
+     "status": "same"
+    },
+    {
+     "order": 4010047,
+     "word": "rhino",
+     "db": "/'raɪnəʊ/",
+     "page": "/ˈraɪnəʊ/",
+     "status": "same"
+    },
+    {
+     "order": 4010048,
+     "word": "hippo",
+     "db": "/'hɪpəʊ/",
+     "page": "/ˈhɪpəʊ/",
+     "status": "same"
+    },
+    {
+     "order": 4010049,
+     "word": "zebra",
+     "db": "/'zɪbrə/",
+     "page": "/ˈzɛbrə/",
+     "status": "diff"
+    },
+    {
+     "order": 4010050,
+     "word": "hoof",
+     "db": "/huːf/",
+     "page": "/huːf/",
+     "status": "same"
+    },
+    {
+     "order": 4010051,
+     "word": "hare",
+     "db": "/heə/",
+     "page": "/heə/",
+     "status": "same"
+    },
+    {
+     "order": 4010052,
+     "word": "hedgehog",
+     "db": "/'hedʒhɒg/",
+     "page": "/ˈhedʒhɒɡ/",
+     "status": "diff"
+    },
+    {
+     "order": 4010053,
+     "word": "mole",
+     "db": "/məʊl/",
+     "page": "/məʊl/",
+     "status": "same"
+    },
+    {
+     "order": 4010054,
+     "word": "den",
+     "db": "/den/",
+     "page": "/den/",
+     "status": "same"
+    },
+    {
+     "order": 4010055,
+     "word": "reptile",
+     "db": "/'reptail/",
+     "page": "/ˈreptail/",
+     "status": "same"
+    },
+    {
+     "order": 4010056,
+     "word": "rattlesnake",
+     "db": "/'rætlzneɪk/",
+     "page": "/ˈrætlzneɪk/",
+     "status": "same"
+    },
+    {
+     "order": 4010057,
+     "word": "serpent",
+     "db": "/'sɜːpənt/",
+     "page": "/sɜːpənt/",
+     "status": "same"
+    },
+    {
+     "order": 4010058,
+     "word": "crocodile",
+     "db": "/'krɒkədaɪl/",
+     "page": "/ˈkrɒkədaɪl/",
+     "status": "same"
+    },
+    {
+     "order": 4010059,
+     "word": "alligator",
+     "db": "/ə'lɪɡeɪtə/",
+     "page": "/əˈlɪɡətə/",
+     "status": "diff"
+    },
+    {
+     "order": 4010060,
+     "word": "lizard",
+     "db": "/'lɪzəd/",
+     "page": "/ˈlɪzəd/",
+     "status": "same"
+    },
+    {
+     "order": 4010061,
+     "word": "turtle",
+     "db": "/'tɜːtl/",
+     "page": "/ˈtɜːtl/",
+     "status": "same"
+    },
+    {
+     "order": 4010062,
+     "word": "tortoise",
+     "db": "/'tɔːtəs/",
+     "page": "/ˈtɔːtɔɪs/",
+     "status": "diff"
+    },
+    {
+     "order": 4010063,
+     "word": "insecticide",
+     "db": "/ɪn'sektaɪsaɪd/",
+     "page": "/ɪnˈsektɪsaɪd/",
+     "status": "diff"
+    },
+    {
+     "order": 4010064,
+     "word": "feeler",
+     "db": "/fiːlə/",
+     "page": "/ˈfiːlə/",
+     "status": "same"
+    },
+    {
+     "order": 4010065,
+     "word": "antenna",
+     "db": "/æn'tenə/",
+     "page": "/ænˈtenə/",
+     "status": "same"
+    },
+    {
+     "order": 4010066,
+     "word": "hum",
+     "db": "/hʌm/",
+     "page": "/hʌm/",
+     "status": "same"
+    },
+    {
+     "order": 4010067,
+     "word": "ladybird",
+     "db": "/'leɪdibɜːd/",
+     "page": "/ˈleɪdibɜːd/",
+     "status": "same"
+    },
+    {
+     "order": 4010068,
+     "word": "larva",
+     "db": "/'lɑːvə/",
+     "page": "/ˈlɑːvə/",
+     "status": "same"
+    },
+    {
+     "order": 4010069,
+     "word": "beetle",
+     "db": "/biːtl/",
+     "page": "/biːtl/",
+     "status": "same"
+    },
+    {
+     "order": 4010070,
+     "word": "pest",
+     "db": "/pest/",
+     "page": "/pest/",
+     "status": "same"
+    },
+    {
+     "order": 4010071,
+     "word": "insect",
+     "db": "/'ɪnsekt/",
+     "page": "/ˈɪnsekt/",
+     "status": "same"
+    },
+    {
+     "order": 4010072,
+     "word": "caterpillar",
+     "db": "/'kætəpɪlə/",
+     "page": "/ˈkætəpɪlə/",
+     "status": "same"
+    }
+   ]
+  },
+  {
+   "n": 404,
+   "total": 74,
+   "matched": 74,
+   "rows": [
+    {
+     "order": 4040001,
+     "word": "drunkard",
+     "db": "/drʌŋkəd/",
+     "page": "/ˈdrʌŋkəd/",
+     "status": "same"
+    },
+    {
+     "order": 4040002,
+     "word": "creditor",
+     "db": "/ˈkredɪtə/",
+     "page": "/ˈkredɪtər/",
+     "status": "minor"
+    },
+    {
+     "order": 4040003,
+     "word": "dependant/-ent",
+     "db": "/dɪˈpendənt/",
+     "page": "/dɪˈpendənt/",
+     "status": "same"
+    },
+    {
+     "order": 4040004,
+     "word": "orphanage",
+     "db": "/ˈɔːrfənɪdʒ/",
+     "page": "/ˈɔːrfənɪdʒ/",
+     "status": "same"
+    },
+    {
+     "order": 4040005,
+     "word": "informant",
+     "db": "/ɪnˈfɔːrmənt/",
+     "page": "/ɪnˈfɔːrmənt/",
+     "status": "same"
+    },
+    {
+     "order": 4040006,
+     "word": "bastard",
+     "db": "/ˈbæstəd/",
+     "page": "/ˈbæstəd/",
+     "status": "same"
+    },
+    {
+     "order": 4040007,
+     "word": "derelict",
+     "db": "/dɪˈrelɪkt/",
+     "page": "/ˈderəlɪkt/",
+     "status": "diff"
+    },
+    {
+     "order": 4040008,
+     "word": "derelict",
+     "db": "/dɪˈrelɪkt/",
+     "page": "/ˈderəlɪkt/",
+     "status": "diff"
+    },
+    {
+     "order": 4040009,
+     "word": "paradise",
+     "db": "/ˈpærədaɪs/",
+     "page": "/ˈpærədaɪs/",
+     "status": "same"
+    },
+    {
+     "order": 4040010,
+     "word": "fairy",
+     "db": "/ˈfeəri/",
+     "page": "/ˈfeəri/",
+     "status": "same"
+    },
+    {
+     "order": 4040011,
+     "word": "fairyland",
+     "db": "/ˈfeərilaɪnd/",
+     "page": "/ˈfeərɪlænd/",
+     "status": "diff"
+    },
+    {
+     "order": 4040012,
+     "word": "goddess",
+     "db": "/ˈɡɒdəs/",
+     "page": "/ˈɡɒdəs/",
+     "status": "same"
+    },
+    {
+     "order": 4040013,
+     "word": "theology",
+     "db": "/θiˈɒlədʒi/",
+     "page": "/θiˈɒlədʒi/",
+     "status": "same"
+    },
+    {
+     "order": 4040014,
+     "word": "theologian",
+     "db": "/θiˈɒlədʒɪən/",
+     "page": "/θiˈɒlədʒɪən/",
+     "status": "same"
+    },
+    {
+     "order": 4040015,
+     "word": "shrine",
+     "db": "/ʃraɪn/",
+     "page": "/ʃraɪn/",
+     "status": "same"
+    },
+    {
+     "order": 4040016,
+     "word": "altar",
+     "db": "/ˈɔːltə/",
+     "page": "/ˈɔːltər/",
+     "status": "minor"
+    },
+    {
+     "order": 4040017,
+     "word": "idol",
+     "db": "/ˈaɪdəl/",
+     "page": "/ˈaɪdəl/",
+     "status": "same"
+    },
+    {
+     "order": 4040018,
+     "word": "sect",
+     "db": "/sekt/",
+     "page": "/sekt/",
+     "status": "same"
+    },
+    {
+     "order": 4040019,
+     "word": "denomination",
+     "db": "/ˌdenəˈmeɪʃn/",
+     "page": "/ˌdenəˈmeɪʃn/",
+     "status": "same"
+    },
+    {
+     "order": 4040020,
+     "word": "Buddha",
+     "db": "/ˈbʊdə/",
+     "page": "/ˈbʊdə/",
+     "status": "same"
+    },
+    {
+     "order": 4040021,
+     "word": "Catholic",
+     "db": "/kəˈθɒlɪk/",
+     "page": "/kəˈθɒlɪk/",
+     "status": "same"
+    },
+    {
+     "order": 4040022,
+     "word": "Catholic",
+     "db": "/kəˈθɒlɪk/",
+     "page": "/kəˈθɒlɪk/",
+     "status": "same"
+    },
+    {
+     "order": 4040023,
+     "word": "Puritan",
+     "db": "/ˈpjʊərɪtən/",
+     "page": "/ˈpjʊərɪtən/",
+     "status": "same"
+    },
+    {
+     "order": 4040024,
+     "word": "Islam",
+     "db": "/ˈɪzlɑːm/",
+     "page": "/ˈɪzlɑːm/",
+     "status": "same"
+    },
+    {
+     "order": 4040025,
+     "word": "Muslim",
+     "db": "/ˈmʊslɪm/",
+     "page": "/ˈmʊslɪm/",
+     "status": "same"
+    },
+    {
+     "order": 4040026,
+     "word": "Protestant",
+     "db": "/prəˈtestənt/",
+     "page": "/prəˈtestənt/",
+     "status": "same"
+    },
+    {
+     "order": 4040027,
+     "word": "Christianity",
+     "db": "/krɪsˈtʃænɪti/",
+     "page": "/krɪsˈtʃænəti/",
+     "status": "diff"
+    },
+    {
+     "order": 4040028,
+     "word": "savio(u)r",
+     "db": "/ˈseɪvjə/",
+     "page": "/ˈseɪvjər/",
+     "status": "minor"
+    },
+    {
+     "order": 4040029,
+     "word": "abbey",
+     "db": "/ˈæbi/",
+     "page": "/ˈæbi/",
+     "status": "same"
+    },
+    {
+     "order": 4040030,
+     "word": "monastery",
+     "db": "/ˈmɒnəstəri/",
+     "page": "/ˈmɒnəstəri/",
+     "status": "same"
+    },
+    {
+     "order": 4040031,
+     "word": "cathedral",
+     "db": "/kəˈθiːdrəl/",
+     "page": "/kəˈθiːdrəl/",
+     "status": "same"
+    },
+    {
+     "order": 4040032,
+     "word": "chapel",
+     "db": "/ˈtʃæpəl/",
+     "page": "/ˈtʃæpəl/",
+     "status": "same"
+    },
+    {
+     "order": 4040033,
+     "word": "mosque",
+     "db": "/mɒsk/",
+     "page": "/mɒsk/",
+     "status": "same"
+    },
+    {
+     "order": 4040034,
+     "word": "parish",
+     "db": "/ˈpærɪʃ/",
+     "page": "/ˈpærɪʃ/",
+     "status": "same"
+    },
+    {
+     "order": 4040035,
+     "word": "steeple",
+     "db": "/ˈstiːpl/",
+     "page": "/ˈstiːpl/",
+     "status": "same"
+    },
+    {
+     "order": 4040036,
+     "word": "churchyard",
+     "db": "/ˈtʃɜːtʃjɑːd/",
+     "page": "/ˈtʃɜːtʃjɑːd/",
+     "status": "same"
+    },
+    {
+     "order": 4040037,
+     "word": "creed",
+     "db": "/kriːd/",
+     "page": "/kriːd/",
+     "status": "same"
+    },
+    {
+     "order": 4040038,
+     "word": "Koran",
+     "db": "/kəˈrɑːn/",
+     "page": "/kəˈrɑːn/",
+     "status": "same"
+    },
+    {
+     "order": 4040039,
+     "word": "rite",
+     "db": "/raɪt/",
+     "page": "/raɪt/",
+     "status": "same"
+    },
+    {
+     "order": 4040040,
+     "word": "pope",
+     "db": "/pəʊp/",
+     "page": "/pəʊp/",
+     "status": "same"
+    },
+    {
+     "order": 4040041,
+     "word": "missionary",
+     "db": "/mɪʃənəri/",
+     "page": "/mɪʃənəri/",
+     "status": "same"
+    },
+    {
+     "order": 4040042,
+     "word": "clergy",
+     "db": "/klɜːdʒi/",
+     "page": "/klɜːdʒi/",
+     "status": "same"
+    },
+    {
+     "order": 4040043,
+     "word": "clergyman",
+     "db": "/klɜːdʒɪmən/",
+     "page": "/klɜːdʒɪmən/",
+     "status": "same"
+    },
+    {
+     "order": 4040044,
+     "word": "bishop",
+     "db": "/bɪʃəp/",
+     "page": "/ˈbɪʃəp/",
+     "status": "same"
+    },
+    {
+     "order": 4040045,
+     "word": "archbishop",
+     "db": "/ɑːtʃbɪʃəp/",
+     "page": "/ˈɑːkbiʃəp/",
+     "status": "diff"
+    },
+    {
+     "order": 4040046,
+     "word": "priest",
+     "db": "/priːst/",
+     "page": "/priːst/",
+     "status": "same"
+    },
+    {
+     "order": 4040047,
+     "word": "vicar",
+     "db": "/ˈvɪkə/",
+     "page": "/ˈvɪkər/",
+     "status": "minor"
+    },
+    {
+     "order": 4040048,
+     "word": "pilgrim",
+     "db": "/ˈpɪlgrɪm/",
+     "page": "/ˈpɪlgrɪm/",
+     "status": "same"
+    },
+    {
+     "order": 4040049,
+     "word": "saint",
+     "db": "/seɪnt/",
+     "page": "/seɪnt/",
+     "status": "same"
+    },
+    {
+     "order": 4040050,
+     "word": "relic",
+     "db": "/relɪk/",
+     "page": "/ˈrelɪk/",
+     "status": "same"
+    },
+    {
+     "order": 4040051,
+     "word": "monk",
+     "db": "/mʌŋk/",
+     "page": "/mʌŋk/",
+     "status": "same"
+    },
+    {
+     "order": 4040052,
+     "word": "nun",
+     "db": "/nʌn/",
+     "page": "/nʌn/",
+     "status": "same"
+    },
+    {
+     "order": 4040053,
+     "word": "hermit",
+     "db": "/hɜːmɪt/",
+     "page": "/hɜːmɪt/",
+     "status": "same"
+    },
+    {
+     "order": 4040054,
+     "word": "disciple",
+     "db": "/ˈdɪsɪpəl/",
+     "page": "/ˈdɪsɪpəl/",
+     "status": "same"
+    },
+    {
+     "order": 4040055,
+     "word": "sermon",
+     "db": "/ˈsɜːmən/",
+     "page": "/ˈsɜːmən/",
+     "status": "same"
+    },
+    {
+     "order": 4040056,
+     "word": "almighty",
+     "db": "/ɔːlˈmaɪti/",
+     "page": "/əˈmaɪtɪ/",
+     "status": "diff"
+    },
+    {
+     "order": 4040057,
+     "word": "baptize",
+     "db": "/ˈbæptaɪz/",
+     "page": "/ˈbæptaɪz/",
+     "status": "same"
+    },
+    {
+     "order": 4040058,
+     "word": "baptism",
+     "db": "/ˈbæptɪzəm/",
+     "page": "/ˈbæptɪzəm/",
+     "status": "same"
+    },
+    {
+     "order": 4040059,
+     "word": "anthem",
+     "db": "/ænθəm/",
+     "page": "/ˈænθəm/",
+     "status": "same"
+    },
+    {
+     "order": 4040060,
+     "word": "carol",
+     "db": "/ˈkærəl/",
+     "page": "/ˈkærəl/",
+     "status": "same"
+    },
+    {
+     "order": 4040061,
+     "word": "Mass",
+     "db": "/mæs/",
+     "page": "/mæs/",
+     "status": "same"
+    },
+    {
+     "order": 4040062,
+     "word": "hymn",
+     "db": "/hɪm/",
+     "page": "/hɪm/",
+     "status": "same"
+    },
+    {
+     "order": 4040063,
+     "word": "hymn",
+     "db": "/hɪm/",
+     "page": "/hɪm/",
+     "status": "same"
+    },
+    {
+     "order": 4040064,
+     "word": "choir",
+     "db": "/kwaɪə/",
+     "page": "/kwaɪər/",
+     "status": "minor"
+    },
+    {
+     "order": 4040065,
+     "word": "salvation",
+     "db": "/sælˈveɪʃn/",
+     "page": "/sælˈveɪʃn/",
+     "status": "same"
+    },
+    {
+     "order": 4040066,
+     "word": "repent",
+     "db": "/rɪˈpent/",
+     "page": "/rɪˈpent/",
+     "status": "same"
+    },
+    {
+     "order": 4040067,
+     "word": "secular",
+     "db": "/ˈsekjʊlə/",
+     "page": "/ˈsekjʊlər/",
+     "status": "minor"
+    },
+    {
+     "order": 4040068,
+     "word": "earthly",
+     "db": "/ˈɜːθli/",
+     "page": "/ˈɜːθli/",
+     "status": "same"
+    },
+    {
+     "order": 4040069,
+     "word": "Satan",
+     "db": "/ˈseɪtən/",
+     "page": "/ˈseɪtən/",
+     "status": "same"
+    },
+    {
+     "order": 4040070,
+     "word": "devil",
+     "db": "/ˈdevl/",
+     "page": "/ˈdevəl/",
+     "status": "diff"
+    },
+    {
+     "order": 4040071,
+     "word": "devilish",
+     "db": "/ˈdevlɪʃ/",
+     "page": "/ˈdevəlɪʃ/",
+     "status": "diff"
+    },
+    {
+     "order": 4040072,
+     "word": "monster",
+     "db": "/ˈmɒnstə/",
+     "page": "/ˈmɒnstər/",
+     "status": "minor"
+    },
+    {
+     "order": 4040073,
+     "word": "monster",
+     "db": "/ˈmɒnstə/",
+     "page": "/ˈmɒnstər/",
+     "status": "minor"
+    },
+    {
+     "order": 4040074,
+     "word": "witchcraft",
+     "db": "/ˈwɪtʃkrɑːft/",
+     "page": "/ˈwɪtʃkrɑːft/",
+     "status": "same"
+    }
+   ]
+  },
+  {
+   "n": 407,
+   "total": 73,
+   "matched": 69,
+   "rows": [
+    {
+     "order": 4070001,
+     "word": "bodyguard",
+     "db": "/ˈbɒdɪɡɑːd/",
+     "page": "/ˈbɒdɪɡɑːd/",
+     "status": "same"
+    },
+    {
+     "order": 4070002,
+     "word": "mayor",
+     "db": "/ˈmeɪər/",
+     "page": "/ˈmeɪər/",
+     "status": "same"
+    },
+    {
+     "order": 4070003,
+     "word": "tobacconist",
+     "db": "/təˈbækənɪst/",
+     "page": "/təˈbækənɪst/",
+     "status": "same"
+    },
+    {
+     "order": 4070004,
+     "word": "guardian",
+     "db": "/ˈɡɑːdɪən/",
+     "page": "/ˈɡɑːdiən/",
+     "status": "diff"
+    },
+    {
+     "order": 4070005,
+     "word": "usher",
+     "db": "/ˈʌʃər/",
+     "page": "/ˈʌʃər/",
+     "status": "same"
+    },
+    {
+     "order": 4070006,
+     "word": "rep",
+     "db": "/rep/",
+     "page": "/rep/",
+     "status": "same"
+    },
+    {
+     "order": 4070007,
+     "word": "shepherd",
+     "db": "/ˈʃepəd/",
+     "page": "/ˈʃepəd/",
+     "status": "same"
+    },
+    {
+     "order": 4070008,
+     "word": "errand",
+     "db": "/ˈerənd/",
+     "page": "/ˈerənd/",
+     "status": "same"
+    },
+    {
+     "order": 4070009,
+     "word": "manpower",
+     "db": "/ˈmænpaʊər/",
+     "page": "/ˈmænpaʊər/",
+     "status": "same"
+    },
+    {
+     "order": 4070010,
+     "word": "workload",
+     "db": "/ˈwɜːkloʊd/",
+     "page": "/ˈwɜːkloʊd/",
+     "status": "same"
+    },
+    {
+     "order": 4070011,
+     "word": "halve",
+     "db": "/hæv/",
+     "page": "/hælv/",
+     "status": "diff"
+    },
+    {
+     "order": 4070012,
+     "word": "sweatshop",
+     "db": "/ˈswetʃɒp/",
+     "page": "/ˈswetʃɒp/",
+     "status": "same"
+    },
+    {
+     "order": 4070013,
+     "word": "stricken",
+     "db": "/ˈstrɪkən/",
+     "page": "/ˈstrɪkən/",
+     "status": "same"
+    },
+    {
+     "order": 4070014,
+     "word": "poverty-stricken",
+     "db": "",
+     "page": null,
+     "status": "missing-page"
+    },
+    {
+     "order": 4070015,
+     "word": "sawmill",
+     "db": "/ˈsɔːmɪl/",
+     "page": "/ˈsɔːmɪl/",
+     "status": "same"
+    },
+    {
+     "order": 4070016,
+     "word": "recess",
+     "db": "/ˈreses/",
+     "page": "/ˈreses/",
+     "status": "same"
+    },
+    {
+     "order": 4070017,
+     "word": "vt.",
+     "db": "",
+     "page": null,
+     "status": "missing-page"
+    },
+    {
+     "order": 4070018,
+     "word": "funnel",
+     "db": "/ˈfʌnəl/",
+     "page": "/ˈfʌnəl/",
+     "status": "same"
+    },
+    {
+     "order": 4070019,
+     "word": "smokestack",
+     "db": "/ˈsməʊkstæk/",
+     "page": "/ˈsməʊkstæk/",
+     "status": "same"
+    },
+    {
+     "order": 4070020,
+     "word": "fireplace",
+     "db": "/ˈfaɪəpleɪs/",
+     "page": "/ˈfaɪəpleɪs/",
+     "status": "same"
+    },
+    {
+     "order": 4070021,
+     "word": "fireside",
+     "db": "/ˈfaɪəsaɪd/",
+     "page": "/ˈfaɪəsaɪd/",
+     "status": "same"
+    },
+    {
+     "order": 4070022,
+     "word": "stove",
+     "db": "/stəʊv/",
+     "page": "/stəʊv/",
+     "status": "same"
+    },
+    {
+     "order": 4070023,
+     "word": "firewood",
+     "db": "/ˈfaɪəwʊd/",
+     "page": "/ˈfaɪəwʊd/",
+     "status": "same"
+    },
+    {
+     "order": 4070024,
+     "word": "firework",
+     "db": "/ˈfaɪəwɜːk/",
+     "page": "/ˈfaɪəwɜːk/",
+     "status": "same"
+    },
+    {
+     "order": 4070025,
+     "word": "closet",
+     "db": "/ˈkləʊzɪt/",
+     "page": "/ˈkləʊzɪt/",
+     "status": "same"
+    },
+    {
+     "order": 4070026,
+     "word": "come/bring out of the closet",
+     "db": "",
+     "page": null,
+     "status": "missing-page"
+    },
+    {
+     "order": 4070027,
+     "word": "sidelight",
+     "db": "/ˈsaɪdlait/",
+     "page": "/ˈsaɪdlaɪt/",
+     "status": "diff"
+    },
+    {
+     "order": 4070028,
+     "word": "skylight",
+     "db": "/ˈskaɪlaɪt/",
+     "page": "/ˈskaɪlaɪt/",
+     "status": "same"
+    },
+    {
+     "order": 4070029,
+     "word": "pane",
+     "db": "/peɪn/",
+     "page": "/peɪn/",
+     "status": "same"
+    },
+    {
+     "order": 4070030,
+     "word": "lavatory",
+     "db": "/ˈlævətəri/",
+     "page": "/ˈlævətəri/",
+     "status": "same"
+    },
+    {
+     "order": 4070031,
+     "word": "hedgerow",
+     "db": "/ˈhedʒrəʊ/",
+     "page": "/ˈhedʒərəʊ/",
+     "status": "diff"
+    },
+    {
+     "order": 4070032,
+     "word": "tier",
+     "db": "/tɪər/",
+     "page": "/tɪər/",
+     "status": "same"
+    },
+    {
+     "order": 4070033,
+     "word": "couch",
+     "db": "/kauːtʃ/",
+     "page": "/kauːtʃ/",
+     "status": "same"
+    },
+    {
+     "order": 4070034,
+     "word": "settee",
+     "db": "/ˈsetiː/",
+     "page": "/ˈsetiː/",
+     "status": "same"
+    },
+    {
+     "order": 4070035,
+     "word": "stool",
+     "db": "/stuːl/",
+     "page": "/stuːl/",
+     "status": "same"
+    },
+    {
+     "order": 4070036,
+     "word": "sideboard",
+     "db": "/ˈsaɪdbɔːd/",
+     "page": "/ˈsaɪdbɔːd/",
+     "status": "same"
+    },
+    {
+     "order": 4070037,
+     "word": "showcase",
+     "db": "/ˈʃəʊkeɪs/",
+     "page": "/ˈʃəʊkeɪs/",
+     "status": "same"
+    },
+    {
+     "order": 4070038,
+     "word": "wardrobe",
+     "db": "/ˈwɔːdrəʊb/",
+     "page": "/ˈwɔːdrəʊb/",
+     "status": "same"
+    },
+    {
+     "order": 4070039,
+     "word": "cot",
+     "db": "/kɒt/",
+     "page": "/kɒt/",
+     "status": "same"
+    },
+    {
+     "order": 4070040,
+     "word": "locker",
+     "db": "/ˈlɒkər/",
+     "page": "/ˈlɒkər/",
+     "status": "same"
+    },
+    {
+     "order": 4070041,
+     "word": "earphone",
+     "db": "/ˈɪəfəʊn/",
+     "page": "/ˈɪəfəʊn/",
+     "status": "same"
+    },
+    {
+     "order": 4070042,
+     "word": "earplug",
+     "db": "/ˈɪəplʌg/",
+     "page": "/ˈɪəplʌg/",
+     "status": "same"
+    },
+    {
+     "order": 4070043,
+     "word": "socket",
+     "db": "/ˈsɒkɪt/",
+     "page": "/ˈsɒkɪt/",
+     "status": "same"
+    },
+    {
+     "order": 4070044,
+     "word": "cassette",
+     "db": "/kəˈset/",
+     "page": "/kəˈset/",
+     "status": "same"
+    },
+    {
+     "order": 4070045,
+     "word": "oven",
+     "db": "/ˈʌvn/",
+     "page": "/ˈʌvn/",
+     "status": "same"
+    },
+    {
+     "order": 4070046,
+     "word": "bulb",
+     "db": "/bʌlb/",
+     "page": "/bʌlb/",
+     "status": "same"
+    },
+    {
+     "order": 4070047,
+     "word": "dryer/drier",
+     "db": "/ˈdraɪər/",
+     "page": "/ˈdraɪər/",
+     "status": "same"
+    },
+    {
+     "order": 4070048,
+     "word": "dry-clean",
+     "db": "/ˈdraɪkliːn/",
+     "page": "/ˈdraɪkliːn/",
+     "status": "same"
+    },
+    {
+     "order": 4070049,
+     "word": "headset",
+     "db": "/ˈhedset/",
+     "page": "/ˈhedset/",
+     "status": "same"
+    },
+    {
+     "order": 4070050,
+     "word": "semi-conductor",
+     "db": "/ˌsemikənˈdʌktər/",
+     "page": "/ˌsemikənˈdʌktər/",
+     "status": "same"
+    },
+    {
+     "order": 4070051,
+     "word": "transistor",
+     "db": "/ˈtrænsɪstər/",
+     "page": "/ˈtrænsɪstər/",
+     "status": "same"
+    },
+    {
+     "order": 4070052,
+     "word": "hoover",
+     "db": "/huːvər/",
+     "page": "/huːvər/",
+     "status": "same"
+    },
+    {
+     "order": 4070053,
+     "word": "n.",
+     "db": "",
+     "page": null,
+     "status": "missing-page"
+    },
+    {
+     "order": 4070054,
+     "word": "portable",
+     "db": "/ˈpɔːtəbl/",
+     "page": "/ˈpɔːtəbl/",
+     "status": "same"
+    },
+    {
+     "order": 4070055,
+     "word": "roller",
+     "db": "/ˈrəʊlər/",
+     "page": "/ˈrəʊlər/",
+     "status": "same"
+    },
+    {
+     "order": 4070056,
+     "word": "spotlight",
+     "db": "/ˈspɒtlait/",
+     "page": "/ˈspɒtlait/",
+     "status": "same"
+    },
+    {
+     "order": 4070057,
+     "word": "hydroelectric",
+     "db": "/ˌhaɪdrəʊˈlektrɪk/",
+     "page": "/ˌhaɪdrəʊɪˈlektrɪk/",
+     "status": "diff"
+    },
+    {
+     "order": 4070058,
+     "word": "intercom",
+     "db": "/ˈɪntəkɒm/",
+     "page": "/ˈɪntəkɒm/",
+     "status": "same"
+    },
+    {
+     "order": 4070059,
+     "word": "switchboard",
+     "db": "/ˈswɪtʃbɔːd/",
+     "page": "/ˈswɪtʃbɔːd/",
+     "status": "same"
+    },
+    {
+     "order": 4070060,
+     "word": "gramophone",
+     "db": "/ˈɡræməfəʊn/",
+     "page": "/ˈɡræməfəʊn/",
+     "status": "same"
+    },
+    {
+     "order": 4070061,
+     "word": "pager",
+     "db": "/ˈpeɪdʒər/",
+     "page": "/ˈpeɪdʒər/",
+     "status": "same"
+    },
+    {
+     "order": 4070062,
+     "word": "fluorescent",
+     "db": "/fluːˈresənt/",
+     "page": "/ˌfluːəˈresənt/",
+     "status": "diff"
+    },
+    {
+     "order": 4070063,
+     "word": "flashlight",
+     "db": "/ˈflæʃlaɪt/",
+     "page": "/ˈflæʃlaɪt/",
+     "status": "same"
+    },
+    {
+     "order": 4070064,
+     "word": "untie",
+     "db": "/ʌnˈtaɪ/",
+     "page": "/ʌnˈtaɪ/",
+     "status": "same"
+    },
+    {
+     "order": 4070065,
+     "word": "clout",
+     "db": "/klaʊt/",
+     "page": "/klaʊt/",
+     "status": "same"
+    },
+    {
+     "order": 4070066,
+     "word": "flick",
+     "db": "/flik/",
+     "page": "/flɪk/",
+     "status": "diff"
+    },
+    {
+     "order": 4070067,
+     "word": "sever",
+     "db": "/ˈsevər/",
+     "page": "/ˈsevər/",
+     "status": "same"
+    },
+    {
+     "order": 4070068,
+     "word": "thrash",
+     "db": "/θræʃ/",
+     "page": "/θreɪʃ/",
+     "status": "diff"
+    },
+    {
+     "order": 4070069,
+     "word": "thresh",
+     "db": "/θreʃ/",
+     "page": "/θreʃ/",
+     "status": "same"
+    },
+    {
+     "order": 4070070,
+     "word": "scissors",
+     "db": "/ˈsɪzəz/",
+     "page": "/ˈsɪzəz/",
+     "status": "same"
+    },
+    {
+     "order": 4070071,
+     "word": "duster",
+     "db": "/ˈdʌstər/",
+     "page": "/ˈdʌstər/",
+     "status": "same"
+    },
+    {
+     "order": 4070072,
+     "word": "dustpan",
+     "db": "/ˈdʌstpæn/",
+     "page": "/ˈdʌstpæn/",
+     "status": "same"
+    },
+    {
+     "order": 4070073,
+     "word": "fastening",
+     "db": "/ˈfɑːsənɪŋ/",
+     "page": "/ˈfɑːsənɪŋ/",
+     "status": "same"
+    }
+   ]
+  },
+  {
+   "n": 408,
+   "total": 54,
+   "matched": 53,
+   "rows": [
+    {
+     "order": 4080001,
+     "word": "cord",
+     "db": "/kɔ:d/",
+     "page": "/kɔːd/",
+     "status": "same"
+    },
+    {
+     "order": 4080002,
+     "word": "jack",
+     "db": "/dʒæk/",
+     "page": "/dʒæk/",
+     "status": "same"
+    },
+    {
+     "order": 4080003,
+     "word": "scaffolding",
+     "db": "/ˈskæfəldɪŋ/",
+     "page": "/ˈskæfəldɪŋ/",
+     "status": "same"
+    },
+    {
+     "order": 4080004,
+     "word": "thumbtack",
+     "db": "/ˈθʌmˌtæk/",
+     "page": "/ˈθʌmˌtæk/",
+     "status": "same"
+    },
+    {
+     "order": 4080005,
+     "word": "cardboard",
+     "db": "/ˈkɑːdbɔːd/",
+     "page": "/ˈkɑːrdˌbɔːrd/",
+     "status": "minor"
+    },
+    {
+     "order": 4080006,
+     "word": "carton",
+     "db": "/ˈkɑːtən/",
+     "page": "/ˈkɑːrtən/",
+     "status": "minor"
+    },
+    {
+     "order": 4080007,
+     "word": "crate",
+     "db": "/kreɪt/",
+     "page": "/kreɪt/",
+     "status": "same"
+    },
+    {
+     "order": 4080008,
+     "word": "hoe",
+     "db": "/həʊ/",
+     "page": "/həʊ/",
+     "status": "same"
+    },
+    {
+     "order": 4080009,
+     "word": "poker",
+     "db": "/ˈpəʊkə/",
+     "page": "/ˈpəʊkə/",
+     "status": "same"
+    },
+    {
+     "order": 4080010,
+     "word": "spade",
+     "db": "/speɪd/",
+     "page": "/speɪd/",
+     "status": "same"
+    },
+    {
+     "order": 4080011,
+     "word": "spanner",
+     "db": "/spænə/",
+     "page": "/spænə/",
+     "status": "same"
+    },
+    {
+     "order": 4080012,
+     "word": "spike",
+     "db": "/spaɪk/",
+     "page": "/spaɪk/",
+     "status": "same"
+    },
+    {
+     "order": 4080013,
+     "word": "springlock",
+     "db": "/ˈsprɪŋlɒk/",
+     "page": "/ˈsprɪŋlɒk/",
+     "status": "same"
+    },
+    {
+     "order": 4080014,
+     "word": "whip",
+     "db": "/wɪp/",
+     "page": "/wɪp/",
+     "status": "same"
+    },
+    {
+     "order": 4080015,
+     "word": "horsewhip",
+     "db": "/ˈhɔːsˌwɪp/",
+     "page": "/ˈhɔːsˌwɪp/",
+     "status": "same"
+    },
+    {
+     "order": 4080016,
+     "word": "cork",
+     "db": "/kɔːk/",
+     "page": "/kɔːk/",
+     "status": "same"
+    },
+    {
+     "order": 4080017,
+     "word": "crutch",
+     "db": "/krʌtʃ/",
+     "page": "/krʌtʃ/",
+     "status": "same"
+    },
+    {
+     "order": 4080018,
+     "word": "hoop",
+     "db": "/huːp/",
+     "page": "/huːp/",
+     "status": "same"
+    },
+    {
+     "order": 4080019,
+     "word": "sling",
+     "db": "/slɪŋ/",
+     "page": null,
+     "status": "missing-page"
+    },
+    {
+     "order": 4080020,
+     "word": "prop",
+     "db": "/prɒp/",
+     "page": "/prɒp/",
+     "status": "same"
+    },
+    {
+     "order": 4080021,
+     "word": "buckle",
+     "db": "/ˈbʌkl/",
+     "page": "/ˈbʌkəl/",
+     "status": "diff"
+    },
+    {
+     "order": 4080022,
+     "word": "rod",
+     "db": "/rɒd/",
+     "page": "/rɒd/",
+     "status": "same"
+    },
+    {
+     "order": 4080023,
+     "word": "scythe",
+     "db": "/saɪð/",
+     "page": "/saɪð/",
+     "status": "same"
+    },
+    {
+     "order": 4080024,
+     "word": "sickle",
+     "db": "/ˈsɪkl/",
+     "page": "/ˈsɪkl/",
+     "status": "same"
+    },
+    {
+     "order": 4080025,
+     "word": "drumstick",
+     "db": "/ˈdrʌmstɪk/",
+     "page": "/ˈdrʌmˌstɪk/",
+     "status": "same"
+    },
+    {
+     "order": 4080026,
+     "word": "knob",
+     "db": "/nɒb/",
+     "page": "/nɒb/",
+     "status": "same"
+    },
+    {
+     "order": 4080027,
+     "word": "shovel",
+     "db": "/ˈʃʌvəl/",
+     "page": "/ˈʃʌvəl/",
+     "status": "same"
+    },
+    {
+     "order": 4080028,
+     "word": "flint",
+     "db": "/flɪnt/",
+     "page": "/flɪnt/",
+     "status": "same"
+    },
+    {
+     "order": 4080029,
+     "word": "bin",
+     "db": "/bɪn/",
+     "page": "/bɪn/",
+     "status": "same"
+    },
+    {
+     "order": 4080030,
+     "word": "fishing-rod",
+     "db": "/ˈfɪʃɪŋˌrɒd/",
+     "page": "/ˈfɪʃɪŋˌrɒd/",
+     "status": "same"
+    },
+    {
+     "order": 4080031,
+     "word": "pad",
+     "db": "/pæd/",
+     "page": "/pæd/",
+     "status": "same"
+    },
+    {
+     "order": 4080032,
+     "word": "paperweight",
+     "db": "/ˈpeɪpəweɪt/",
+     "page": "/ˈpeɪpəˌweɪt/",
+     "status": "same"
+    },
+    {
+     "order": 4080033,
+     "word": "mop",
+     "db": "/mɒp/",
+     "page": "/mɒp/",
+     "status": "same"
+    },
+    {
+     "order": 4080034,
+     "word": "furnace",
+     "db": "/ˈfɜːnɪs/",
+     "page": "/ˈfɜːnɪs/",
+     "status": "same"
+    },
+    {
+     "order": 4080035,
+     "word": "gong",
+     "db": "/ɡɒŋ/",
+     "page": "/ɡɒŋ/",
+     "status": "same"
+    },
+    {
+     "order": 4080036,
+     "word": "utensil",
+     "db": "/juːˈtensɪl/",
+     "page": "/juːˈtenzɪl/",
+     "status": "diff"
+    },
+    {
+     "order": 4080037,
+     "word": "sieve",
+     "db": "/sɪv/",
+     "page": "/sɪv/",
+     "status": "same"
+    },
+    {
+     "order": 4080038,
+     "word": "sift",
+     "db": "/sɪft/",
+     "page": "/sɪft/",
+     "status": "same"
+    },
+    {
+     "order": 4080039,
+     "word": "rolling-pin",
+     "db": "/ˈrəʊlɪŋˌpɪn/",
+     "page": "/ˈrəʊlɪŋˌpɪn/",
+     "status": "same"
+    },
+    {
+     "order": 4080040,
+     "word": "saucepan",
+     "db": "/ˈsɔːsˌpæn/",
+     "page": "/ˈsɔːsˌpæn/",
+     "status": "same"
+    },
+    {
+     "order": 4080041,
+     "word": "tray",
+     "db": "/treɪ/",
+     "page": "/treɪ/",
+     "status": "same"
+    },
+    {
+     "order": 4080042,
+     "word": "saucer",
+     "db": "/ˈsɔːsə/",
+     "page": "/ˈsɔːsə/",
+     "status": "same"
+    },
+    {
+     "order": 4080043,
+     "word": "teaspoon",
+     "db": "/ˈtiːspuːn/",
+     "page": "/ˈtiːspuːn/",
+     "status": "same"
+    },
+    {
+     "order": 4080044,
+     "word": "chopsticks",
+     "db": "/ˈtʃɒpstɪks/",
+     "page": "/ˈtʃɒpˌstɪks/",
+     "status": "same"
+    },
+    {
+     "order": 4080045,
+     "word": "lid",
+     "db": "/lɪd/",
+     "page": "/lɪd/",
+     "status": "same"
+    },
+    {
+     "order": 4080046,
+     "word": "jug",
+     "db": "/dʒʌɡ/",
+     "page": "/dʒʌɡ/",
+     "status": "same"
+    },
+    {
+     "order": 4080047,
+     "word": "kettle",
+     "db": "/ˈketl/",
+     "page": "/ˈketl/",
+     "status": "same"
+    },
+    {
+     "order": 4080048,
+     "word": "flask",
+     "db": "/flɑːsk/",
+     "page": "/flɑːsk/",
+     "status": "same"
+    },
+    {
+     "order": 4080049,
+     "word": "beaker",
+     "db": "/ˈbiːkə/",
+     "page": "/ˈbiːkə/",
+     "status": "same"
+    },
+    {
+     "order": 4080050,
+     "word": "mug",
+     "db": "/mʌɡ/",
+     "page": "/mʌɡ/",
+     "status": "same"
+    },
+    {
+     "order": 4080051,
+     "word": "pail",
+     "db": "/peɪl/",
+     "page": "/peɪl/",
+     "status": "same"
+    },
+    {
+     "order": 4080052,
+     "word": "cask",
+     "db": "/kɑːsk/",
+     "page": "/kɑːsk/",
+     "status": "same"
+    },
+    {
+     "order": 4080053,
+     "word": "barrel",
+     "db": "/ˈbærəl/",
+     "page": "/ˈbærəl/",
+     "status": "same"
+    },
+    {
+     "order": 4080054,
+     "word": "tub",
+     "db": "/tʌb/",
+     "page": "/tʌb/",
+     "status": "same"
+    }
+   ]
+  }
+ ]
+}

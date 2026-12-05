@@ -1,0 +1,106 @@
+{
+ "phrases": 284,
+ "ai": 260,
+ "prep": [
+  {
+   "prompt": "characteristic _____",
+   "sub": "特有的 · 填入介词",
+   "ans": "of",
+   "exp": "来源：教材例句（AI 提取 + 人工筛选）"
+  },
+  {
+   "prompt": "compose _____",
+   "sub": "组成；创作；使平静 · 填入介词",
+   "ans": "of",
+   "exp": "来源：教材例句（AI 提取 + 人工筛选）"
+  },
+  {
+   "prompt": "familiarity _____",
+   "sub": "①精通, 通晓 ②亲切感 · 填入介词",
+   "ans": "with",
+   "exp": "来源：教材例句（AI 提取 + 人工筛选）"
+  },
+  {
+   "prompt": "dilute _____",
+   "sub": "稀释,冲淡 · 填入介词",
+   "ans": "with",
+   "exp": "来源：教材例句（AI 提取 + 人工筛选）"
+  },
+  {
+   "prompt": "confront _____",
+   "sub": "①迎面遇到 ②正视，勇敢地面对 ③使对质，使当面对证 · 填入介词",
+   "ans": "with",
+   "exp": "来源：教材例句（AI 提取 + 人工筛选）"
+  },
+  {
+   "prompt": "sympathy _____",
+   "sub": "同情，同情心；赞同 · 填入介词",
+   "ans": "for",
+   "exp": "来源：教材例句（AI 提取 + 人工筛选）"
+  },
+  {
+   "prompt": "alliance _____",
+   "sub": "联盟 · 填入介词",
+   "ans": "with",
+   "exp": "来源：教材例句（AI 提取 + 人工筛选）"
+  },
+  {
+   "prompt": "clash _____",
+   "sub": "冲突；不协调；(金属等)刺耳的撞击声 · 填入介词",
+   "ans": "with",
+   "exp": "来源：教材例句（AI 提取 + 人工筛选）"
+  }
+ ],
+ "col": [
+  {
+   "prompt": "值得的,可尊敬的",
+   "ans": "worthy of",
+   "opts": [
+    "preface with",
+    "pretext for",
+    "trickle into",
+    "worthy of"
+   ]
+  },
+  {
+   "prompt": "引用；报价",
+   "ans": "quote from",
+   "opts": [
+    "boast of",
+    "quote from",
+    "distract from",
+    "revenge for"
+   ]
+  },
+  {
+   "prompt": "惯常的；习惯性的",
+   "ans": "habitual with",
+   "opts": [
+    "habitual with",
+    "absolve from",
+    "appeal to",
+    "leisure for"
+   ]
+  },
+  {
+   "prompt": "vi. ①控告 sue at (the) law 起诉 ②请求，要求 vt. 控告 控告某人玩忽职守",
+   "ans": "sue for",
+   "opts": [
+    "utility for",
+    "transmit from",
+    "sue for",
+    "inject with"
+   ]
+  },
+  {
+   "prompt": "排除在外,排斥",
+   "ans": "exclusion from",
+   "opts": [
+    "hazard to",
+    "increase awareness of",
+    "exclusion from",
+    "expose to"
+   ]
+  }
+ ]
+}

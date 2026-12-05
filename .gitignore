@@ -470,7 +470,7 @@ english-vocab-lab/English-Vocabulary-Lab.html
 # 工作区记忆与根级截图
 .workbuddy/
 test-shots/
-english-vocab-lab/p[0-9]*/
+english-vocab-lab/p[0-9][0-9][0-9]*/
 english-vocab-lab/audit/audit-raw.json
 
 # ===== jmeter-lab：本机 JMeter 发行包与运行输出 =====

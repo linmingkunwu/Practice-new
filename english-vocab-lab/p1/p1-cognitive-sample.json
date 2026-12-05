@@ -1,0 +1,169 @@
+{
+ "at": "2026-11-26T15:01:05.833Z",
+ "pages": [
+  {
+   "n": 401,
+   "total": 72,
+   "sample": [
+    {
+     "order": 4010001,
+     "word": "nightingale",
+     "ipa": "/'naitɪŋgeɪl/",
+     "pos": "n.",
+     "meaning": "夜莺"
+    },
+    {
+     "order": 4010019,
+     "word": "fowl",
+     "ipa": "/faʊl/",
+     "pos": "n.",
+     "meaning": "家禽;禽肉"
+    },
+    {
+     "order": 4010037,
+     "word": "hound",
+     "ipa": "/haʊnd/",
+     "pos": "n.",
+     "meaning": "猎犬 v. 烦扰,纠缠"
+    },
+    {
+     "order": 4010055,
+     "word": "reptile",
+     "ipa": "/'reptail/",
+     "pos": "n.",
+     "meaning": "爬行动物"
+    },
+    {
+     "order": 4010072,
+     "word": "caterpillar",
+     "ipa": "/'kætəpɪlə/",
+     "pos": "n.",
+     "meaning": "(蝴蝶等的)幼虫;拖拉机"
+    }
+   ]
+  },
+  {
+   "n": 404,
+   "total": 74,
+   "sample": [
+    {
+     "order": 4040001,
+     "word": "drunkard",
+     "ipa": "/drʌŋkəd/",
+     "pos": "n.",
+     "meaning": "醉汉,酒徒"
+    },
+    {
+     "order": 4040019,
+     "word": "denomination",
+     "ipa": "/ˌdenəˈmeɪʃn/",
+     "pos": "n.",
+     "meaning": "命名;宗派;面额,单位"
+    },
+    {
+     "order": 4040038,
+     "word": "Koran",
+     "ipa": "/kəˈrɑːn/",
+     "pos": "n.",
+     "meaning": "古兰经"
+    },
+    {
+     "order": 4040056,
+     "word": "almighty",
+     "ipa": "/ɔːlˈmaɪti/",
+     "pos": "a.",
+     "meaning": "全能的,万能的"
+    },
+    {
+     "order": 4040074,
+     "word": "witchcraft",
+     "ipa": "/ˈwɪtʃkrɑːft/",
+     "pos": "n.",
+     "meaning": "魔法,巫术"
+    }
+   ]
+  },
+  {
+   "n": 407,
+   "total": 73,
+   "sample": [
+    {
+     "order": 4070001,
+     "word": "bodyguard",
+     "ipa": "/ˈbɒdɪɡɑːd/",
+     "pos": "n.",
+     "meaning": "卫士,卫队"
+    },
+    {
+     "order": 4070019,
+     "word": "smokestack",
+     "ipa": "/ˈsməʊkstæk/",
+     "pos": "n.",
+     "meaning": "大烟囱"
+    },
+    {
+     "order": 4070037,
+     "word": "showcase",
+     "ipa": "/ˈʃəʊkeɪs/",
+     "pos": "n.",
+     "meaning": "陈列柜"
+    },
+    {
+     "order": 4070055,
+     "word": "roller",
+     "ipa": "/ˈrəʊlər/",
+     "pos": "n.",
+     "meaning": "滚轴;压路机"
+    },
+    {
+     "order": 4070073,
+     "word": "fastening",
+     "ipa": "/ˈfɑːsənɪŋ/",
+     "pos": "n.",
+     "meaning": "紧固件,扣拴物"
+    }
+   ]
+  },
+  {
+   "n": 408,
+   "total": 54,
+   "sample": [
+    {
+     "order": 4080001,
+     "word": "cord",
+     "ipa": "/kɔ:d/",
+     "pos": "n.",
+     "meaning": "绳索,带子;小电线;灯芯绒"
+    },
+    {
+     "order": 4080014,
+     "word": "whip",
+     "ipa": "/wɪp/",
+     "pos": "n.",
+     "meaning": "鞭子"
+    },
+    {
+     "order": 4080028,
+     "word": "flint",
+     "ipa": "/flɪnt/",
+     "pos": "n.",
+     "meaning": "燧石,打火石"
+    },
+    {
+     "order": 4080041,
+     "word": "tray",
+     "ipa": "/treɪ/",
+     "pos": "n.",
+     "meaning": "托盘,碟"
+    },
+    {
+     "order": 4080054,
+     "word": "tub",
+     "ipa": "/tʌb/",
+     "pos": "n.",
+     "meaning": "桶,盆;浴盆"
+    }
+   ]
+  }
+ ]
+}
