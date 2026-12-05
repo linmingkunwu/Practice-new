@@ -18,8 +18,28 @@ const DICT_DEFAULT = {
 };
 
 function dictOptions() {
-  try { return Object.assign({}, DICT_DEFAULT, JSON.parse(sessionStorage.getItem('evlab.dict.options') || '{}')); }
-  catch (e) { return { ...DICT_DEFAULT }; }
+  let o;
+  try { o = Object.assign({}, DICT_DEFAULT, JSON.parse(sessionStorage.getItem('evlab.dict.options') || '{}')); }
+  catch (e) { o = { ...DICT_DEFAULT }; }
+  /* 新版默认：有教材时直接进「教材词库 + Lesson 1」，避免默认全部词库把未学课混进来。
+     每个会话只迁移一次，之后仍尊重用户自己的选择。 */
+  try {
+    const hasBook = typeof STATE !== 'undefined' && (STATE.textbooks || []).length > 0;
+    if (sessionStorage.getItem('evlab.dict.optver') !== '2') {
+      if (hasBook) {
+        const bk = STATE.textbooks[0];
+        const ls = TB.lessons(bk);
+        o.source = 'textbook';
+        o.textbookId = bk.id;
+        if (ls.some(l => l.id === 'L1')) { o.tbLessonFrom = 'L1'; o.tbLessonTo = 'L1'; }
+      } else {
+        o.source = 'all';
+      }
+      sessionStorage.setItem('evlab.dict.optver', '2');
+      sessionStorage.setItem('evlab.dict.options', JSON.stringify(o));
+    }
+  } catch (e) { }
+  return o;
 }
 function saveDictOptions(o) { try { sessionStorage.setItem('evlab.dict.options', JSON.stringify(o)); } catch (e) { } }
 
