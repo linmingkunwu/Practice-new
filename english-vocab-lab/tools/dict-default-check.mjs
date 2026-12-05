@@ -14,6 +14,8 @@ for(let i=0;i<60;i++){const ok=await ev(`(()=>{try{return !!(window.STATE&&STATE
 const o=await ev(`(async()=>{sessionStorage.removeItem('evlab.dict.optver');sessionStorage.removeItem('evlab.dict.options');
  const o=dictOptions();
  const b=STATE.textbooks[0]; const l1=await TB.studyEntries(b.id,{lessonIds:['L1']});
- return {source:o.source,from:o.tbLessonFrom,to:o.tbLessonTo,bookId:!!o.textbookId,L1:l1.length,
+ const l27=await TB.studyEntries(b.id,{lessonIds:['L27']});
+ const l27c=await TB.studyEntries(b.id,{lessonIds:['L27'],includeCognitive:true});
+ return {source:o.source,from:o.tbLessonFrom,to:o.tbLessonTo,includeCognitive:!!o.includeCognitive,bookId:!!o.textbookId,L1:l1.length,L27:l27.length,L27withCog:l27c.length,
   core:(await TB.studyEntries(b.id)).length,cog:(await TB.studyEntries(b.id,{includeCognitive:true})).length};})()`);
 console.log(JSON.stringify(o,null,1));try{await send('Browser.close')}catch(e){};c.kill();process.exit(0)})();

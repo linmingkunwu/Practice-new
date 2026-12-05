@@ -13,7 +13,7 @@ const DICT_MODES = [
 
 const DICT_DEFAULT = {
   mode: 'en', source: 'all', category: '四级词汇', count: 10, accent: 'us',
-  rate: 0.8, repeat: 1, autoNext: true, hint: false, shuffle: true, seconds: 120,
+  rate: 0.8, repeat: 1, autoNext: true, hint: false, shuffle: true, seconds: 120, includeCognitive: false,
   textbookId: '', tbPart: '', tbLessonIds: [], tbLessonFrom: '', tbLessonTo: '', tbOrder: 'random', tbMistakeWordIds: [], tbLevel: ''
 };
 
@@ -139,6 +139,7 @@ function renderDictSetup() {
               <div class="field"><label>结束 Lesson</label><select class="select" id="dict-tb-to"><option value="">最后一个 Lesson</option>${lessons.map(l => `<option value="${l.id}" ${o.tbLessonTo === l.id ? 'selected' : ''}>${esc(l.title)}</option>`).join('')}</select></div>
               <div class="field"><label>顺序</label><select class="select" id="dict-tb-order"><option value="original" ${o.tbOrder === 'original' ? 'selected' : ''}>原书顺序</option><option value="random" ${o.tbOrder !== 'original' ? 'selected' : ''}>随机抽取</option></select></div>
               <div class="field"><label>词汇等级</label><select class="select" id="dict-tb-level"><option value="">全部等级</option>${tb ? TB.levels(tb).map(lv => `<option value="${esc(lv)}" ${o.tbLevel === lv ? 'selected' : ''}>${esc(lv)}</option>`).join('') : ''}</select></div>
+              <div class="field"><label>认知词表</label><label class="check"><input type="checkbox" id="dict-tb-cognitive" ${o.includeCognitive ? 'checked' : ''}><span>包含 Part IV 认知词汇</span></label></div>
             </div>
             <div class="hint" style="margin-top:7px">${esc(tb.title)} · 已确认词条 ${(tb.stats?.confirmed || 0)} 个。随机模式不会改写原书顺序。</div>`;
           })() : `<div class="explain">还没有教材。请先到 <a href="#/textbooks">教材中心</a> 导入并校对词条。</div>`}
@@ -191,6 +192,7 @@ function mountDictSetup() {
   $('#dict-tb-to')?.addEventListener('change', e => upd({ tbLessonTo: e.target.value, tbLessonIds: [] }));
   $('#dict-tb-order')?.addEventListener('change', e => upd({ tbOrder: e.target.value }));
   $('#dict-tb-level')?.addEventListener('change', e => upd({ tbLevel: e.target.value }));
+  $('#dict-tb-cognitive')?.addEventListener('change', e => upd({ includeCognitive: e.target.checked }));
   [['#dict-count', 'count', Number], ['#dict-accent', 'accent', String], ['#dict-rate', 'rate', Number], ['#dict-repeat', 'repeat', Number], ['#dict-category', 'category', String], ['#dict-seconds', 'seconds', Number]].forEach(([sel, key, cast]) => {
     const el = $(sel); if (el) el.addEventListener('change', () => upd({ [key]: cast(el.value) }));
   });
@@ -227,7 +229,7 @@ async function buildDictItems(o) {
       if (a > b) [a, b] = [b, a];
       lessonIds = all.slice(a, b + 1).map(l => l.id);
     }
-    let entries = await TB.studyEntries(tbBook.id, { partId: o.tbPart, lessonIds, level: o.tbLevel, mode: o.tbOrder === 'random' ? 'random' : 'original' });
+    let entries = await TB.studyEntries(tbBook.id, { partId: o.tbPart, lessonIds, level: o.tbLevel, includeCognitive: !!o.includeCognitive, mode: o.tbOrder === 'random' ? 'random' : 'original' });
     if (Array.isArray(o.tbMistakeWordIds) && o.tbMistakeWordIds.length) {
       const allow = new Set(o.tbMistakeWordIds);
       entries = entries.filter(e => allow.has(e.masterWordId));
