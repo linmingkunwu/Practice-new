@@ -1,0 +1,223 @@
+{
+ "at": "2026-12-05T07:49:50.451Z",
+ "tag": "zj-mxa43x0c",
+ "changed": [
+  {
+   "p": 93,
+   "w": "decorate",
+   "before": {
+    "pos": "vt.",
+    "meaning": "【助记】decor(漂亮的)+ate(使)→装饰"
+   },
+   "after": {
+    "pos": "vt.",
+    "meaning": "装饰"
+   }
+  },
+  {
+   "p": 93,
+   "w": "magnify",
+   "before": {
+    "pos": "vt.",
+    "meaning": "【助记】magni(大的)+fy(使…)→放大"
+   },
+   "after": {
+    "pos": "vt.",
+    "meaning": "放大"
+   }
+  },
+  {
+   "p": 144,
+   "w": "fashion",
+   "before": {
+    "pos": "n.",
+    "meaning": "【助记】fashion show（时装秀）"
+   },
+   "after": {
+    "pos": "n.",
+    "meaning": "方式；流行款式"
+   }
+  },
+  {
+   "p": 144,
+   "w": "current",
+   "before": {
+    "pos": "a.",
+    "meaning": "【助记】curr(流)+ent→正流行的→潮流"
+   },
+   "after": {
+    "pos": "a. / n.",
+    "meaning": "当前的；流行的；潮流；电流；趋势"
+   }
+  },
+  {
+   "p": 144,
+   "w": "internal",
+   "before": {
+    "pos": "a.",
+    "meaning": "【助记】inter(among)+nal→内心的"
+   },
+   "after": {
+    "pos": "a.",
+    "meaning": "内部的；国内的；内心的"
+   }
+  },
+  {
+   "p": 144,
+   "w": "incredible",
+   "before": {
+    "pos": "a.",
+    "meaning": "【助记】in(not)+cred(相信)+ible(可…的)→难以置信的"
+   },
+   "after": {
+    "pos": "a.",
+    "meaning": "不可信的；难以置信的"
+   }
+  },
+  {
+   "p": 144,
+   "w": "incredibly",
+   "before": {
+    "pos": "ad.",
+    "meaning": "【助记】in(not)+cred(相信)+ible(可…的)→难以置信的"
+   },
+   "after": {
+    "pos": "ad.",
+    "meaning": "难以置信地；非常地"
+   }
+  },
+  {
+   "p": 144,
+   "w": "credible",
+   "before": {
+    "pos": "a.",
+    "meaning": "【助记】cred(相信)+ible(可…的)→可信的"
+   },
+   "after": {
+    "pos": "a.",
+    "meaning": "可信的，可靠的"
+   }
+  },
+  {
+   "p": 144,
+   "w": "fragile",
+   "before": {
+    "pos": "a.",
+    "meaning": "【助记】frag(破裂)+ile(易…的)→易碎的"
+   },
+   "after": {
+    "pos": "a.",
+    "meaning": "易碎的；虚弱的"
+   }
+  },
+  {
+   "p": 144,
+   "w": "subtle",
+   "before": {
+    "pos": "a.",
+    "meaning": "【助记】sub(beneath)+tle→暗藏于下面不易被察觉的→隐约的"
+   },
+   "after": {
+    "pos": "a.",
+    "meaning": "微妙的，难以捉摸的；狡猾的；隐约的"
+   }
+  },
+  {
+   "p": 145,
+   "w": "tentative",
+   "before": {
+    "pos": "a.",
+    "meaning": "【助记】tent(试验)+ative→试验的"
+   },
+   "after": {
+    "pos": "a.",
+    "meaning": "试探（性）的，试验的"
+   }
+  },
+  {
+   "p": 145,
+   "w": "alternate",
+   "before": {
+    "pos": "a. /v.",
+    "meaning": "【助记】alter(改变)+nate→交替的"
+   },
+   "after": {
+    "pos": "a. / v.",
+    "meaning": "交替的，轮流的；间隔的；（使）轮流"
+   }
+  },
+  {
+   "p": 145,
+   "w": "alternative",
+   "before": {
+    "pos": "a. /n.",
+    "meaning": "【助记】alter(改变)+nate→交替的"
+   },
+   "after": {
+    "pos": "a. / n.",
+    "meaning": "供选择的；非传统的；选择，替代方案"
+   }
+  },
+  {
+   "p": 218,
+   "w": "select",
+   "before": {
+    "pos": "vt. / a.",
+    "meaning": "【助记】se(apart)+lect(选择)→选择 ①精选的 ②优等的"
+   },
+   "after": {
+    "pos": "vt. / a.",
+    "meaning": "挑选；精选的；优等的"
+   }
+  },
+  {
+   "p": 218,
+   "w": "uneasy",
+   "before": {
+    "pos": "a.",
+    "meaning": "【助记】un(not)+easy(安心的)→心神不安的 ①心神不安的，担心的"
+   },
+   "after": {
+    "pos": "a.",
+    "meaning": "心神不安的，担心的"
+   }
+  },
+  {
+   "p": 218,
+   "w": "tolerate",
+   "before": {
+    "pos": "vt.",
+    "meaning": "【助记】toler(忍受)+ate→容忍 ①容许 ②容忍"
+   },
+   "after": {
+    "pos": "vt.",
+    "meaning": "容许；容忍"
+   }
+  },
+  {
+   "p": 294,
+   "w": "project",
+   "before": {
+    "pos": "n. / vt.",
+    "meaning": "【助记】pro(向前)+ject(扔)→向前扔出→投射\nn. ①方案，计划 执行/提出方案\n②课题，项目 那个研究课题只取得部分成功。\n③工程 希望工程\nvi. 伸出，凸出 从墙壁凸出的钉子可能会划破你的衣服。"
+   },
+   "after": {
+    "pos": "n. / vi. / vt.",
+    "meaning": "方案，计划；课题，项目；工程；伸出；投射；规划"
+   }
+  },
+  {
+   "p": 353,
+   "w": "input",
+   "before": {
+    "pos": "n.",
+    "meaning": "【助记】in+put(放)→把信息或数据放进去→输入①投入【反 output】②输入(信息、程序等)"
+   },
+   "after": {
+    "pos": "n. / vt.",
+    "meaning": "投入；输入；把…输入计算机"
+   }
+  }
+ ],
+ "skipped": []
+}
