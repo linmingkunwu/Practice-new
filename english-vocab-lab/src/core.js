@@ -471,13 +471,38 @@ const Speech = {
     const target = lang === 'uk' ? 'en-GB' : 'en-US';
     const override = lang === 'uk' ? SETTINGS.voiceUK : SETTINGS.voiceUS;
     let v = override ? this.voices.find(x => x.voiceURI === override || x.name === override) : null;
+    if (!v) {
+      /* 优先本地语音：Google 在线语音在部分网络下根本连不上，表现为“点了没声” */
+      v = this.voices.find(x => (x.lang || '').replace('_', '-') === target && x.localService);
+      if (!v) v = this.voices.find(x => (x.lang || '').toLowerCase().startsWith('en') && x.localService);
+    }
     if (!v) v = this.voices.find(x => (x.lang || '').replace('_', '-') === target);
     if (!v) v = this.voices.find(x => (x.lang || '').toLowerCase().startsWith('en'));
     return v || null;
   },
+  /* 在线发音回退：有道词典音频，国内可直连；仅在没有本地英语语音或本地合成失败时使用 */
+  playOnline(text, lang) {
+    try {
+      if (this._audio) { try { this._audio.pause(); } catch (e) { } this._audio = null; }
+      const type = lang === 'uk' ? 1 : 2;
+      const url = 'https://dict.youdao.com/dictvoice?audio=' + encodeURIComponent(String(text)) + '&type=' + type;
+      const a = new Audio(url);
+      a.preload = 'auto'; a.volume = 1;
+      this._audio = a; this.speaking = true; this.current = String(text);
+      return new Promise(resolve => {
+        let settled = false;
+        const finish = ok => { if (settled) return; settled = true; this.speaking = false; this.current = null; resolve(ok); };
+        a.onended = () => finish(true);
+        a.onerror = () => finish(false);
+        a.play().then(() => { }).catch(() => finish(false));
+        setTimeout(() => { if (!settled && a.readyState === 0) finish(false); }, 8000);
+      });
+    } catch (e) { return Promise.resolve(false); }
+  },
   stop() {
     this._token++;
     try { window.speechSynthesis.cancel(); } catch (e) { }
+    if (this._audio) { try { this._audio.pause(); } catch (e) { } this._audio = null; }
     this.speaking = false;
     this.current = null;
     $$('.speak-btn.playing').forEach(b => b.classList.remove('playing'));
@@ -488,7 +513,13 @@ const Speech = {
     const lang = opts.lang || SETTINGS.accent || 'us';
     const rate = clamp(opts.rate || SETTINGS.rate || 0.9, 0.4, 1.6);
     const voice = this.pick(lang);
-    if (!voice) { toast('未找到英语语音包，请在系统设置中安装英语语音。', 'bad'); return false; }
+    /* 只有联网的 Google 语音时直接走在线音频：在国内网络下它必然失败，
+       而且 speechSynthesis 不会给出明显错误，用户只看到“点了没声”。 */
+    if (!voice || !voice.localService) {
+      const ok = await this.playOnline(text, lang);
+      if (!ok) toast('没有可用的本地英语语音，在线发音也未连上。请安装英语语音包或检查网络。', 'bad', 6000);
+      return ok;
+    }
     const token = ++this._token;
     try { window.speechSynthesis.cancel(); } catch (e) { }
     // Chrome 在 cancel 后立即 speak 偶发不发声，让出一次事件循环
@@ -502,14 +533,19 @@ const Speech = {
       u.pitch = 1;
       u.volume = 1;
       let settled = false;
-      const done = () => {
+      const done = (ok = true) => {
         if (settled) return;
         settled = true;
         if (this._token === token) { this.speaking = false; this.current = null; }
-        resolve(true);
+        resolve(ok);
       };
-      u.onend = done;
-      u.onerror = (e) => { if (e && e.error && !['interrupted', 'canceled'].includes(e.error)) console.warn('speech error', e.error); done(); };
+      u.onend = () => done(true);
+      u.onerror = (e) => {
+        const fatal = e && e.error && !['interrupted', 'canceled'].includes(e.error);
+        if (fatal) console.warn('speech error', e.error);
+        /* 本地语音失败时再退到在线音频，避免整页“点了没声” */
+        this.playOnline(text, lang).then(ok => done(ok));
+      };
       this.speaking = true;
       this.current = text;
       try { window.speechSynthesis.speak(u); } catch (e) { done(); }
