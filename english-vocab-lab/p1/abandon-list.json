@@ -1,0 +1,123 @@
+[
+ {
+  "id": "book-mwtdff39-e3b5:e:9:5:l1s",
+  "p": 9,
+  "order": 29,
+  "lesson": "Lesson 1",
+  "pos": "vt.",
+  "m": "①抛弃；②放弃",
+  "master": "word-mwxksmhm-fntzx",
+  "provenance": "gemini",
+  "rs": "verified"
+ },
+ {
+  "id": "book-mwtdff39-e3b5:e:101:0:vhy",
+  "p": 101,
+  "order": 649,
+  "lesson": "Lesson 7",
+  "pos": "vt.",
+  "m": "放弃；抛弃",
+  "master": "word-mwxksmhm-fntzx",
+  "provenance": "siliconflow",
+  "rs": "verified"
+ },
+ {
+  "id": "book-mwtdff39-e3b5:e:110:0:6ab",
+  "p": 110,
+  "order": 689,
+  "lesson": "Lesson 8",
+  "pos": "vt.",
+  "m": "放弃；抛弃",
+  "master": "word-mwxksmhm-fntzx",
+  "provenance": "siliconflow",
+  "rs": "verified"
+ },
+ {
+  "id": "book-mwtdff39-e3b5:e:129:0:fr8",
+  "p": 129,
+  "order": 814,
+  "lesson": "Lesson 9",
+  "pos": "vt.",
+  "m": "放弃；抛弃",
+  "master": "word-mwxksmhm-fntzx",
+  "provenance": "siliconflow",
+  "rs": "verified"
+ },
+ {
+  "id": "book-mwtdff39-e3b5:e:175:0:427",
+  "p": 175,
+  "order": 1117,
+  "lesson": "Lesson 12",
+  "pos": "vt.",
+  "m": "放弃；抛弃",
+  "master": "word-mwxksmhm-fntzx",
+  "provenance": "siliconflow",
+  "rs": "verified"
+ },
+ {
+  "id": "book-mwtdff39-e3b5:e:251:0:hvi",
+  "p": 251,
+  "order": 1614,
+  "lesson": "Lesson 17",
+  "pos": "vt.",
+  "m": "放弃；抛弃",
+  "master": "word-mwxksmhm-fntzx",
+  "provenance": "siliconflow",
+  "rs": "verified"
+ },
+ {
+  "id": "book-mwtdff39-e3b5:e:266:0:8g4",
+  "p": 266,
+  "order": 1719,
+  "lesson": "Lesson 18",
+  "pos": "vt.",
+  "m": "放弃；抛弃",
+  "master": "word-mwxksmhm-fntzx",
+  "provenance": "siliconflow",
+  "rs": "verified"
+ },
+ {
+  "id": "book-mwtdff39-e3b5:e:299:0:gzx",
+  "p": 299,
+  "order": 1948,
+  "lesson": "Lesson 21",
+  "pos": "vt.",
+  "m": "放弃；抛弃",
+  "master": "word-mwxksmhm-fntzx",
+  "provenance": "siliconflow",
+  "rs": "verified"
+ },
+ {
+  "id": "book-mwtdff39-e3b5:e:301:0:aan",
+  "p": 301,
+  "order": 1965,
+  "lesson": "Lesson 21",
+  "pos": "vt.",
+  "m": "放弃；抛弃",
+  "master": "word-mwxksmhm-fntzx",
+  "provenance": "siliconflow",
+  "rs": "verified"
+ },
+ {
+  "id": "book-mwtdff39-e3b5:e:327:0:c5e",
+  "p": 327,
+  "order": 2149,
+  "lesson": "Lesson 23",
+  "pos": "vt.",
+  "m": "放弃；抛弃",
+  "master": "word-mwxksmhm-fntzx",
+  "provenance": "siliconflow",
+  "rs": "verified"
+ },
+ {
+  "id": "book-mwtdff39-e3b5:e:359:1:85n",
+  "p": 359,
+  "order": 2386,
+  "lesson": "Lesson 25",
+  "pos": "vt.",
+  "m": "放弃；抛弃",
+  "master": "word-mwxksmhm-fntzx",
+  "provenance": "siliconflow",
+  "rs": "verified"
+ }
+]

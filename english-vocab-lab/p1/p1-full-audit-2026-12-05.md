@@ -363,3 +363,11 @@ P1 文档里的“五层分离、字段级来源、问题生命周期”目前**
 | 词条级人工核对（reviewStatus） | 4,415 条仍是 `bulk_import`，没有逐条人工核对 |
 
 数据快照：`p1/p1-meaning-clean-2026-12-05.json`、`p1/p1-delete-abandon-2026-12-05.json`；对照清单 `p1/p1-meaning-clean-2026-12-05.csv`、`p1/p1-empty-field-fix-2026-12-05.csv`。
+
+### 10.9 逐条核对（自动核对，2026-12-05）
+
+- 4,414 条 `bulk_import` 词条全部通过 `assisted-review/1.0` 规则核对，写 `reviewStatus='auto_checked'` + `checkedBy='assisted_review'`；**`userVerified`/`confirmedBy` 未动，不冒充人工**。
+- 核对前修复 47 条确定性缺陷：音标 OCR 数字 11、音标混词性 33、释义英文残留 3。
+- 11 条对照原页抽样：7 条完全一致，4 条（initiative/obscure/miniature/slim）义项或词性截断，已按原页补正；证明「结构核对」不能替代人眼。
+- 409/430 页文字层不可信，义项完整性只能按页看原图；`auto_checked` 明写不含义项齐全。
+- 报告 `p1/p1-assisted-review-2026-12-05.md`；批次 `ar-mxaf0lrb-my1`，可用 `p1AssistedReviewUndo` 整批回滚。
