@@ -20,11 +20,15 @@
 | `hoi4-lfb-zh/` | HOI4 TNO: 2WRW Continued + Light From Lake Baikal 简体中文补丁 |
 | `rimworld/` | RimWorld 诊断、备份、模组与维护工具；本地大型目录 |
 | `bilibili-transcripts/` | B 站视频文字稿、Word/PPT 成品与分析报告；本地大型目录 |
-| `zhongdi-class-talk/` | 课堂展示 Word/PPT 成品与生成脚本 |
+| `zhongdi-class-talk/` | 课堂展示 Word/PPT 成品与生成脚本（**仅本地**，已 gitignore） |
 | `english-vocab-lab/` | 英语词汇学习、教材导入、OCR 与数据校订工具 |
 | `jmeter-lab/` | JMeter 性能测试计划、实测数据、截图与实验报告 |
-| `mayuan-survivorship/` | 幸存者偏差课堂分享大纲与生成脚本 |
+| `mayuan-survivorship/` | 幸存者偏差课堂分享大纲与生成脚本（**仅本地**，已 gitignore） |
 | `stats-hw-review/` | 统计作业复核脚本、图片提取与验证输出 |
+
+> 标注「仅本地」的目录只存在于本机工作区，不随仓库发布；其余目录均已入库。
+> 另有 `_gcc16/`、`_pwsh-msi/`、`node_modules/`、`english-vocab-lab/audit/review/`（约 768 MB 裁切图）
+> 等内容同样被 `.gitignore` 排除，详见该文件。
 
 ## 根目录辅助目录
 
