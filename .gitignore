@@ -477,3 +477,19 @@ english-vocab-lab/audit/audit-raw.json
 jmeter-lab/apache-jmeter-5.6.3/
 jmeter-lab/logs/
 jmeter-lab/results/
+
+# ===== 整理隔离区与项目中间产物：仅本机保留，不入库 =====
+_organize_review/
+english-vocab-lab/p1/_archive/
+english-vocab-lab/p1/tmp/
+
+# ===== 2026-12-13 仓库整理 =====
+# 审查用裁切页面图（1185 张 JPG，约 768 MB，本机重导即可，绝不入库）
+english-vocab-lab/audit/review/
+
+# 一次性诊断脚本（用完即弃，保留在本机排查用）
+wsl-config/_diag-*.ps1
+
+# 课堂材料：含个人课程作业与政治主题内容，仅本地保留
+zhongdi-class-talk/
+mayuan-survivorship/
