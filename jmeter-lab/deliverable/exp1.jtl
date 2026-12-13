@@ -1,0 +1,11 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1795754941669,279,搜索接口,200,OK,线程组 1-1,text,true,,506,128,1,1,http://127.0.0.1:8088/s?wd=JMeter,276,0,21
+1795754941949,252,搜索接口,200,OK,线程组 1-1,text,true,,506,128,1,1,http://127.0.0.1:8088/s?wd=JMeter,252,0,0
+1795754942202,251,搜索接口,200,OK,线程组 1-1,text,true,,506,128,1,1,http://127.0.0.1:8088/s?wd=JMeter,251,0,0
+1795754942454,252,搜索接口,200,OK,线程组 1-1,text,true,,507,128,1,1,http://127.0.0.1:8088/s?wd=JMeter,252,0,0
+1795754942706,252,搜索接口,200,OK,线程组 1-1,text,true,,507,128,1,1,http://127.0.0.1:8088/s?wd=JMeter,252,0,0
+1795754942958,252,搜索接口,200,OK,线程组 1-1,text,true,,507,128,1,1,http://127.0.0.1:8088/s?wd=JMeter,252,0,0
+1795754943211,252,搜索接口,200,OK,线程组 1-1,text,true,,507,128,1,1,http://127.0.0.1:8088/s?wd=JMeter,252,0,0
+1795754943463,252,搜索接口,200,OK,线程组 1-1,text,true,,507,128,1,1,http://127.0.0.1:8088/s?wd=JMeter,252,0,0
+1795754943715,252,搜索接口,200,OK,线程组 1-1,text,true,,507,128,1,1,http://127.0.0.1:8088/s?wd=JMeter,252,0,0
+1795754943968,251,搜索接口,200,OK,线程组 1-1,text,true,,507,128,1,1,http://127.0.0.1:8088/s?wd=JMeter,251,0,0

@@ -1,0 +1,775 @@
+﻿word,pos,prep,phrase,example,risk,valid,confidence,reason,fixed_prep
+resistant,a.,to,resistant to,I prefer the plants that are resistant to bad climate.,,true,0.95,固定搭配,
+restrain,vt.,from,restrain from,①The police had difficulty in restraining the crowd from rushing on to the pitch.,,true,0.98,固定搭配,
+refrain,vi.,from,refrain from,They appealed to the protesters to refrain from violence.,,true,0.98,固定搭配,
+confine,vt./n.,to,confine to,Please confine your remarks to the subject under discussion.,,true,0.95,固定搭配,
+restrict,vt.,to,restrict to,Speed is restricted to 30 mph in towns.,,true,0.95,固定搭配,
+expansion,n.,of,expansion of,We had made huge profits due to the expansion of business.,,true,0.9,名词+of结构,
+stretch,v./n.,to,stretch to,I stretched to relax after working a full day.,to+动词，可能是不定式,false,0.9,to是不定式,
+expose,vt.,to,expose to,Keep indoors and don't expose your skin to the sun.,,true,0.98,固定搭配,
+uncover,vt.,to,uncover to,①Customs officials uncovered a plot to smuggle weapons into the country.,to+动词，可能是不定式,false,0.85,uncover不接to,of
+resign,v.,of,resign of,I resigned because of,of 属于前一词组,false,0.95,resign不接of,from
+surrender,vi./n.,to,surrender to,They surrendered to the enemy.,,true,0.98,固定搭配,
+expel,vt.,for,expel for,The pupil was expelled for stealing.,,false,0.95,expel接for,for
+objection,n.,to,objection to,① have (no) objection to (doing) sth. (,,true,0.98,固定搭配,
+objective,n. / a.,of,objective of,n. The main objective of this policy is to reduce unemployment.,,true,0.95,固定搭配,
+subjective,a.,of,subjective of,This is a very subjective judgement of her abilities.,,true,0.95,固定搭配,
+renew,vt.,with,renew with,① The annual dinner is a chance to renew acquaintance with old friends.,,true,0.95,固定搭配,
+restore,vt.,to,restore to,①I feel quite restored (to health) after my holiday.,,true,0.98,固定搭配,
+recovery,n.,from,recovery from,①She made a quick recovery from her illness.,,true,0.98,固定搭配,
+continuous,a.,of,continuous of,The brain needs a continuous supply of blood.,,true,0.95,名词+of结构,
+suspense,n.,to,suspense to,Suspense adds interest to a story.,,false,0.9,to是动词补语,to
+cease,"v., n.",for,cease for,v. The factory ceased production for lack of capital.,,true,0.95,cease for lack of 是固定搭配,
+owing,a.,to,owing to,There's still over $100 owing to the bank.,,true,0.9,owing to 是固定搭配,
+overall,a. / n. / ad.,of,overall of,My overall impression of Shanghai was favorable.,,false,0.9,overall impression 无介词,
+delegate,n. / vt.,to,delegate to,a delegate to a conference,,true,0.95,delegate to 是固定搭配,
+nominate,vt.,for,nominate for,The film was nominated for several Oscars.,,true,0.98,nominate for 是固定搭配,
+sue,vi. / vt.,for,sue for,The rebels were forced to sue for peace.,,true,0.95,sue for peace 是固定搭配,
+custody,n.,of,custody of,"When her parents died, she was placed in the custody of her aunt.",,true,0.98,custody of 是固定搭配,
+arrest,vt. / n.,for,arrest for,He was arrested for shooting on campus.,,true,0.98,arrest for 是固定搭配,
+reject,vt. / n.,for,reject for,Some people who have strong self-respect often reject others' offers for help.,,false,0.85,reject for help 不成立,against
+forbid,vt.,to,forbid to,The dormitory supervisor forbade the boarders to play loud music.,to+动词，可能是不定式,true,0.98,forbid to 是固定搭配,
+ratio,n.,of,ratio of,The ratio of hydrogen to oxygen in water is 2 to 1.,,true,0.95,ratio of 是固定搭配,
+associate,v. / n. / a.,with,associate with,Whisky is usually associated with Scotland.,,true,0.98,associate with 是固定搭配,
+distinct,a.,from,distinct from,Mozart's style is quite distinct from Haydn's.,,true,0.98,distinct from 是固定搭配,
+division,n.,of,division of,Division of labour is important in industry today.,,true,0.98,division of 是固定搭配,
+interview,n. / vt.,to,interview to,The ambassador refused to give any interviews to journalists or TV men.,,true,0.95,interview to 是固定搭配,
+considerable,a.,to,considerable to,I have given considerable thought to the matter.,,true,0.98,considerable thought to 是固定搭配,
+considerate,a.,of,considerate of,It is considerate of you to send me a postcard.,,true,0.98,considerate of 是固定搭配,
+aware,a.,of,aware of,Most people are aware of the risk when they invest in stocks and shares.,,true,0.98,aware of 是固定搭配,
+resent,vt.,to,resent to,Jenna resented having to ask her parents’ permission in everything she did.,,false,0.85,resent to 无此搭配,against
+edition,n.,of,edition of,A paperback edition of a book is much cheaper than a deluxe edition.,,true,0.98,edition of 是固定搭配,
+apply,vi. vt.,for,apply for,I want to apply for the job.,,true,0.95,apply for 固定搭配,
+applicable,a.,to,applicable to,① This part of the form is not applicable to foreign students.,,true,0.98,applicable to 固定搭配,
+bid,n. / v.,to,bid to,n. ①a desperate bid to free herself from a loveless marriage,,true,0.9,bid to 固定搭配,
+abundant,a.,of,abundant of,①We have abundant proof of his innocence.,,true,0.95,abundant of 固定搭配,
+conducive,a.,to,conducive to,Fresh air is conducive to health.,,true,0.98,conducive to 固定搭配,
+criterion,n.,of,criterion of,It is unacceptable to say popularity is the only criterion of a good novel.,,true,0.95,criterion of 固定搭配,
+benefit,n.,of,benefit of,Equality and mutual benefit is one of China's five principles of peaceful coexistence in foreign policy.,,true,0.9,benefit of 固定搭配,
+beneficial,a.,to,beneficial to,A balanced diet and a moderate amount of sports are beneficial to health.,,true,0.98,beneficial to 固定搭配,
+feasible,a.,to,feasible to,It is feasible to apply the computer to language teaching.,,true,0.9,feasible to 固定搭配,
+emphatic,a.,about,emphatic about,Wilde was emphatic about the importance of being punctual.,,true,0.95,emphatic about 固定搭配,
+effective,a.,to,effective to,We hope the government will take effective measures to reduce pollution.,,false,0.9,effective to 非固定搭配,to
+aftermath,n.,of,aftermath of,How does a country cope with the aftermath of war?,,true,0.98,aftermath of 固定搭配,
+outcome,n.,of,outcome of,Chance usually governs the outcome of the game.,,true,0.98,outcome of 固定搭配,
+bruise,n.,of,bruise of,The pear had bruises of dark spots.,,true,0.9,bruise of 固定搭配,
+presence,n.,of,presence of,The concert will be performed in the presence of the Queen.,,true,0.98,presence of 固定搭配,
+parliament,n.,to,parliament to,The Parliament decided to impeach the President.,,false,0.9,parliament to 非固定搭配,to
+sacred,a.,to,sacred to,Cows are sacred to Hindus.,,true,0.98,sacred to 固定搭配,
+bless,vt.,with,bless with,Fortunately we're both blessed with good health.,,true,0.95,bless with 固定搭配,
+institute,"n., vt.",of,institute of,Massachusetts Institute of Technology in the US is one of the top universities in the world.,,true,0.98,institute of 固定搭配,
+institution,n.,to,institution to,I haven't decided which educational institutions to apply for.,,false,0.9,institution to 非固定搭配,to
+vary,vi.,from,vary from,Opinions on what success is vary from person to person.,,true,0.95,介词由动词决定,
+relevant,adj.,to,relevant to,It's said that a person's fate is relevant to his character.,,true,0.98,形容词固定搭配,
+relevance,n.,of,relevance of,The relevance of the article to the topic was questioned.,,true,0.97,名词固定搭配,
+simultaneous,adj.,of,simultaneous of,There will be a simultaneous broadcast of the game on TV and radio.,,true,0.96,形容词固定搭配,
+spontaneous,adj.,of,spontaneous of,He made a spontaneous offer of help.,,true,0.96,形容词固定搭配,
+synthesis,n.,of,synthesis of,Their beliefs are a synthesis of Eastern and Western religions.,,true,0.98,名词固定搭配,
+reproach,vt.,for,reproach for,She reproached me for my lack of foresight.,,true,0.99,动词固定搭配,
+devise,vt.,for,devise for,She devised a method for quicker,,true,0.95,动词固定搭配,
+device,n.,to,device to,I have fitted a device to my bike which improves the speed.,,true,0.94,名词固定搭配,
+accordance,n.,with,accordance with,The skill of commercial negotiations is not always in accordance with textbooks.,,true,0.98,名词固定搭配,
+sense,n.,of,sense of,He has a good sense of smell.,,true,0.97,名词固定搭配,
+sensible,a.,of,sensible of,It is sensible of her to stay at home in such a raining evening.,,false,0.92,介词属其他词,to
+infect,vt.,with,infect with,"In India, more than 5.7 million people are infected with AIDS.",,true,0.99,动词固定搭配,
+absolute,adj.,for,absolute for,There is no absolute standard for beauty.,,true,0.96,形容词固定搭配,
+roughly,adv.,to,roughly to,Alan dropped the cat roughly to the floor.,,false,0.93,介词属状语,on
+accidental,adj.,to,accidental to,Their accidental meeting led to a renewal of their acquaintance.,,false,0.91,介词属其他词,with
+omit,vt.,from,omit from,omit an item from a list,,true,0.98,动词固定搭配,
+theft,n.,of,theft of,I reported the theft of my wallet to the police.,,true,0.97,名词固定搭配,
+decisive,a.,of,decisive of,Waterloo was the decisive battle of the whole war.,,true,0.98,名词固定搭配,
+determination,n.,of,determination of,Determination is one of the factors in a person's success.,,true,0.97,名词固定搭配,
+convince,vt.,of,convince of,He finally convinced us of his innocence.,,true,0.95,介词由动词决定,
+aid,n.,for,aid for,The family has lived on government aid for two years.,,false,0.9,介词属于名词,from
+protection,n.,for,protection for,Our medical insurance offers protection for the whole family in the event of illness.,,false,0.9,介词属于名词,against
+shelter,n.,from,shelter from,Don't take shelter from the rain under a tree when there is thunder and lightning.,,true,0.98,介词由动词决定,
+reside,v.,for,reside for,He has resided abroad for many years.,,false,0.9,介词属于动词,in
+route,n.,from,route from,This is the shortest route from Boston to New York.,,false,0.9,介词属于名词,between
+coarse,a.,from,coarse from,His skin was coarse from years of working outdoors.,,false,0.9,介词属于动词,due
+sum,n.,of,sum of,The sum of 3 and 4 is 7. 3,,true,0.95,名词+of表示构成,
+discontent,n.,from,discontent from,There were murmurs of discontent from the workforce.,,false,0.9,介词属于名词,among
+disorder,n.,to,disorder to,The room is in disorder. It's time to tidy it up.,,false,0.9,介词属于名词,in
+basis,n.,of,basis of,A good scenario is the basis of a successful movie.,,true,0.95,名词+of表示构成,
+basics,n.,of,basics of,I learned the basics of first aid on a weekend course.,,true,0.95,名词+of表示构成,
+principal,n.,of,principal of,the principal of a college,,false,0.9,介词属于名词,as
+principle,n.,of,principle of,the principle of equal opportunity for everyone.,,false,0.9,介词属于名词,of
+primary,a.,of,primary of,Laziness is the primary cause of our failure.,,false,0.9,介词属于动词,as
+initiative,n.,to,initiative to,He did not have the initiative to start his own business.,to+动词，可能是不定式,false,0.9,介词属于名词,to
+necessarily,ad.,to,necessarily to,You don't necessarily have to go.,to+动词，可能是不定式,false,0.9,to是不定式,to
+necessity,n.,of,necessity of,Food and water are the necessities of life.,,true,0.95,名词+of表示构成,
+confront,vt.,with,confront with,The new company was confronted with many difficulties.,,true,0.98,介词由动词决定,
+compete,vi.,with,compete with,Several companies are competing with each other for the contract.,,true,0.98,介词由动词决定,
+skim,vt.,from,skim from,After simmering the meat and vegetables skim the fat from the surface.,,true,0.95,skim from 表示从...中撇去,
+glimpse,n.,of,glimpse of,I caught only a glimpse of the president’s car.,,true,0.98,glimpse of 表示瞥见,
+glow,n.,of,glow of,The glow of the setting sun is splendid; it is a pity that the dusk is fast approaching.,,true,0.95,glow of 表示...的光辉,
+detail,n.,of,detail of,Give me all the details of the accident.,,true,0.98,detail of 表示...的细节,
+react,vi.,to,react to,to act in response to reaction Local residents have reacted angrily to the news.,,true,0.95,react to 表示对...作出反应,
+reaction,n.,to,reaction to,What's your reaction to the rumors about you?,,true,0.98,reaction to 表示对...的反应,
+impress,vt.,of,impress of,to produce a vivid impression or image of,,false,0.9,impress of 不是固定搭配,on
+extensive,a.,of,extensive of,The river irrigates extensive areas of the countryside.,,false,0.9,extensive of 不是固定搭配,in
+exclusion,n.,from,exclusion from,His exclusion from the club hurt him very much.,,true,0.98,exclusion from 表示被排除于,
+inclusiv,a.,of,inclusiv of,"The Chinese Football Team consists of 30 people, inclusive of the doctors and the interpreter.",,true,0.95,inclusive of 表示包括,
+amount,n.,of,amount of,①Try to reduce the amount of fat in your diet.,,true,0.98,amount of 表示...的数量,
+excess,n.,of,excess of,An excess of fat in one's diet can lead to heart disease.,,true,0.98,excess of 表示...的过剩,
+utility,n.,for,utility for,This computer is of low utility for the home user.,,true,0.95,utility for 表示对...的用途,
+dedicate,vt.,to,dedicate to,This book is dedicated to my parents.,,true,0.98,dedicate to 表示献给,
+toast,n.,for,toast for,We had toast for breakfast.,,false,0.9,toast for 不是固定搭配,for
+memorial,a.,to,memorial to,This statue is a memorial to a great statesman.,,true,0.98,memorial to 表示纪念,
+organ,n.,of,organ of,The US FBI (Federal Bureau of Investigation) is an organ of the Justice Department.,,true,0.95,organ of 表示...的机构,
+debate,n.,with,debate with,have a debate (with sb.) (,,true,0.95,debate with 表示与...辩论,
+client,n.,of,client of,He has been a client of our bank for many years.,,true,0.98,client of 表示...的客户,
+tenant,n.,of,tenant of,Tenants of apartments often try to find partners to share it to pay less rent.,,true,0.98,tenant of 表示...的租户,
+proprietor,n.,of,proprietor of,He is now sole proprietor of the business.,,true,0.95,名词+of表所属,of
+scrap,n.,of,scrap of,Put the scraps of paper in the wastebasket.,,true,0.98,名词+of表构成,of
+slice,n.,of,slice of,a slice of bread,,true,0.98,名词+of表构成,of
+sacrifice,n.,of,sacrifice of,①Success in your job is not worth the sacrifice of your health.,,true,0.95,名词+of表所属,of
+adapt,vt.,to,adapt to,①She adapted herself quickly to the new climate.,,true,0.98,动词+to表适应,to
+adjust,vt.,to,adjust to,Astronauts in flight must adjust themselves to weightlessness.,,true,0.98,动词+to表适应,to
+regulation,n.,to,regulation to,It is against traffic regulations to overtake other vehicles without signaling.,,false,0.95,介词属名词,
+equip,vt.,with,equip with,Buses equipped with air-conditioners charge you more.,,true,0.98,动词+with表装备,with
+conform,vi.,to,conform to,Most people willingly conform to the customs of society.,,true,0.98,动词+to表符合,to
+cater,vi.,to,cater to,TV programs must cater to/for many different tastes.,,true,0.95,动词+to表迎合,to
+pose,vt.,to,pose to,pose a threat to,,true,0.98,动词+to表构成威胁,to
+gesture,n.,to,gesture to,He made a rude gesture to the driver.,,false,0.95,介词属名词,
+tag,n.,with,tag with,All his suitcases were tagged with his name and address.,,true,0.98,动词+with表标记,with
+readily,ad.,to,readily to,He readily agreed to help us.,to+动词，可能是不定式,false,0.95,to是不定式,
+prompt,vt.,to,prompt to,The poor boy confessed that it was hunger that prompted him to steal the bread.,,true,0.98,动词+to表促使,to
+instant,a.,of,instant of,The flood victims were in instant need of help.,,true,0.95,形容词+of表程度,of
+advanced,a.,to,advanced to,It takes time for advanced ideas to get generally accepted. He died at an advanced age.,to+动词，可能是不定式,false,0.95,to是不定式,
+urge,vt.,to,urge to,He is continually urging reform. Some people urge that boxing be banned. Brown urged her to reconsider her decision.,,true,0.98,动词+to表敦促,to
+leak,v.,of,leak of,My car seems to be leaking oil. The water pipes leak. Details of his business dealings were leaked to the press.,,false,0.95,介词属名词,
+leak,v.,to,leak to,My car seems to be leaking oil. The water pipes leak. Details of his business dealings were leaked to the press.,,false,0.95,介词属名词,
+trickle,vi.,into,trickle into,The tears trickled down her cheeks. The audience trickled into the theater in twos.,,true,0.95,vi.动词固定搭配,into
+drip,v.,with,drip with,He was dripping with sweat.,,true,0.98,drip with sweat固定搭配,with
+fluctuate,vi.,with,fluctuate with,The prices of vegetables and fruits fluctuate with the seasons.,,true,0.97,fluctuate with季节变化,with
+component,n.,of,component of,Vitamin C is the major component of many fruits and vegetables.,,true,0.99,component of固定结构,of
+inner,a.,of,inner of,The label is on the inner side of the box.,,false,0.95,介词属side,on
+mock,vt.,for,mock for,She was openly mocked for her skinny body. He made us laugh by mocking the way the teacher spoke.,,true,0.96,mock for原因,for
+minority,n.,to,minority to,The minority is subordinate to the majority. There have been laws to protect the rights of ethnic minorities.,,false,0.94,介词属majority,to
+sack,n.,of,sack of,a sack of flour,,true,0.99,sack of固定搭配,of
+portion,n.,of,portion of,A large portion of the company's profit goes straight back into new projects.,,true,0.99,portion of固定结构,of
+ancestor,n.,to,ancestor to,His ancestors came to America on the Mayflower.,,false,0.93,介词属ancestors,from
+violate,vt.,of,violate of,The construction company violated the terms of the contract.,,true,0.98,violate of条款,of
+bitterly,ad.,of,bitterly of,Seldom has an election victory tasted so bitterly of defeat.,,false,0.92,副词无介词搭配,of
+entertain,v.,to,entertain to,Mary entertained us to dinner last night.,,true,0.97,entertain to宴请,to
+leisure,n.,for,leisure for,I have no leisure for playing cards.,,true,0.96,leisure for活动,for
+proclaim,vt.,of,proclaim of,The government proclaimed a state of emergency.,,false,0.94,proclaim state无of,a
+declaration,n.,of,declaration of,He was in favor of a declaration of war.,,true,0.98,declaration of战争,of
+acknowledge,vt.,for,acknowledge for,a broadcast message acknowledging their responsibility for the bombing,,true,0.97,acknowledge for责任,for
+account,n.,of,account of,Don't always believe newspaper accounts of events.,,true,0.99,account of事件,of
+provision,n.,of,provision of,The government is responsible for the provision of education for all the children.,,true,0.98,provision of教育,of
+preparation,n.,for,preparation for,Preparation for a wedding can exhaust a couple.,,true,0.99,preparation for婚礼,for
+requirement,n.,for,requirement for,A requirement for this job is that the applicants should have experience in a related field.,,true,0.95,requirement for 固定搭配,
+particularly,ad.,to,particularly to,Everyone has a moment in history which belongs particularly to him.,,false,0.9,to 属于 belong 结构,belong
+specific,n.,to,specific to,My research deals with customs specific to West Africa.,,false,0.85,to 属于 specific to,to
+species,n.,of,species of,The Origin of Species was one of the most important books published during the 19th century. 《,,true,0.98,species of 固定搭配,
+weary,a.,of,weary of,The people are growing weary of the war.,,true,0.97,weary of 固定搭配,
+stress,n.,of,stress of,She failed to withstand the stresses and strains of public life.,,false,0.9,of 属于 stresses and strains,from
+temper,vt.,with,temper with,"Eventually, Williams taught himself to temper anger with humor.",,true,0.96,temper with 固定搭配,
+crisis,n.,of,crisis of,Cars lined up for gas during the energy crisis of 1972.,,true,0.98,crisis of 固定搭配,
+introduction,n.,to,introduction to,He was shaking her hand before I could finish the introduction. The book is a useful introduction to British geology.,,true,0.95,introduction to 固定搭配,
+dominate,v.,for,dominate for,The team has dominated international football for years. The cathedral dominates the city.,,false,0.9,for 属于 dominate 结构,in
+welfare,n.,of,welfare of,social welfare. Most of the families in this neighborhood are on welfare.,,true,0.97,welfare of 固定搭配,
+consist,vi.,of,consist of,The American Congress consists of the House of Representatives and Senate. Happiness does not consist in how many possessions you own.,,true,0.99,consist of 固定搭配,
+suburb,n.,of,suburb of,He lives in the suburb of Beijing and works in the city.,,false,0.9,of 属于 suburb of,in
+educate,vt.,to,educate to,Parents should educate their children to behave well.,,false,0.85,to 属于 educate to,to
+graduate,n.,of,graduate of,She is a psychology graduate of University of Pennsylvania.,,true,0.98,graduate of 固定搭配,
+fame,n.,with,fame with,Rowling won overnight fame with her novel Harry Potter.,,false,0.9,with 属于 fame with,with
+remote,a.,of,remote of,"Space probes operate in dark, cold, remote parts of the solar system.",,false,0.9,of 属于 remote parts,in
+isolate,vt.,from,isolate from,Should AIDS patients be isolated from others?,,true,0.96,isolate from 固定搭配,
+monarch,n.,for,monarch for,Monarchs ruled England for centuries.,,false,0.9,for 属于 monarch ruled,in
+census,n.,of,census of,A census of population is taken every ten years.,,true,0.98,census of 固定搭配,
+scope,n.,of,scope of,The students should try to widen their scope of knowledge.,,true,0.95,名词+of表构成,of
+magnificent,a.,of,magnificent of,The magnificent scene of the waterfall is perfect delight to the eye.,,false,0.9,of属名词所有,
+circumstance,n.,to,circumstance to,The circumstances forced me to accept a very low price when I sold the house.,,true,0.98,介词由词决定,to
+worthy,a.,of,worthy of,His deed is worthy of praise. / His deed is worthy to be praised.,,true,0.99,固定搭配worthy of,of
+worthy,a.,to,worthy to,His deed is worthy of praise. / His deed is worthy to be praised.,to+动词，可能是不定式,false,0.95,to是不定式,
+tunnel,n.,to,tunnel to,"The prisoners dug a tunnel to try to escape, but it caved in.",to+动词，可能是不定式,false,0.9,to是不定式,
+midst,n.,of,midst of,The government is in the midst of a major crisis.,,true,0.98,固定搭配in the midst of,of
+grant,n.,to,grant to,The government gave the poor village a grant to build a small school.,,false,0.9,to属名词宾语,
+oblige,vt.,to,oblige to,①The prime minister was obliged to resign from the cabinet.,,true,0.99,介词由词决定,to
+indicative,a.,of,indicative of,①Is a high forehead indicative of great mental power?,,true,0.98,固定搭配indicative of,of
+reveal,vt.,to,reveal to,①Should a doctor reveal to a cancer patient his condition?,,false,0.9,to是不定式,
+extract,vt. / n.,from,extract from,He tried to extract the pole from mud.,,true,0.99,固定搭配extract from,from
+excerpt,n.,from,excerpt from,The newspaper is publishing excerpts from her new book.,,true,0.98,固定搭配excerpt from,from
+compose,vt.,of,compose of,Water is composed of hydrogen and oxygen.,,true,0.99,固定搭配compose of,of
+decline,v.,for,decline for,The birthrate in China has been declining for several years.,,false,0.9,for是时间状语,
+cope,vi.,with,cope with,A family and a full time job is a lot to cope with.,,true,0.99,固定搭配cope with,with
+realistic,a.,about,realistic about,Let's be realistic about difficulties.,,false,0.9,about是副词搭配,
+solution,n.,to,solution to,Using force is not the best solution to a dispute.,,true,0.98,固定搭配solution to,to
+analysis,n.,of,analysis of,Recently Lang Xianping presented a detailed analysis of the economy.,,true,0.98,固定搭配analysis of,of
+syndrome,n.,with,syndrome with,This syndrome is associated with frequent coughing.,,true,0.95,固定搭配syndrome with,with
+surround,vt.,with,surround with,We've got the place surrounded. Come out with your hands up.,,true,0.95,介词由动词决定,
+chill,vt.,to,chill to,The freezing weather chilled me to the bone.,,false,0.98,to是不定式,
+restless,adj.,with,restless with,The children grew restless with the long wait.,,true,0.9,介词由形容词决定,
+original,n.,to,original to,① I prefer your original plan to these.,,false,0.95,to是介词短语,
+originate,vi.,from,originate from,All theories originate from practice and in turn serve practice.,,true,0.98,介词由动词决定,
+stem,n.,of,stem of,① Don't eat the stem of a mushroom.,,true,0.95,名词+of表示所属,
+derive,vt.,of,derive of,① I derived a lot of pleasure from meeting new people in college.,,true,0.97,介词由动词决定,
+depart,vi.,for,depart for,We departed for London at 10 a.m.,,true,0.98,介词由动词决定,
+unlike,prep.,of,unlike of,"Unlike the rest of her family, she is very quiet.",,false,0.99,unlike是介词,
+formation,n.,of,formation of,①School life has a great influence on the formation of a child's character.,,true,0.95,名词+of表示构成,
+mood,n.,to,mood to,I'm not in the mood to argue with you.,,true,0.9,介词由形容词决定,
+thrill,n.,to,thrill to,①It gave me a thrill to know I had passed the examination.,to+动词，可能是不定式,true,0.95,介词由名词决定,
+dilemma,n.,to,dilemma to,She was in a dilemma as to whether to stay at school or go to work.,,false,0.98,to是介词短语,
+pregnant,a.,to,pregnant to,A pregnant woman needs to have a regular body check-up.,to+动词，可能是不定式,false,0.95,to是介词短语,
+exchange,n.,of,exchange of,Let's have an exchange of views on the matter.,,true,0.95,名词+of表示构成,
+transfer,v.,from,transfer from,How can I transfer money from my bank account to her?,,true,0.98,介词由动词决定,
+convert,v.,into,convert into,Coal can be converted into gas by burning.,,true,0.98,介词由动词决定,
+converse,v./a.,with,converse with,I find that conversing with her is quite difficult.,,true,0.95,介词由动词决定,
+subsequent,a.,to,subsequent to,Most countries were in a mess during the period subsequent to World War II.,,true,0.9,介词由形容词决定,
+resort,vi.,to,resort to,Merely resorting to force can't resolve the conflicts in the Middle East.,,true,0.98,介词由动词决定,
+insure,vt.,against,insure against,The shipment has been insured against all risks.,,true,0.95,介词由动词决定,
+acquaint,vt.,with,acquaint with,The Internet acquaints us with recent happenings around the world.,,true,0.95,介词由动词决定,
+poverty,n.,of,poverty of,"In some rural areas, people live in poverty because of the poverty of the soil.",of 属于前一词组,false,0.9,介词属于名词,in
+ability,n.,to,ability to,Birds have an inborn ability to fly.,,false,0.9,to是不定式,
+capable,a.,of,capable of,Not everyone is capable of judging art.,,true,0.95,介词由形容词决定,
+capacity,n.,of,capacity of,"The stadium has a seating capacity of 15,000.",,true,0.95,介词由名词决定,
+access,n.,to,access to,This is the sole means of access to the building.,,true,0.95,介词由名词决定,
+contact,n.,with,contact with,I've lost contact with my friends.,,true,0.95,介词由名词决定,
+estimate,n.,of,estimate of,Now I've realized that my estimate of her character was one-sided.,,true,0.95,介词由名词决定,
+underestimate,vt.,of,underestimate of,Those who underestimate the intelligence of the rivals will come to grief.,,true,0.95,介词由动词决定,
+exception,n.,to,exception to,There's an exception to every rule.,,true,0.95,介词由名词决定,
+tiptoe,n.,to,tiptoe to,She had to stand on tiptoe to reach the top shelf.,,false,0.9,to是不定式,on
+aspect,n.,of,aspect of,The book aims to cover all aspects of city life.,,true,0.95,介词由名词决定,
+interior,n.,of,interior of,The interior of the church was dark.,,true,0.95,介词由名词决定,
+prescribe,vt.,for,prescribe for,A holiday is the best cure prescribed for the depression.,,true,0.95,介词由动词决定,
+resolution,n.,to,resolution to,The United Nations passed a resolution to increase aid to the Third World.,,false,0.9,to是不定式,
+inspire,vt.,to,inspire to,The young musician had the example of Beethoven to inspire and guide him. Love inspired the poet to write beautiful poems.,to+动词，可能是不定式,false,0.9,to是不定式,by
+promote,vt.,to,promote to,The president's visit has greatly promoted mutual understanding between the two countries. Our teacher has been promoted to headmaster. The company ar,,false,0.9,to是不定式,to
+multiply,v.,of,multiply of,Smoking multiplies the risk of heart attacks and other health problems.,,true,0.95,介词由动词决定,
+prospect,n.,of,prospect of,What do you think about the prospect of cyber economy?,,true,0.95,介词由名词决定,
+condense,v.,to,condense to,The drop in temperature condensed the steam to water.,,false,0.9,to是不定式,
+compress,v.,into,compress into,The machine compresses old cars into blocks of scrap metal.,,true,0.95,介词由动词决定,
+vigorous,a.,to,vigorous to,The government should take the most vigorous action to strike terrorism.,,false,0.85,to是不定式,
+vivid,a.,of,vivid of,I gave my friends a vivid description of my journey in Tibet with pictures.,,false,0.9,of是名词搭配,
+extravagant,a.,for,extravagant for,"It's quite extravagant for a student to spend 2,000 yuan on a dress.",,true,0.9,介词由形容词决定,
+substitute,n.,for,substitute for,We use plastics as a substitute for steel.,,true,0.95,介词由名词决定,
+apparatus,n.,to,apparatus to,Firefighters needed breathing apparatus to enter the burning house.,,true,0.9,介词由名词决定,
+arrange,v.,for,arrange for,I won't let my parents arrange a marriage for me.,,true,0.95,介词由动词决定,
+expend,vt.,of,expend of,My sister expended most of her incomes on all sorts of luxuries.,,false,0.9,of是名词搭配,
+vanish,vi.,into,vanish into,Wonderful dreams may come true or may vanish into thin air.,,true,0.9,介词由动词决定,
+verge,n.,of,verge of,the verge of a lake,,false,0.9,of是名词搭配,
+extinct,a.,for,extinct for,Dinosaurs have been extinct for millions of years.,,false,0.85,for是时间状语,
+union,n.,for,union for,The labor union struck for higher wages.,,true,0.9,介词由名词决定,
+rent,v.,for,rent for,I'd like to rent a car for just one day.,,true,0.95,介词由动词决定,
+buzz,vi.,about,buzz about,What's all this buzzing about?,,true,0.9,介词由动词决定,
+gasp,vi.,for,gasp for,I came out of the water and gasped for breath.,,true,0.95,介词由动词决定,
+mysterious,a.,to,mysterious to,The cause of Marilyn Monroe's death is still mysterious even to historians.,,false,0.85,to是介词短语,
+fade,vi.,with,fade with,The colors of the photograph have faded with time.,,true,0.9,介词由动词决定,
+witness,n.,to,witness to,Police have appealed for witnesses to the accident.,,true,0.95,介词由名词决定,
+accuse,vt.,of,accuse of,The police accused him of murder.,,true,0.95,介词由动词决定,
+proof,a.,against,proof against,The sea wall was not proof against the strength of the waves.,,true,0.95,固定搭配proof against,
+rob,vt.,of,rob of,The tomb had been robbed of its treasures.,,true,0.98,固定搭配rob of,
+convict,vt.,of,convict of,He was convicted of murder.,,true,0.99,固定搭配convict of,
+rid,vt.,of,rid of,She's taking classes to rid herself of her southern accent.,,true,0.97,固定搭配rid of,
+verdict,n.,of,verdict of,"The defendant was given the verdict of ""not guilty"".",,false,0.9,verdict of 属于名词,
+tragedy,n.,of,tragedy of,Hitler's invasion of Poland led to the tragedy of the Second World War.,,false,0.85,tragedy of 属于名词,
+version,n.,of,version of,The two witnesses gave contradictory versions of what had happened that night.,,true,0.96,固定搭配version of,
+ambition,n.,to,ambition to,A good soldier should have the ambition to become a general.,to+动词，可能是不定式,false,0.8,ambition to 属于不定式,
+notorious,a.,for,notorious for,English soccer fans are notorious for their craziness and barbarism.,,true,0.95,固定搭配notorious for,
+enthusiastic,a.,about,enthusiastic about,The retired workers are very enthusiastic about community affairs.,,true,0.97,固定搭配enthusiastic about,
+perplex,vt.,to,perplex to,Modern men are often perplexed by what to do.,to+动词，可能是不定式,false,0.75,perplex to 属于不定式,
+complex,a.,of,complex of,There is a complex network of roads round the city.,,true,0.9,固定搭配complex of,
+intricate,a.,of,intricate of,Inside the machine is an intricate arrangement of wires.,,true,0.9,固定搭配intricate of,
+tissue,n.,for,tissue for,He bought a box of tissues for,,false,0.8,tissue for 属于名词,
+credible,a.,to,credible to,Is there a credible alternative to the nuclear deterrent?,,true,0.95,固定搭配credible to,
+fatal,a.,for,fatal for,“To be or not to be” was the fatal decision for Ham-,,false,0.7,fatal for 属于名词,
+sole,a.,of,sole of,This is the sole means of access to the building.,,true,0.98,固定搭配sole of,
+highlight,n.,of,highlight of,That weekend in Venice was definitely the highlight of our trip.,,true,0.96,固定搭配highlight of,
+relate,vi.,to,relate to,How does this job relate to your career goals?,,true,0.97,固定搭配relate to,
+deliberate,a. /v.,to,deliberate to,Was the car crash an accident or a deliberate attempt to kill him?,,true,0.95,固定搭配deliberate to,
+virtually,ad.,to,virtually to,It is virtually impossible to predict the future accurately.,,false,0.95,virtually 不接 to,-
+literacy,n.,from,literacy from,The literacy campaign started from the 50s of the last century in China.,,false,0.98,literacy 不接 from,-
+literary,a.,for,literary for,London was the literary centre for the English language.,,false,0.97,literary 不接 for,-
+appropriate,a. /vt.,for,appropriate for,Casual dresses are not appropriate for a formal ball.,,true,0.99,appropriate for 是固定搭配,-
+vital,a.,to,vital to,The industry is of vital importance to the national economy.,,false,0.96,vital 不接 to,-
+identical,a.,with,identical with,My opinions are not always identical with my parents'.,,true,0.99,identical with 是固定搭配,-
+identity,n.,of,identity of,The identity of the killer is still a complete mystery.,,true,0.99,identity of 是固定搭配,-
+collide,vi.,with,collide with,The Titanic collided with a floating iceberg. “,,true,0.99,collide with 是固定搭配,-
+collaborate,vi.,with,collaborate with,She collaborated with her sister on a biography of their father.,,true,0.99,collaborate with 是固定搭配,-
+combine,v.,with,combine with,Some films combine education with recreation.,,true,0.99,combine with 是固定搭配,-
+coincide,vi.,with,coincide with,My holiday coincides with John's.,,true,0.99,coincide with 是固定搭配,-
+incidence,n.,of,incidence of,This area has a high incidence of crime.,,true,0.99,incidence of 是固定搭配,-
+bump,v.,into,bump into,It was so dark I bumped into a tree.,,true,0.99,bump into 是固定搭配,-
+smash,v.,into,smash into,The plate dropped on the floor and smashed into little pieces.,,true,0.99,smash into 是固定搭配,-
+outbreak,n.,of,outbreak of,The outbreak of riot caused many people to die.,,true,0.99,outbreak of 是固定搭配,-
+scatter,vt.,with,scatter with,The sky was scattered with stars.,,true,0.98,scatter with 是固定搭配,-
+conceive,v.,of,conceive of,Who first conceived the idea of building nuclear power plants?,,true,0.99,conceive of 是固定搭配,-
+conception,n.,of,conception of,Does the younger generation have a clear conception of what they want?,,true,0.99,conception of 是固定搭配,-
+concept,n.,of,concept of,It is difficult to grasp the concept of infinite space.,,true,0.99,concept of 是固定搭配,-
+ponder,v.,upon,ponder upon,Many people are pondering (upon) the meaning of life.,,true,0.98,ponder upon 是固定搭配,-
+foresee,vt.,of,foresee of,She foresaw the consequences of her decision.,,false,0.9,介词不固定,about
+fabricate,vt.,to,fabricate to,He fabricated a story to cover up his mistake.,,false,0.95,to是不定式,
+certificate,n.,to,certificate to,He presented his certificate to the employer.,,false,0.9,to是目的状语,
+grasp,vt.,to,grasp to,He grasped the opportunity to improve his skills.,,false,0.9,to是不定式,
+authority,n.,to,authority to,The police have the authority to arrest lawbreakers.,,false,0.9,to是不定式,
+somewhat,ad.,to,somewhat to,It is somewhat difficult to answer this question.,,false,0.9,to是不定式,
+legal,a.,of,legal of,The general manager of a company usually is also the legal person of the company.,,false,0.9,of是所属关系,
+legislation,n.,to,legislation to,The government will introduce legislation to restrict the sale of firearms.,,false,0.9,to是目的状语,
+legitimate,a. vt.,for,legitimate for,Sickness is a legitimate reason for asking for leave.,,false,0.9,for是原因状语,
+stuff,n.,of,stuff of,Real life is the stuff of all good novels.,,true,0.95,固定结构,
+hint,n.,of,hint of,① There was a hint of anger in his voice.,,true,0.95,固定结构,
+clue,n.,to,clue to,A fingerprint is an important clue to the identity of the murderer.,,true,0.95,固定搭配,
+blush,vi.,with,blush with,He blushed with the embarrassment when the girl whistled at him.,,false,0.9,with是方式状语,
+talent,n.,for,talent for,Mozart possessed a remarkable talent for music.,,true,0.95,固定搭配,
+faculty,n.,of,faculty of,He has a great faculty of speech.,,true,0.95,固定结构,
+deadline,n.,for,deadline for,The deadline for making an application is next Friday.,,true,0.95,固定搭配,
+perspective,n.,from,perspective from,The perspective from the top of the mountain was breathtaking.,,false,0.9,from是地点状语,
+symbol,n.,of,symbol of,The dove is the symbol of peace.,,true,0.95,固定搭配,
+communicate,vi.,with,communicate with,People can communicate with sb.,,true,0.95,固定搭配,
+enhance,vt.,of,enhance of,We're using technology to enhance our levels of service.,,false,0.9,of是所属关系,the
+elevate,vt.,to,elevate to,① He was elevated to the post of president.,,true,0.95,elevate to 是固定搭配,to
+deserve,vt.,to,deserve to,"If you do wrong, you deserve punishment/you deserve to be punished.",to+动词，可能是不定式,false,0.9,to 是不定式符号,
+ascend,vi.,into,ascend into,The rocket ascended into the sky until it disappeared altogether.,,true,0.9,ascend into 是固定搭配,into
+slope,n.,of,slope of,To slide down the grassy slope is of as much fun as skiing.,,false,0.85,of 属于名词 slope,
+transplant,vt.,from,transplant from,Tea was transplanted from China to India and Sri Lanka.,,true,0.95,transplant from 是固定搭配,from
+transport,vt. / n.,to,transport to,The goods will be transported to Beijing by air.,,true,0.95,transport to 是固定搭配,to
+transmit,vt.,from,transmit from,The station transmits from 6 a.m. until midnight.,,true,0.95,transmit from 是固定搭配,from
+switch,v.,to,switch to,Let's switch the conversation to a lighter subject.,,true,0.9,switch to 是固定搭配,to
+keen,a.,to,keen to,Many parents are keen to send/on sending their children to the best schools.,,true,0.9,keen to 是固定搭配,to
+acute,a.,of,acute of,There is an acute shortage of water in the remote areas in western China.,,true,0.95,acute of 是固定搭配,of
+subscribe,v.,to,subscribe to,What newspapers have you subscribed to?,,true,0.95,subscribe to 是固定搭配,to
+adhere,vi.,to,adhere to,Soft snow adheres to the branches.,,true,0.95,adhere to 是固定搭配,to
+attribute,vt.,to,attribute to,Many people's success can be attributed to hard work and a bit of luck.,,true,0.95,attribute to 是固定搭配,to
+advertise,v.,to,advertise to,①It is unwise of them to advertise their willingness to make concessions at the negotiations.,to+动词，可能是不定式,true,0.9,advertise to 是固定搭配,to
+shift,v.,from,shift from,More workers shift from manufacturing towards service industries.,,true,0.95,shift from 是固定搭配,from
+campaign,n.,to,campaign to,The government has launched a campaign to crack down on smuggling.,,false,0.8,to 是不定式符号,
+assume,vt.,to,assume to,We must assume him to be innocent until he is proved guilty.,to+动词，可能是不定式,true,0.9,assume to 是固定搭配,to
+bound,a.,to,bound to,The marriage on the basis of money is bound to break up.,,true,0.9,bound to 是固定搭配,to
+vain,a.,to,vain to,It is vain to resist.,,true,0.9,vain to 是固定搭配,to
+gloomy,a.,from,gloomy from,Anne dismissed these gloomy thoughts from her mind.,,false,0.85,from 属于动词 dismiss,
+affection,n.,for,affection for,Theodore Roosevelt had a great affection for little bears.,,true,0.95,affection for 固定搭配,
+mislead,vt.,about,mislead about,You misled me about your intentions.,,true,0.98,mislead about 固定搭配,
+heritage,n.,of,heritage of,Every generation has the duty to pass down heritage of knowledge from the past.,,true,0.9,heritage of 固定搭配,
+desperate,a.,to,desperate to,Several prisoners made a desperate attempt to escape.,,false,0.9,to 是不定式,to
+despair,n.,of,despair of,They despaired of winning the game.,,true,0.95,despair of 固定搭配,
+harmony,n.,of,harmony of,The harmony of sea and sky makes a beautiful picture.,,false,0.85,of 属于名词,of
+apt,a.,to,apt to,"The former world heavyweight boxing champion, Tyson, is apt to get irritable.",to+动词，可能是不定式,true,0.98,apt to 固定搭配,
+tend,vi.,to,tend to,Some people tend to work best under stress.,to+动词，可能是不定式,true,0.98,tend to 固定搭配,
+tendency,n.,for,tendency for,There is an increasing tendency for women to have children later in life.,,true,0.95,tendency for 固定搭配,
+visible,a.,to,visible to,This star is not visible to the naked eye.,,true,0.98,visible to 固定搭配,
+vision,n.,to,vision to,My long term vision is to get my Ph.D.,to+动词，可能是不定式,false,0.9,to 是不定式,to
+loan,n.,to,loan to,"Now, it is common for young couples to apply for a loan to buy houses.",to+动词，可能是不定式,false,0.85,to 是不定式,to
+deficit,n.,of,deficit of,The financial deficit of the USA is now even more serious than Japan.,,true,0.9,deficit of 固定搭配,
+proceed,vi.,to,proceed to,We can now proceed to the main business of the meeting.,,true,0.98,proceed to 固定搭配,
+brand,n.,of,brand of,What brand of soap do you like?,,false,0.9,of 属于名词,of
+contrary,n.,to,contrary to,Many things in our life are often contrary to our expectation.,,true,0.98,contrary to 固定搭配,
+instrumental,a.,for,instrumental for,Encouragement is more instrumental for the development of children than blame.,,true,0.95,instrumental for 固定搭配,
+concise,adj.,to,concise to,Your comment is quite concise and to the point.,,false,0.9,to 是短语的一部分,to
+superficial,adj.,of,superficial of,I have only a superficial knowledge of this subject.,,true,0.95,superficial of 固定搭配,
+dispose,vt.,of,dispose of,dispose pieces of furniture,,true,0.98,dispose of 固定搭配,
+destruction,n.,to,destruction to,The fire caused great destruction to the Da Xing'an Ling Mountains.,,false,0.95,介词属于名词,in
+pray,v.,for,pray for,The Palestinian refugees prayed for an end to their sufferings.,,true,0.98,固定搭配 pray for,
+background,n.,for,background for,A higher educational background is required for many positions nowadays.,,true,0.97,固定搭配 background for,
+diverse,a.,from,diverse from,The word is now used in a sense diverse from the original meanings.,,true,0.96,固定搭配 diverse from,
+entitle,vt.,to,entitle to,This ticket entitles you to a free French fries.,,true,0.99,固定搭配 entitle to,
+primitive,adj.,of,primitive of,Small seashells were once used as a primitive form of money.,,true,0.95,固定搭配 primitive of,
+bankrupt,n.,of,bankrupt of,A company will go bankrupt because of poor management.,of 属于前一词组,false,0.98,bankrupt 无介词搭配,
+inflict,vt.,of,inflict of,The U.S. always inflicts its concept of human rights on other nations.,,true,0.97,固定搭配 inflict on,on
+terror,n.,of,terror of,be in terror of,,true,0.96,固定搭配 terror of,
+apart,ad.,from,apart from,She stood far apart from me.,,true,0.98,固定搭配 apart from,
+equality,n.,of,equality of,People from these minority groups must have equality of opportunity.,,true,0.97,固定搭配 equality of,
+equivalent,a.,to,equivalent to,Your behavior is equivalent to cheating.,,true,0.99,固定搭配 equivalent to,
+penalty,n.,for,penalty for,What is the penalty for dangerous driving?,,true,0.98,固定搭配 penalty for,
+victim,n.,of,victim of,Hitler was also a victim of his own scheme.,,true,0.97,固定搭配 victim of,
+anxiety,n.,for,anxiety for,We waited with anxiety for news of her safe arrival.,,true,0.96,固定搭配 anxiety for,
+risk,n.,of,risk of,"The usual risks of the desert are: rattlesnakes, heat, and lack of water.",,true,0.98,固定搭配 risk of,
+loyal,a.,to,loyal to,We should be loyal to our motherland.,,true,0.99,固定搭配 loyal to,
+dignity,n.,of,dignity of,The dignity of the occasion was spoilt when she fell down the steps.,,true,0.97,固定搭配 dignity of,
+indignant,a.,to,indignant to,The indignant customer complained to the manager.,,false,0.95,介词属于其他词,to
+competent,a.,to,competent to,Make sure the firm is competent to carry out the work.,,true,0.98,固定搭配 competent to,
+faithful,a.,to,faithful to,Maria has remained faithful to her principles.,,true,0.95,固定搭配,
+integrate,v.,with,integrate with,The buildings are well integrated with the landscape.,,true,0.95,固定搭配,
+characteristic,a.,of,characteristic of,the characteristic flavor of apples,,true,0.95,固定搭配,
+feature,n.,of,feature of,Many examples and extra grammatical information are among the special features of this book.,,true,0.95,固定搭配,
+indifferent,a.,to,indifferent to,I was so excited to see snow that I was indifferent to the cold.,,true,0.95,固定搭配,
+accustom,vt.,to,accustom to,He had to accustom himself to the cold weather.,,true,0.95,固定搭配,
+habitual,a.,with,habitual with,Punctuality is habitual with that man.,,true,0.95,固定搭配,
+hostile,a.,to,hostile to,The local people are hostile to outsiders.,,true,0.95,固定搭配,
+ideal,a.,to,ideal to,The ideal society is to be realized in the future.,to+动词，可能是不定式,false,0.9,to是不定式,
+largely,ad.,to,largely to,His success was largely due to hard work.,,false,0.9,to是不定式,
+evidence,n.,to,evidence to,The police had enough evidence to prove him guilty.,,false,0.9,to是不定式,
+migrate,vi.,to,migrate to,Some birds migrate to find warmer weather.,to+动词，可能是不定式,true,0.95,固定搭配,
+immigrate,vi.,to,immigrate to,He immigrated to the United States.,,true,0.95,固定搭配,
+emigrate,vi.,from,emigrate from,He emigrated from Britain to America to find work.,,true,0.95,固定搭配,
+penetrate,v.,to,penetrate to,The rain penetrated through to his skin.,,false,0.9,to是不定式,
+capture,vt.,to,capture to,The criminal was captured when trying to escape from the city.,,false,0.9,to是不定式,
+obstacle,n.,to,obstacle to,Fear of change is an obstacle to progress.,,true,0.95,固定搭配,
+yield,vi.,to,yield to,They are not the kind of people to yield to difficulties.,,true,0.95,固定搭配,
+staple,n.,of,staple of,He used a pair of scissors to take the staple out of the document.,,true,0.95,固定搭配,
+preference,n.,for,preference for,I have a preference for tea over coffee.,,true,0.95,固定搭配,
+cruise,v.,of,cruise of,She cruised the canals of France in a barge.,,false,0.95,介词属于名词,in
+liable,a.,to,liable to,①He is liable to come today.,to+动词，可能是不定式,true,0.98,固定搭配,
+reluctant,adj.,to,reluctant to,In the winter I am reluctant to get out of bed every morning.,to+动词，可能是不定式,false,0.97,to是不定式,
+typical,a.,of,typical of,This painting is fairly typical of his early work.,,true,0.99,固定搭配,
+scholarship,n.,of,scholarship of,"For a few, scholarships were sources of support.",,true,0.95,of表示所属,
+stimulate,vt.,to,stimulate to,An interest rate increase directly stimulates saving and reduces real expenditure. An inspiring teacher can stimulate students to succeed.,,false,0.96,to是不定式,
+indispensable,a.,to,indispensable to,Air and water are indispensable to life.,,true,0.99,固定搭配,
+appeal,n.,to,appeal to,"make an appeal to sb. for sth. This kind of music hasn't much appeal for me. court of appeal to make a serious public request for help, money, informa",,true,0.98,固定搭配,
+appeal,n.,for,appeal for,"make an appeal to sb. for sth. This kind of music hasn't much appeal for me. court of appeal to make a serious public request for help, money, informa",,true,0.97,固定搭配,
+insistent,a.,of,insistent of,She was insistent that everyone should be punctual. The insistent rhythm of piano penetrated the house. There are insistent demands of the army for mo,,false,0.94,介词属于其他词,on
+endeavor,vi.,to,endeavor to,"Sweden endeavors to rank among the world powers in table tennis. Despite our best endeavours, we couldn't start the car.",,true,0.98,固定搭配,
+impact,n.,against,impact against,Her speech made a tremendous impact on everyone. The bomb exploded on impact. These costs will impact on our profitability. Imports of stainless produ,,false,0.93,介词属于其他词,on
+tough,a.,to,tough to,It was a tough decision to make.,to+动词，可能是不定式,false,0.96,to是不定式,
+shortage,n.,of,shortage of,"In the developed countries, there's a great shortage of labor force.",,true,0.99,固定搭配,
+count,v.,to,count to,The little boy can count up to a thousand.,,false,0.95,to是不定式,
+select,,from,select from,You can select goods from our catalogue.,,true,0.98,固定搭配,
+uneasy,,about,uneasy about,He was uneasy about my decision.,,true,0.97,固定搭配,
+agenda,n.,of,agenda of,The agenda of the meeting consisted of ten items.,,true,0.99,of表示所属,
+reserve,vt.,for,reserve for,The seats are reserved for the elderly and disabled.,,true,0.98,固定搭配,
+symptom,n.,of,symptom of,The doctor told her to watch out for symptoms of measles.,,true,0.99,固定搭配,
+response,n.,from,response from,His question failed to get a response from any of the students.,,true,0.95,response from students,
+probe,v.,into,probe into,It's impolite to probe too deeply into other's personal affairs.,,true,0.98,probe into affairs,
+execute,vt.,for,execute for,McVeigh was executed for his crime.,,true,0.97,execute for crime,
+undertake,vt.,for,undertake for,Who should undertake the responsibility for white pollution?,,true,0.96,undertake for responsibility,
+candidate,n.,for,candidate for,There were a large number of candidates for the job.,,true,0.99,candidate for job,
+elect,v.,to,elect to,We elected James (to be) chairman.,to+动词，可能是不定式,false,0.95,elect to chairman,as
+cooperate,vi.,to,cooperate to,Let's cooperate to get the work done quickly.,to+动词，可能是不定式,false,0.9,cooperate to work,with
+instance,n.,of,instance of,This is only one instance out of many.,,true,0.98,instance of many,
+complement,n.,of,complement of,①Love is the complement of the law.,,true,0.97,complement of law,
+singular,a.,of,singular of,①The noun “bacterium” is the singular form of “bacteria”.,,true,0.96,singular of bacteria,
+supplement,n.,to,supplement to,The money I got from teaching the piano is a useful supplement to my ordinary income.,,true,0.98,supplement to income,
+withdraw,v.,from,withdraw from,It's more convenient to withdraw money from an ATM than from the bank.,,true,0.99,withdraw from ATM,
+scorn,n.,for,scorn for,have scorn for...,,true,0.95,scorn for someone,
+irony,n.,of,irony of,He is too slow to understand the irony of his opponent.,,true,0.97,irony of opponent,
+ally,n.,of,ally of,Portugal is a traditional ally of England.,,true,0.98,ally of England,
+alliance,n.,with,alliance with,Britain's military alliance with her NATO partners,,true,0.96,alliance with partners,
+bubble,n.,to,bubble to,"When water boils, bubbles rise to the surface.",,false,0.9,bubble to surface,to
+correspond,vi.,with,correspond with,The book corresponds with my needs.,,true,0.97,correspond with needs,
+implication,n.,of,implication of,Did you gather the implications of her remark?,,true,0.98,implication of remark,
+insight,n.,into,insight into,Hemingway's novels show deep insight into human character.,,true,0.97,insight into character,
+jealous,a.,of,jealous of,Some girls easily get jealous of other girls' beauty.,,true,0.95,jealous后接of是固定搭配,
+emerge,vi.,from,emerge from,The moon emerged from behind the clouds.,,false,0.9,emerge from是固定搭配,from
+dine,vi.,with,dine with,The manager's going to dine with us tonight.,,true,0.9,dine with是固定搭配,
+stab,vt.,to,stab to,The old woman was stabbed to the heart by her son's lack of gratitude.,,false,0.85,to是不定式符号,
+counterpart,n.,of,counterpart of,Their Secretary of State is the counterpart of our foreign minister.,,true,0.95,counterpart of是固定搭配,
+attach,vt.,to,attach to,He attached a label to his baggage.,,true,0.95,attach to是固定搭配,
+detach,vt.,from,detach from,Don't detach yourself from reality.,,true,0.95,detach from是固定搭配,
+seal,n.,of,seal of,The letter bears the seal of the king.,,true,0.9,seal of是固定搭配,
+familiarity,n.,with,familiarity with,Familiarity with German is required for this position.,,true,0.95,familiarity with是固定搭配,
+excursion,n.,to,excursion to,Let's make a day's excursion to the mountain in the suburbs.,,false,0.8,to是不定式符号,
+expedition,n.,to,expedition to,Chinese scientists have made several scientific expeditions to Antarctica.,,true,0.95,expedition to是固定搭配,
+sequence,n.,of,sequence of,New employees had to attend a sequence of orientation meetings.,,true,0.9,sequence of是固定搭配,
+scent,n.,of,scent of,Scent of lavender and rosemary can relieve tension.,,true,0.9,scent of是固定搭配,
+contaminate,vt.,with,contaminate with,The river was contaminated with waste.,,true,0.95,contaminate with是固定搭配,
+sake,n.,of,sake of,Never do wrong for the sake of money.,,true,0.95,sake of是固定搭配,
+dimension,n.,to,dimension to,The new finds have added another dimension to man's early story.,,true,0.9,dimension to是固定搭配,
+sympathy,n.,for,sympathy for,We should have sympathy for people in difficulty.,,true,0.95,sympathy for是固定搭配,
+mercy,n.,to,mercy to,I won't show mercy to the cockroaches.,,false,0.85,to是介词，但非固定搭配,to
+yell,n.,from,yell from,Suddenly there was a loud yell from the bathroom.,,false,0.9,from是地点状语,from
+harsh,a.,from,harsh from,The movie has received harsh criticism from the press.,,false,0.9,from是介词，但非固定搭配,from
+hazard,n.,to,hazard to,Polluted water sources are a hazard to wildlife.,,true,0.95,hazard to 为固定搭配,
+trace,vt.,of,trace of,The scientists have been unable to trace the source of the epidemic.,,false,0.9,trace 后接 of 不是固定搭配,from
+torture,vt.,to,torture to,He tortured his prisoners to confess their crimes.,,false,0.9,torture 后接 to 不是固定搭配,into
+trend,n.,of,trend of,The trend of modern living is to exercise regularly and eat wisely.,,false,0.85,trend of 后接 of 不是固定搭配,toward
+furnish,vt.,with,furnish with,The house is furnished with tasteful modern furniture.,,true,0.98,furnish with 为固定搭配,
+tube,n.,of,tube of,a tube of toothpaste,,true,0.95,tube of 为固定搭配,
+appoint,vt.,to,appoint to,She has been appointed to the board.,,true,0.98,appoint to 为固定搭配,
+submit,vi.,to,submit to,The man refused to submit to an unjust decision.,,true,0.97,submit to 为固定搭配,
+comply,vi.,with,comply with,All the citizens must comply with the law.,,true,0.98,comply with 为固定搭配,
+clash,vi.,with,clash with,Demonstrators clashed with police.,,true,0.97,clash with 为固定搭配,
+moan,vi.,about,moan about,"The sick child moaned a little, and then fell asleep. A lot of students moaned about the food served in the canteen.",,true,0.95,moan about 为固定搭配,
+groan,vi.,with,groan with,The kids all groaned when I switched off the TV. The patient can't help groaning with pain.,,false,0.85,groan with 后接 with 不是固定搭配,in
+streamline,vt.,for,streamline for,Now cars are streamlined for speed and beauty. We must streamline our production procedures.,,false,0.8,streamline for 后接 for 不是固定搭配,for
+surgeon,n.,to,surgeon to,Surgeons need to know much more than medical knowledge.,to+动词，可能是不定式,false,0.8,surgeon to 后接 to 不是固定搭配,to
+innovate,v.,to,innovate to,We must innovate in order to make progress.,to+动词，可能是不定式,false,0.8,innovate to 后接 to 不是固定搭配,in
+triple,n.,for,triple for,He received triple wages for all his extra work.,,false,0.8,triple for 后接 for 不是固定搭配,for
+commerce,n.,with,commerce with,We must promote commerce with European countries.,,false,0.8,commerce with 后接 with 不是固定搭配,with
+package,n.,of,package of,a package of cigarettes,,true,0.95,package of 为固定搭配,
+affiliate,vt. / n.,with,affiliate with,The Radcliffe College is affiliated with Harvard University.,,true,0.98,affiliate with 为固定搭配,
+stir,vt.,to,stir to,Stir the paint to make sure it is smooth.,to+动词，可能是不定式,false,0.8,stir to 后接 to 不是固定搭配,in
+static,a.,for,static for,The situation has remained static for months.,,false,0.95,介词由句子结构决定,
+pulse,n.,with,pulse with,①Her pulse raced with excitement when she got the good news.,,true,0.98,固定搭配，表示伴随状态,
+series,n.,of,series of,①There's been a whole series of accidents on this stretch of road recently.,,true,0.99,固定搭配，表示序列,
+reckless,a.,for,reckless for,His reckless driving accounted for the accident.,,false,0.97,介词由动词决定，非固定搭配,from
+distract,vt.,from,distract from,The noise outside distracted me from my reading.,,true,0.99,固定搭配，表示转移注意力,
+sovereign,n.,of,sovereign of,The true sovereigns of a country are those who determine its mode of thinking.,,true,0.98,固定搭配，表示所属关系,
+infant,n.,to,infant to,The infant began to cry.,,false,0.96,介词由动词决定，非固定搭配,to
+hardship,n.,for,hardship for,Inflation can cause great hardship for people.,,true,0.97,固定搭配，表示影响对象,
+stroll,vi.,to,stroll to,They strolled down to the canal.,,false,0.95,介词由动词决定，非固定搭配,to
+compel,vt.,to,compel to,I was compelled to acknowledge the force of his argument.,,true,0.99,固定搭配，表示被迫动作,
+boast,v.,of,boast of,No-body should boast (of) his learning.,,true,0.98,固定搭配，表示炫耀内容,
+exaggerate,v.,of,exaggerate of,Commercial advertisements tend to exaggerate virtues of the advertised products.,,true,0.97,固定搭配，表示夸大内容,
+straightforward,a.,to,straightforward to,①They took a straightforward route to the beach.,,false,0.96,介词由动词决定，非固定搭配,to
+lure,vt.,to,lure to,He's been lured to the Middle East by the promise of high wages.,,true,0.98,固定搭配，表示被引诱方向,
+prosecute,vt.,for,prosecute for,①He was prosecuted for exceeding the speed limit.,,true,0.99,固定搭配，表示起诉原因,
+innocent,a.,of,innocent of,①The man was finally proved innocent of murder.,,true,0.99,固定搭配，表示被指控内容,
+hike,n.,to,hike to,①After the hike to the river the soldiers camped for the night.,,false,0.95,介词由动词决定，非固定搭配,to
+remains,n.,of,remains of,On the table were the remains of the Thanksgiving dinner.,,true,0.99,固定搭配，表示残余物,
+yearn,vi.,for,yearn for,"After such a long winter, we yearn for warm sunshine.",,true,0.98,固定搭配，表示渴望对象,
+strive,vi.,against,strive against,Modern men have to strive against various temptations.,,true,0.97,固定搭配，表示对抗对象,
+bunch,n.,of,bunch of,A bunch of flowers is never an outdated gift to a lady.,,true,0.95,固定搭配，bunch of,
+bundle,n.,of,bundle of,"A single twig breaks, but the bundle of twigs is strong.",,true,0.95,固定搭配，bundle of,
+grab,vt.,of,grab of,Kay grabbed hold of my arm to stop herself falling.,,false,0.9,grab后接hold of,hold
+nutrition,n.,for,nutrition for,A balanced diet provides nutrition for your body.,,true,0.9,nutrition for是固定搭配,
+recipe,n.,for,recipe for,a recipe for tomato soup,,true,0.95,recipe for是固定搭配,
+mature,a.,about,mature about,The human brain isn't fully mature until about age 25.,,false,0.9,mature about不成立,to
+adjacent,a.,to,adjacent to,Guangdong Province is adjacent to Hunan Province.,,true,0.95,adjacent to是固定搭配,
+unanimous,a.,of,unanimous of,People were unanimous in support of the peace effort.,,true,0.9,unanimous in是固定搭配,in
+flap,n.,of,flap of,the flap of the envelope,,true,0.95,flap of是固定搭配,
+fraction,n.,of,fraction of,A mere fraction of available wind energy is currently utilized.,,true,0.95,fraction of是固定搭配,
+bribe,vt.,to,bribe to,The traffic offender bribed the policeman to let him go.,to+动词，可能是不定式,false,0.9,bribe后接officer或直接接人,officer
+cargo,n.,from,cargo from,The port handles cargo from all over Europe.,,true,0.9,cargo from是固定搭配,
+unload,vt.,from,unload from,unload cargo from a ship,,true,0.95,unload from是固定搭配,
+anniversary,n.,of,anniversary of,Today marks the 10th anniversary of their marriage.,,true,0.95,anniversary of是固定搭配,
+senate,n.,to,senate to,The Senate is expected to pass it next week.,,false,0.9,Senate to不成立,in
+petition,n.,of,petition of,They signed a petition in support of the workers' demands.,,true,0.9,petition in support of,in
+ensue,vi.,from,ensue from,What will ensue from these actions?,,true,0.9,ensue from是固定搭配,
+debt,n.,of,debt of,"Out of debt, out of danger. [",,false,0.9,debt of不成立,in
+administration,n.,of,administration of,The administration of a big business requires skill in dealing with people.,,true,0.95,administration of是固定搭配,
+ministry,n.,of,ministry of,The scheme was approved by the Ministry of Health.,,true,0.95,ministry of是固定搭配,
+forum,n.,for,forum for,The letters page of this newspaper is a forum for public argument.,,true,0.95,forum for public argument,
+theme,n.,of,theme of,What's the theme of the movie?,,true,0.98,theme of the movie,
+enable,vt.,to,enable to,MSN enables people to make online chats quicker and easier. MSN,to+动词，可能是不定式,false,0.9,to 是不定式,from
+diversion,n.,into,diversion into,Some students marred their writings by a diversion into irrelevant material.,,true,0.97,diversion into material,
+essence,n.,of,essence of,"In his paintings, Picasso tries to capture the essence of his subjects.",,true,0.99,essence of subjects,
+cereal,n.,for,cereal for,I have hot cereal every day for breakfast.,,false,0.9,for 是用途介词,for
+surplus,n.,of,surplus of,Brazil has a big surplus of coffee.,,true,0.98,surplus of coffee,
+rigid,a.,of,rigid of,The rigid discipline of the army made him a good soldier.,,false,0.85,of 是名词所有格,to
+awe,n.,into,awe into,They were awed into silence by the enormous ancient buildings.,,false,0.8,into 是结果状语,by
+deduct,vt.,from,deduct from,Your income tax will be deducted from your salary.,,true,0.99,deduct from salary,
+subtract,vt.,from,subtract from,3 subtracted from 5 is 2. 5,,true,0.99,subtract from 5,
+structure,n.,of,structure of,We have known a lot about the structure of genes.,,true,0.98,structure of genes,
+miracle,n.,of,miracle of,"Every time a baby is born, the miracle of life is renewed.",,true,0.97,miracle of life,
+statue,n.,of,statue of,The Statue of Liberty was presented to the US by the people of France.,,true,0.99,statue of Liberty,
+depict,vt.,of,depict of,The book vividly depicts French society of the 1930s.,,true,0.98,depict of society,
+jot,n. / vt.,of,jot of,n. There was not a jot of humor in the man.,,true,0.95,jot of humor,
+sketch,n. / vt.,of,sketch of,n. ①He drew a rough sketch of his apartment on a napkin.,,true,0.97,sketch of apartment,
+attraction,n.,for,attraction for,①The hills of Provence have a magical attraction for many.,,true,0.98,attraction for many,
+adore,vt.,for,adore for,①We adore him for his integrity and brilliant diplomatic accomplishment.,,false,0.85,for 是原因状语,for
+infer,vt.,from,infer from,I infer from your letter you have not made up your mind yet.,,true,0.99,infer from letter,
+humane,a.,of,humane of,They were asked to consider more humane ways of transporting livestock.,,false,0.95,介词由transporting决定,from
+humanitarian,a.,to,humanitarian to,They provide humanitarian aid to the refugees.,,true,0.98,固定搭配humanitarian aid to,
+monetary,a.,of,monetary of,The monetary system of certain countries used to be based on gold.,,true,0.97,固定搭配monetary system of,
+coalition,n.,with,coalition with,They didn't rule out coalition with the Social Democrats.,,true,0.96,固定搭配coalition with,
+impeach,vt.,for,impeach for,The judge was impeached for taking bribes.,,true,0.99,固定搭配impeach for,
+undermine,vt.,of,undermine of,Unfair criticism can undermine the confidence of employees.,,false,0.95,介词由confidence决定,in
+veil,n.,of,veil of,There is a veil of mist over the hill.,,true,0.98,固定搭配veil of mist,
+treatment,n.,for,treatment for,The best treatment for a cold is to rest and drink lots of fluids.,,true,0.97,固定搭配treatment for,
+feedback,n.,from,feedback from,We need more feedback from the consumer to improve our goods.,,true,0.98,固定搭配feedback from,
+provoke,vt.,into,provoke into,The lawyer claimed his client was provoked into acts of violence by the defendant.,,true,0.99,固定搭配provoke into,
+doom,vt.,to,doom to,Many species are doomed to extinction.,,true,0.98,固定搭配doom to,
+guidance,n.,for,guidance for,Parental guidance is recommended for the following program.,,true,0.97,固定搭配guidance for,
+instruct,vt.,to,instruct to,Our staff have been instructed to offer you every assistance.,to+动词，可能是不定式,true,0.98,固定搭配instruct to,
+flock,n.,of,flock of,a flock of sheep,,true,0.99,固定搭配flock of sheep,
+herd,n.,of,herd of,a herd of animals of one kind that live and,,true,0.99,固定搭配herd of animals,
+swarm,n.,of,swarm of,A swarm of locusts,,true,0.99,固定搭配swarm of locusts,
+liberate,vt.,from,liberate from,Household appliances liberate us from many heavy household chores.,,true,0.98,固定搭配liberate from,
+liberal,a.,about,liberal about,The headmaster has liberal views about what pupils should wear.,,false,0.95,介词由views决定,on
+novelty,n.,of,novelty of,①The novelty of her new job soon wore off.,,true,0.97,固定搭配novelty of job,
+rear,n.,of,rear of,The kitchen is in the rear of the house.,,false,0.95,介词由rear决定,in
+tremble,vi.,with,tremble with,My legs were trembling with fear.,,true,0.95,tremble with fear是固定搭配,
+foremost,adj.,of,foremost of,Bernard Shaw was the foremost playwright of his time.,,false,0.9,of属于playwright,
+external,adj.,of,external of,The external walls of the building are made of stone.,,false,0.9,of属于walls,
+disdain,vt.,to,disdain to,She disdained my offer to help.,to+动词，可能是不定式,false,0.9,to是不定式,
+dubious,a.,about,dubious about,I'm a bit dubious about the idea of lending him my car.,,true,0.95,dubious about是固定搭配,
+specimen,n.,of,specimen of,John collects specimens of all kinds of rocks and minerals.,,true,0.98,specimen of是固定结构,
+sample,n.,of,sample of,I'd like to see some samples of your work.,,true,0.98,sample of是固定结构,
+naive,a.,for,naive for,Many naive girls wait for a film director to give them a chance to play a leading role.,,false,0.85,for属于girls,
+quote,v.,from,quote from,He quotes (from) the Bible.,,true,0.95,quote from是固定搭配,
+colony,n.,of,colony of,Australia is a former British colony. There are many Chinese colonies in San Francisco. a colony of ants,,true,0.98,colony of是固定结构,
+frank,a.,with,frank with,You should have been frank with me.,,true,0.95,frank with是固定搭配,
+mutual,a.,of,mutual of,"Mutual forgiveness of each vice, such are the gates of Paradise.",,false,0.8,of属于forgiveness,
+aside,ad.,of,aside of,You must put aside any idea of a holiday this year.,,false,0.85,of属于idea,
+embark,vi.,for,embark for,We embarked at Liverpool for New York.,,true,0.95,embark for是固定搭配,
+deport,vt.,from,deport from,The spy was deported from the country.,,true,0.95,deport from是固定搭配,
+commute,vi.,from,commute from,She commutes from Oxford to London every day.,,true,0.95,commute from是固定搭配,
+salvage,n.,of,salvage of,The salvage of the wreck will take weeks.,,true,0.98,salvage of是固定结构,
+classical,a.,of,classical of,The classical architecture of the building is impressive.,,false,0.85,of属于architecture,
+source,n.,of,source of,The sources of the Nile are in the highlands of Ethiopia. Milk is a good source of calcium. We've found the source of the trouble—a faulty connection.,,true,0.98,source of是固定结构,
+summon,vt.,to,summon to,He was summoned to appear in court as a witness. He could hardly summon the strength to stand up. summon the shareholders to a general meeting,,true,0.95,summon to是固定搭配,
+pretext,n.,for,pretext for,Don't always use a headache as a pretext for not going to school!,,true,0.95,pretext for 固定搭配,
+testimony,n.,from,testimony from,The grand jury today heard testimony from numerous witnesses.,,false,0.9,testimony from 属于名词,
+grope,vi.,for,grope for,"He groped for the door handle in the dark. She hesitated, seeming to grope for words.",,true,0.98,groped for 固定搭配,
+cripple,n.,to,cripple to,He that lives with cripples learns to limp.,,false,0.85,cripple to 非固定搭配,
+lame,a.,from,lame from,"Lame from the accident, he walked with a cane. Sleeping late is a lame excuse for being late.",,false,0.9,lame from 属于形容词,
+lame,a.,for,lame for,"Lame from the accident, he walked with a cane. Sleeping late is a lame excuse for being late.",,true,0.95,lame for 固定搭配,
+remedy,n.,for,remedy for,A good night's sleep would be the best remedy for your headache.,,true,0.98,remedy for 固定搭配,
+fright,n.,to,fright to,The child was wild with fright and began to scream.,,false,0.8,fright to 非固定搭配,
+breed,n.,of,breed of,Rural life produces a strong and tough breed of people.,,true,0.95,breed of 固定搭配,
+mingle,v.,with,mingle with,①excitement mingled with nervousness,,true,0.98,mingle with 固定搭配,
+likelihood,n.,of,likelihood of,Probability is the mathematical study of the likelihood of an event's occurrence.,,true,0.98,likelihood of 固定搭配,
+grand,a.,of,grand of,① We had a grand view of a sea of clouds when we climbed to the top of the Yellow Mountain.,,false,0.85,grand of 非固定搭配,
+valid,a.,for,valid for,① Illness is a valid excuse for being absent from work.,,true,0.98,valid for 固定搭配,
+propel,vt.,into,propel into,The rocket was propelled into space from the launching pad.,,true,0.98,propel into 固定搭配,
+mission,n.,to,mission to,"This time, James Bond's mission is to save three hostages kidnapped by some terrorists.",,false,0.8,mission to 非固定搭配,
+conjunction,n.,of,conjunction of,The conjunction of workmanship and artistry in making jewelry decides the value of the jewelry.,,true,0.98,conjunction of 固定搭配,
+antique,n.,from,antique from,Antique clocks from all over the world are on display.,,false,0.9,antique from 属于名词,
+compact,a./vt. /kəmˈpækt/ n.,with,compact with,"The dormitory rooms are very compact, with a desk, bed, and closet built in.",,true,0.98,compact with 固定搭配,
+delete,vt.,from,delete from,First love can't be easily deleted from the memory.,,true,0.98,delete from 固定搭配,
+yawn,vi.,to,yawn to,"He closed the book, yawned, and went to bed.",,false,0.8,yawn to 非固定搭配,
+toddle,vi.,into,toddle into,Her two-year-old son toddled into the room.,,true,0.95,toddle into 是固定搭配,
+brink,n.,of,brink of,His incompetence has brought us to the brink of ruin.,,true,0.98,brink of 是固定搭配,
+reel,n.,of,reel of,a reel of cotton,,true,0.97,reel of 是固定搭配,
+hop,vi.,about,hop about,The birds were hopping about on the lawn.,,true,0.96,hop about 是固定搭配,
+segment,n.,of,segment of,The company dominates this segment of the market.,,true,0.98,segment of 是固定搭配,
+batch,n.,of,batch of,a batch of visitors,,true,0.97,batch of 是固定搭配,
+cluster,n.,of,cluster of,a cluster of grapes,,true,0.98,cluster of 是固定搭配,
+starve,v.,to,starve to,She's starving herself to try to lose weight.,to+动词，可能是不定式,false,0.99,to 是不定式符号,from
+array,n.,of,array of,This library contains an impressive array of books on every subject.,,true,0.98,array of 是固定搭配,
+realm,n.,of,realm of,His ambitions are beyond the realms of possibility.,,true,0.98,realm of 是固定搭配,
+notable,a.,for,notable for,Sled dogs are notable for their stamina.,,true,0.95,notable for 是固定搭配,
+layman,n.,with,layman with,Doctors sometimes confuse laymen with their jargon.,,false,0.97,with 是介词，但非固定搭配,by
+outset,n.,of,outset of,"At the outset of his career, he was full of ambition but not anymore.",,true,0.98,outset of 是固定搭配,
+inscribe,vt.,with,inscribe with,I told the jeweler to inscribe the ring with my name.,,true,0.96,inscribe with 是固定搭配,
+prelude,n.,to,prelude to,The bankruptcy of several small firms was the prelude to general economic collapse.,,true,0.98,prelude to 是固定搭配,
+scribble,v.,with,scribble with,①The child loves to scribble with a pencil.,,true,0.95,scribble with 是固定搭配,
+curve,n.,of,curve of,Curves of different stocks indicate the trend of their rising and declining.,,true,0.97,curve of 是固定搭配,
+curl,n.,of,curl of,Curls of hair fell over her shoulders.,,true,0.97,curl of 是固定搭配,
+coil,n.,of,coil of,Hold the coil of rope in your hand.,,true,0.98,coil of 是固定搭配,
+invert,vt.,to,invert to,The magician inverted the bag to show it was empty.,,false,0.99,to 是不定式符号,into
+induce,vt.,to,induce to,Adam and Eve were induced to eat the Forbidden Fruit by Satan.,,false,0.9,to是不定式,
+revenge,n.,for,revenge for,Hamlet was seeking revenge for his father's murder.,,true,0.95,revenge for是固定搭配,
+impulse,n.,to,impulse to,Gerry couldn't resist the impulse to skip work and go down to the beach.,,true,0.9,impulse to是固定搭配,
+outlet,n.,of,outlet of,The outlet of a water pipe was blocked.,,false,0.9,of属于outlet,
+trench,n.,for,trench for,Workers dug a trench for gas lines.,,false,0.9,for属于trench,
+denounce,vt.,of,denounce of,The president's speech denounced the killing of hostages by the terrorists.,,false,0.9,of属于denounce,
+clamp,vt.,to,clamp to,Simon finished dialing and clamped the phone to his ear.,,true,0.95,clamp to是固定搭配,
+banner,n.,with,banner with,The marchers carried banners with the words “No Nuclear Weapons”.,,false,0.9,with属于banner,
+dictate,v. /n.,to,dictate to,The boss is dictating a letter to her secretary right now. // He cannot write but he can dictate. He dictated how everything should be done.,,true,0.95,dictate to是固定搭配,
+renounce,vt.,to,renounce to,He renounced his claim to the property.,,false,0.9,to是不定式,
+retreat,vi.,to,retreat to,"The soldiers had to retreat when they were beaten in battle. He saw her and retreated, too shy to speak to her.",,true,0.95,retreat to是固定搭配,
+discord,n.,of,discord of,Various discords have arisen over this question. The discord of his music was hard on the ear.,,false,0.9,of属于discord,
+sane,a.,of,sane of,No sane person would accept a high-level job there. take a sane view of the situation,,false,0.9,of属于sane,
+drift,vi.,for,drift for,"I think I'll drift around for a few years, then maybe try to find a job.",,false,0.9,for是状语,
+dilute,vt.,with,dilute with,The nurse diluted the drug with saline water.,,true,0.95,dilute with是固定搭配,
+glide,vi.,to,glide to,The plane glided to a halt just short of the control tower.,,false,0.9,to是状语,
+discount,n. vt.,for,discount for,They give 10% discount for cash payment.,,true,0.9,discount for是固定搭配,
+repay,vt.,with,repay with,"As she has always been so good to me, I will repay her with kindness.",,true,0.95,repay with是固定搭配,
+flatter,vt.,with,flatter with,Most inferiors flattered their superiors with an exception of Mr. Parkson.,,false,0.9,with属于flatter,
+swindle,vt.,of,swindle of,swindle sb. out of sth.,,true,0.95,swindle of是固定搭配,
+greed,n.,for,greed for,His greed for money was his ruin.,,true,0.95,greed for money 固定搭配,
+grumble,v.,about,grumble about,Why grumble at me about your own stupid mistakes?,,true,0.9,grumble about sth 固定搭配,
+vaccinate,vt.,against,vaccinate against,She was vaccinated against smallpox as a child.,,true,0.98,vaccinate against 固定搭配,
+stern,a.,to,stern to,The police are planning sterner measures to combat crime.,,false,0.9,stern to measures 非固定搭配,to
+simplify,vt.,to,simplify to,Simplify the story to make it easier to understand.,to+动词，可能是不定式,false,0.9,simplify to sth 非固定搭配,to
+auction,vt.,for,auction for,The costumes from the movie are to be auctioned for charity.,,true,0.95,auction for charity 固定搭配,
+patron,n.,for,patron for,A number of patrons were waiting for tables at the restaurant.,,false,0.85,patron for tables 非固定搭配,at
+subsidy,n.,for,subsidy for,Food subsidies are necessary for keeping down the price of dairy products and bread.,,true,0.95,subsidy for products 固定搭配,
+stack,n.,of,stack of,a stack of hay,,true,0.98,stack of hay 固定结构,
+exempt,vt.,from,exempt from,His identity of a foreign official exempted him from the customs duties for these basic necessities.,,true,0.98,exempt from duties 固定搭配,
+lobby,n.,against,lobby against,The clean-air lobby are/is against the plans for the new factory.,,true,0.9,lobby against plans 固定搭配,
+cue,n.,for,cue for,The fall in the interest rates may be a cue for an upturn in consumer spending.,,true,0.9,cue for upturn 固定搭配,
+spur,n.,for,spur for,Ambition is an excellent spur for the young.,,true,0.9,spur for young 固定搭配,
+affirm,vt.,of,affirm of,The famous singer affirmed rumors of an attack.,,false,0.8,affirm rumors of 非固定搭配,of
+lever,n.,of,lever of,He is repairing the brake lever of an automobile.,,false,0.9,lever of automobile 非固定搭配,of
+tow,vt.,to,tow to,We have to tow that car to the nearest garage.,,false,0.9,tow to garage 非固定搭配,to
+sigh,n.,of,sigh of,She breathed a sigh of relief.,,true,0.98,sigh of relief 固定搭配,
+bestow,vt.,upon,bestow upon,He bestowed great honors upon the hero.,,true,0.98,bestow upon hero 固定搭配,
+splash,v.,into,splash into,Water splashed into the bucket from the tap.,,false,0.9,splash into bucket 非固定搭配,into
+spray,v.,with,spray with,She sprayed herself with perfume.,,true,0.95,spray with perfume 固定搭配,
+lash,v.,to,lash to,The oars were lashed to the sides of the boat.,,false,0.9,介词属于名词,to
+fling,vt.,about,fling about,Don't fling your clothes about on the chair; hang them up.,,true,0.95,固定搭配,
+tribute,n.,to,tribute to,The government paid tribute to Dr. Sun Yatsen by naming the city in which he was born after him.,,true,0.9,固定搭配,
+ample,a.,for,ample for,We have ample money for the journey.,,true,0.9,固定搭配,
+monument,n.,to,monument to,This monument was built to commemorate the unity of the country.,,false,0.9,介词属于动词,to
+mourn,v.,of,mourn of,The whole nation mourned the death of the much-loved leader.,,false,0.9,介词属于动词,for
+miserable,a.,for,miserable for,The lady felt miserable for months after she got divorced.,,true,0.9,固定搭配,
+zeal,n.,for,zeal for,He shows great zeal for knowledge.,,true,0.9,固定搭配,
+gut,n.,to,gut to,"The boss was making a terrible mistake, but no one had the guts to tell him.",to+动词，可能是不定式,true,0.9,固定搭配,
+senior,a.,of,senior of,He is a senior member of the board.,,false,0.9,介词属于名词,to
+inject,vt.,with,inject with,The nurse is injecting the patient with penicillin.,,true,0.95,固定搭配,
+qualitative,a.,of,qualitative of,a qualitative study of educational services,,false,0.9,介词属于名词,of
+quantify,vt.,of,quantify of,It is difficult to quantify the value of space exploration.,,true,0.9,固定搭配,
+trifle,n.,of,trifle of,"He is always worrying about trifles, losing sight of his main objectives.",,true,0.9,固定搭配,
+core,n.,of,core of,Let's get to the core of the matter.,,true,0.9,固定搭配,
+flesh,n.,of,flesh of,The flesh of the peach was sweet and juicy.,,true,0.9,固定搭配,
+grin,vi./n.,from,grin from,"Seeing his stocks on the rise, he was grinning from ear to ear.",,true,0.9,固定搭配,
+echo,n.,with,echo with,The hall echoed with laughter and stamping feet.,,true,0.9,固定搭配,
+suck,v.,from,suck from,Plants suck up moisture from the soil.,,true,0.9,固定搭配,
+grateful,a.,for,grateful for,I am very grateful for all you have done to direct my academic program.,,true,0.9,固定搭配,
+gratitude,n.,for,gratitude for,Take this in token of my gratitude for all your help.,,true,0.95,固定搭配gratitude for,
+screw,vt.,to,screw to,The table legs are screwed to the floor.,,false,0.9,介词to属动词短语,
+quest,n.,of,quest of,in quest of,,true,0.9,固定搭配quest of,
+pledge,n.,to,pledge to,Eisenhower fulfilled his election pledge to end the war in Korea.,,true,0.95,固定搭配pledge to,
+swear,v.,of,swear of,Don't swear in front of the children.,,false,0.9,swear后无介词,
+oath,n.,of,oath of,Obama took the oath of office as the 44th President of the United States.,,true,0.95,固定搭配oath of,
+ritual,n.,of,ritual of,the ritual of an inauguration,,true,0.9,固定搭配ritual of,
+sheer,a.,from,sheer from,The rock rises sheer from the water.,,true,0.9,固定搭配sheer from,
+scant,a.,to,scant to,He paid scant attention to what was said.,,true,0.9,固定搭配scant to,
+envisage,vt.,of,envisage of,Nobody can envisage the consequences of a nuclear war.,,false,0.85,envisage后无of,
+detrimen,n.,to,detrimen to,Smoking is considered a detriment to good health.,,true,0.95,固定搭配detriment to,
+grind,vt.,for,grind for,Can you grind some coffee for me? // Slaves were mercilessly ground down by slave holders.,,false,0.8,grind后无for,
+thrust,v.,into,thrust into,She thrust a letter into my hand. // He thrust at his opponent with his sword.,,true,0.95,固定搭配thrust into,
+toil,n.,of,toil of,The wealth comes from the toil of the masses.,,true,0.9,固定搭配toil of,
+deter,vt.,from,deter from,A new program has been designed to deter kids from experimenting with drugs.,,true,0.95,固定搭配deter from,
+absolve,vt.,from,absolve from,The captain is absolved from all blame and responsibility for the shipwreck.,,true,0.95,固定搭配absolve from,
+lumber,vi.,to,lumber to,"Mrs. Moffat lumbered over to us, complaining about her arthritis.",,false,0.85,lumber后无to,
+bluff,v.,into,bluff into,They bluffed her into making concessions.,,true,0.9,固定搭配bluff into,
+preface,n.,with,preface with,He prefaced the diaries with a short account of how they were discovered.,,true,0.9,固定搭配preface with,
+tick,n.,of,tick of,He sat listening to the tick of the grandfather clock.,,true,0.9,固定搭配tick of,
+embargo,vt.,to,embargo to,They embargoed oil shipments to the U.S.,,false,0.95,to是不定式,on
+dock,n.,for,dock for,The ship is in dock for repairs.,,false,0.98,for是名词修饰,for
+legacy,n.,of,legacy of,She left us a legacy of a million dollars.,,true,0.99,表示所属的固定结构,
+loaf,n.,of,loaf of,a loaf of crusty bread,,true,0.99,表示构成的固定结构,
+flake,n.,of,flake of,Large flakes of snow began swiftly to fall.,,true,0.98,表示构成的固定结构,
+crab,n.,about,crab about,He's been crabbing about the weather all afternoon.,,false,0.97,about是副词修饰,about
+subdue,vt.,of,subdue of,Napoleon subdued much of Europe.,,false,0.96,of是介词误用,in
+smear,vt.,with,smear with,smear bread with butter,,true,0.99,表示工具的固定搭配,
+bust,n.,of,bust of,bust of Lincoln,,true,0.99,表示所属的固定结构,
+herald,vt.,of,herald of,One falling leaf heralds the coming of autumn.,,true,0.98,表示象征的固定搭配,
+streak,n.,of,streak of,She had a few streaks of grey in her black hair.,,true,0.99,表示构成的固定结构,
+intercourse,n.,with,intercourse with,They have regular intercourse with their neighbors.,,true,0.98,表示关系的固定搭配,
+banquet,n.,to,banquet to,They held a banquet to celebrate the victory.,,false,0.95,to是不定式,to
+companionship,n.,of,companionship of,The companionship of her dog kept her company.,,true,0.99,表示所属的固定结构,
+gateway,n.,to,gateway to,The internet is a gateway to information.,,true,0.99,表示入口的固定搭配,
+cornerstone,n.,of,cornerstone of,Trust is the cornerstone of any relationship.,,true,0.99,表示构成的固定结构,
+groundwork,n.,for,groundwork for,The groundwork for the project was laid last year.,,true,0.99,表示目的的固定搭配,
+parting,a.,of,parting of,The parting of the waters was a miracle.,,true,0.98,表示构成的固定结构,
+fore,a./ad.,of,fore of,The fore of the ship is the front part.,,false,0.97,of是名词修饰,of
+forth,ad.,into,forth into,He stepped forth into the room.,,false,0.96,into是副词修饰,into
+underside,n.,of,underside of,The underside of the boat was covered in barnacles.,,true,0.95,名词+of表所属,
+clockwise,ad.,to,clockwise to,Turn the knob clockwise to open the door.,,false,0.9,to是不定式,
+hind,a.,of,hind of,The hind legs of the horse are strong.,,true,0.95,名词+of表所属,
+gust,n.,of,gust of,A gust of wind blew the door open.,,true,0.95,名词+of表构成,
+optimal,a.,for,optimal for,The optimal temperature for this reaction is 30°C.,,true,0.95,形容词+for表适用,
+homebound,a.,to,homebound to,The homebound students returned to their families.,,false,0.9,to是不定式,
+homecoming,n.,of,homecoming of,The homecoming of the soldiers was celebrated with a parade.,,true,0.95,名词+of表所属,
+site,n.,of,site of,The site of the new hospital is near the river.,,true,0.95,名词+of表地点,
+skyline,n.,of,skyline of,The skyline of New York is famous.,,true,0.95,名词+of表所属,
+redevelopment,n.,of,redevelopment of,The redevelopment of the old district has improved the area.,,true,0.95,名词+of表所属,
+dome,n.,of,dome of,The dome of the building is made of glass.,,true,0.95,名词+of表所属,
+saloon,n.,for,saloon for,The saloon is used for meetings.,,false,0.9,for是用途状语,
+chamber,n.,for,chamber for,The chamber is used for private meetings.,,false,0.9,for是用途状语,
+funfair,n.,of,funfair of,The funfair was full of people.,,false,0.9,of是所属关系,of
+aisle,n.,to,aisle to,She walked down the aisle to the stage.,,false,0.9,to是方向状语,
+foyer,n.,with,foyer with,The foyer was crowded with people.,,false,0.9,with是伴随状语,
+porch,n.,with,porch with,The porch was decorated with flowers.,,false,0.9,with是伴随状语,
+attic,n.,of,attic of,The attic was full of old furniture.,,true,0.95,名词+of表所属,
+landing,n.,with,landing with,The landing was decorated with paintings.,,false,0.9,with是伴随状语,
+banister,n.,of,banister of,The banister was made of wood.,,true,0.95,名词+of表构成,
+cellar,n.,to,cellar to,The cellar was used to store wine.,,false,0.95,介词属于名词,in
+depot,n.,to,depot to,The depot was used to store goods.,,false,0.95,介词属于名词,in
+warehouse,n.,of,warehouse of,The warehouse was full of goods.,,true,0.98,名词+of表示构成,
+labyrinth,n.,of,labyrinth of,The labyrinth of corridors was confusing.,,true,0.98,名词+of表示构成,
+barn,n.,to,barn to,The barn was used to store hay.,,false,0.95,介词属于名词,in
+hostel,n.,with,hostel with,The hostel was popular with backpackers.,,true,0.98,名词+with表示使用者,
+booth,n.,for,booth for,The booth was used for phone calls.,,true,0.98,名词+for表示用途,
+signpost,n.,to,signpost to,The signpost pointed to the nearest town.,,true,0.98,名词+to表示方向,
+shaft,n.,of,shaft of,The shaft of the pole was made of wood.,,true,0.98,名词+of表示构成,
+respiration,n.,for,respiration for,Respiration is essential for life.,,false,0.95,介词属于名词,to
+planter,n.,with,planter with,The planter was filled with soil and seeds.,,true,0.98,名词+with表示内容,
+thoroughbred,n./a.,with,thoroughbred with,The horse was a thoroughbred with a proud lineage.,,true,0.98,名词+with表示伴随,
+reed,n.,to,reed to,The reed was used to make a flute.,to+动词，可能是不定式,false,0.95,介词属于名词,for
+herb,n.,to,herb to,She added fresh herbs to the soup.,,false,0.95,介词属于名词,to
+vineyard,n.,of,vineyard of,The vineyard was full of ripe grapes.,,true,0.98,名词+of表示构成,
+orchard,n.,of,orchard of,The orchard was full of apples.,,true,0.98,名词+of表示构成,
+overgrown,a.,with,overgrown with,The garden was overgrown with weeds.,,true,0.98,名词+with表示内容,
+fell,vt.,with,fell with,They fell the tree with an axe.,,false,0.95,介词属于动词,with
+bud,n.,into,bud into,The bud opened into a beautiful flower.,,false,0.95,介词属于动词,into
+bouquet,n.,of,bouquet of,She received a bouquet of roses.,,true,0.98,名词+of表示构成,
+cane,n.,to,cane to,He used a cane to walk.,to+动词，可能是不定式,false,0.95,to是不定式,
+trunk,n.,to,trunk to,The elephant used its trunk to pick up food.,,false,0.95,to是不定式,
+phoenix,n.,from,phoenix from,The phoenix rose from the ashes.,,true,0.98,固定搭配,
+rosy,a.,from,rosy from,Her cheeks were rosy from the cold.,,true,0.97,固定搭配,
+blonde,n.,into,blonde into,The blonde walked into the room.,,false,0.95,介词属名词,
+receptive,a.,to,receptive to,She was receptive to new suggestions.,,true,0.99,固定搭配,
+Dutch,a.,for,Dutch for,The Dutch are known for their windmills.,,true,0.98,固定搭配,
+aborigine,n.,of,aborigine of,The aborigine told stories of his ancestors.,,true,0.97,固定搭配,
+Czar,n.,for,Czar for,The Czar ruled Russia for many years.,,true,0.98,固定搭配,
+townsfolk,n.,for,townsfolk for,The townsfolk gathered for the festival.,,false,0.95,介词属名词,
+forefather,n.,for,forefather for,Our forefathers fought for freedom.,,true,0.98,固定搭配,
+mate,n.,from,mate from,He's my mate from school.,,false,0.95,介词属名词,
+unisex,a.,for,unisex for,The unisex bathroom is for everyone.,,true,0.98,固定搭配,
+folly,n.,of,folly of,The folly of war is obvious.,,true,0.97,固定搭配,

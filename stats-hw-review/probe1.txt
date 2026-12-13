@@ -1,0 +1,298 @@
+=== MEMBERS ===
+  [Content_Types].xml                                               1788
+  _rels/.rels                                                        734
+  docProps/core.xml                                                  676
+  docProps/app.xml                                                   673
+  word/document.xml                                                88894
+  word/_rels/document.xml.rels                                      2157
+  word/styles.xml                                                 349574
+  word/stylesWithEffects.xml                                      438131
+  word/settings.xml                                                 2535
+  word/webSettings.xml                                               438
+  word/fontTable.xml                                                2811
+  word/theme/theme1.xml                                            10939
+  customXml/item1.xml                                                262
+  customXml/_rels/item1.xml.rels                                     295
+  customXml/itemProps1.xml                                           354
+  word/numbering.xml                                                5513
+  word/media/image1.png                                            65159
+  word/media/image2.png                                            45529
+  word/media/image3.png                                            44417
+  word/media/image4.png                                            24122
+  word/media/image5.png                                            31969
+  word/media/image6.png                                            42356
+  word/media/image7.png                                           102017
+  docProps/thumbnail.jpeg                                           8324
+
+=== word/document.xml ===
+P001|作业一
+P002|班级：__________　姓名：__________　学号：__________
+P003|下面的表和图都是用 Excel 整理的，图放在每一小问的后面。
+P004|一、分类数据的整理与可视化
+P005|1. 频数分布表
+P006|先把 6 个窗口的男女生人数分别加起来，再算频率和累积频率，按下表排。
+P007|窗口类型
+P008|频数（人）
+P009|频率（%）
+P010|累积频率（%）
+P011|特色粉面
+P012|30
+P013|25.0
+P014|25.0
+P015|中式快餐
+P016|30
+P017|25.0
+P018|50.0
+P019|清真窗口
+P020|15
+P021|12.5
+P022|62.5
+P023|麻辣香锅
+P024|15
+P025|12.5
+P026|75.0
+P027|轻食沙拉
+P028|15
+P029|12.5
+P030|87.5
+P031|风味小吃
+P032|15
+P033|12.5
+P034|100.0
+P035|合计
+P036|120
+P037|100.0
+P038|—
+P039|特色粉面和中式快餐都是 30 人，各占四分之一，排在前两位；剩下四个窗口都是 15 人，各占 12.5%。
+P040|2. 帕累托图
+P041|
+      img embed=rId9 name=None descr=
+P042|图1　各窗口就餐人数帕累托图
+P043|柱形按人数从多到少排，折线是累积频率。前两个窗口合计 60 人，占 50%，到第三根柱子时累积到 62.5%。因为第三名有四家并列（都是 15 人），所以“前三类”取哪一家都行，累计都是 75 人、62.5%。
+P044|折线在第二根柱子之后明显变缓，说明除了前两个窗口，其余四个窗口的吸引力差不多，并没有出现少数窗口占掉大部分客流的典型帕累托结构。
+P045|3. 饼图
+P046|
+      img embed=rId10 name=None descr=
+P047|图2　各窗口就餐人数占比
+P048|饼图看起来更直观：两个大扇形各占四分之一，四个小扇形各占 12.5%，整个圆分得比较均匀，没有哪个窗口特别挤或者特别冷清。
+P049|4. 列联表与簇状条形图
+P050|窗口类型
+P051|男生（人）
+P052|女生（人）
+P053|合计（人）
+P054|特色粉面
+P055|12
+P056|18
+P057|30
+P058|中式快餐
+P059|18
+P060|12
+P061|30
+P062|清真窗口
+P063|8
+P064|7
+P065|15
+P066|轻食沙拉
+P067|3
+P068|12
+P069|15
+P070|麻辣香锅
+P071|9
+P072|6
+P073|15
+P074|风味小吃
+P075|5
+P076|10
+P077|15
+P078|合计
+P079|55
+P080|65
+P081|120
+P082|
+      img embed=rId11 name=None descr=
+P083|图3　不同性别学生在各窗口的就餐人数
+P084|男生 55 人、女生 65 人，女生略多一些。
+P085|男生里选中式快餐的最多，18 人，占男生的 32.7%，其次是特色粉面 12 人、麻辣香锅 9 人，轻食沙拉只有 3 人。女生里选特色粉面的最多，18 人，占女生的 27.7%，中式快餐和轻食沙拉各 12 人。
+P086|差别比较明显的是轻食沙拉（男生 3 人、女生 12 人）和麻辣香锅（男生 9 人、女生 6 人），但其余窗口男女相差大多在 3～9 人之间。所以说性别对窗口选择有影响，但还不至于起决定作用，最多算是有一定偏好。
+P087|二、数值数据的分组与直方图
+P088|1. 分组
+P089|40 个成绩先排序，最小 59 分、最大 94 分，极差 35 分。按经验一般分 5～8 组，这里取组距 5 分、分 8 组，从 55 分起，依次是 55～60、60～65、……、90～95。
+P090|成绩都是整数，相邻组限首尾相接也不会搞混，规定上限不在本组内，比如 65 分算进 65～70 这一组。
+P091|2. 频数分布表
+P092|组别（分）
+P093|频数（人）
+P094|频率（%）
+P095|向上累积频数
+P096|向上累积频率（%）
+P097|55～60
+P098|1
+P099|2.5
+P100|1
+P101|2.5
+P102|60～65
+P103|3
+P104|7.5
+P105|4
+P106|10.0
+P107|65～70
+P108|5
+P109|12.5
+P110|9
+P111|22.5
+P112|70～75
+P113|6
+P114|15.0
+P115|15
+P116|37.5
+P117|75～80
+P118|9
+P119|22.5
+P120|24
+P121|60.0
+P122|80～85
+P123|6
+P124|15.0
+P125|30
+P126|75.0
+P127|85～90
+P128|6
+P129|15.0
+P130|36
+P131|90.0
+P132|90～95
+P133|4
+P134|10.0
+P135|40
+P136|100.0
+P137|合计
+P138|40
+P139|100.0
+P140|—
+P141|—
+P142|3. 直方图
+P143|
+      img embed=rId12 name=None descr=
+P144|图4　40 名学生统计学成绩分布
+P145|4. 分布特征
+P146|集中趋势：均值 77.12 分，中位数 77 分，众数组是 75～80 分（9 人），三个数几乎重合，中心位置就在 77 分附近。
+P147|离散程度：极差 35 分，标准差 9.15 分，变异系数 9.15/77.12 ≈ 11.9%，有波动但不算大。
+P148|偏态：均值比中位数高一点点，偏度系数约 −0.10，直方图整体接近对称、略微左偏。左边 59 分那个学生把尾巴拉长了一些，右边 90 分以上的又有 4 个人，所以两头都不算薄，大致是中间高、两边低的样子。
+P149|5. 对班级水平的评价
+P150|60 分以上的占 97.5%，只有 1 人不及格；75 分以上的占 60%，85 分以上有 10 人。整体算中等偏上，多数人掌握了基本内容。不过最低分和平均分差了 18 分，标准差 9.15 也不小，说明班里的差距还是存在的，低分的同学需要单独补一补。
+P151|三、多组数值数据的箱线图分析
+P152|1. 五数概括
+P153|专业
+P154|最小值
+P155|Q1
+P156|中位数
+P157|Q3
+P158|最大值
+P159|IQR
+P160|1.5倍IQR内限
+P161|异常值
+P162|经济学
+P163|65
+P164|71.0
+P165|77.0
+P166|80.5
+P167|85
+P168|9.5
+P169|56.75～94.75
+P170|无
+P171|金融学
+P172|70
+P173|74.0
+P174|79.0
+P175|83.5
+P176|88
+P177|9.5
+P178|59.75～97.75
+P179|无
+P180|计算机
+P181|60
+P182|67.0
+P183|72.0
+P184|75.5
+P185|80
+P186|8.5
+P187|54.25～88.25
+P188|无
+P189|汉语言文学
+P190|53
+P191|59.0
+P192|64.0
+P193|69.0
+P194|73
+P195|10.0
+P196|44.00～84.00
+P197|无
+P198|超出 Q1 − 1.5IQR 或 Q3 + 1.5IQR 的点算异常值。
+P199|2. 并列箱线图
+P200|
+      img embed=rId13 name=None descr=
+P201|图5　四个专业入学测试成绩箱线图（三角形是均值）
+P202|3. 三个方面的比较
+P203|中位数：金融学 79 > 经济学 77 > 计算机 72 > 汉语言文学 64。金融学和经济学在第一档，计算机居中，汉语言文学明显低一截。
+P204|离散程度：四个专业的 IQR 都在 8.5～10 之间，中间一半学生的跨度差不多。汉语言文学的箱体最低，下须从 59 一直伸到 53；金融学的箱体最高，上下须也基本对称，成绩最齐整。
+P205|偏态：拿“中位数到 Q3”和“中位数到 Q1”比，经济学是 3.5 对 6.0，金融学 4.5 对 5.0，计算机 3.5 对 5.0，都是左边稍长，属于轻微左偏；汉语言文学 5.0 对 5.0，基本对称。四个专业整体都接近对称。
+P206|4. 极端分数风险
+P207|按 1.5 倍 IQR 判，四个专业都没有超出内限的异常值。但从箱体位置和下须看，汉语言文学中位数最低（64）、下须最低（53 分）、IQR 又最大（10.0），出现极端低分的可能性最大；金融学中位数 79、下须止于 70 分，风险最小。高分这一头，四个专业的上须分别到 85、88、80、73 分，都没有离群点，所以冒出特别高分的机会也不大。
+P208|四、双变量关系的散点图分析
+P209|
+      img embed=rId14 name=None descr=
+P210|图6　每周学习时长与期末成绩散点图
+P211|点大体沿着一条从左下到右上的斜线分布，没有明显的转弯或者散成一团。
+P212|形态上是线性的；方向上学习时间越长成绩越高，是正相关；程度上 r ≈ 0.99，非常接近 1，属于高度正相关。拟合出来的直线是 y = 48.68 + 4.96x，也就是每多学 1 小时，成绩平均高 5 分左右。
+P213|“只要学习时间够长，成绩就一定高”这个说法不太站得住脚：
+P214|第一，相关不等于因果。图只能说明两者一起变，不能证明是多学导致了高分，效率、基础、方法这些都没在图里。
+P215|第二，同样时长的人成绩并不一样。比如 5 小时的有 72 分也有 75 分，3 小时的有 62 分也有 65 分，个体差异还是明显的。
+P216|第三，“一定”太绝对了。说“时间越长，成绩倾向于越高”可以，说“一定高”就过头了。
+P217|五、多维度对比的雷达图分析
+P218|
+      img embed=rId15 name=None descr=
+P219|图7　三个班级综合素质雷达图
+P220|班级
+P221|学业成绩
+P222|社会实践
+P223|文体活动
+P224|志愿服务
+P225|团队协作
+P226|平均分
+P227|标准差
+P228|甲班
+P229|85
+P230|75
+P231|82
+P232|78
+P233|80
+P234|80.0
+P235|3.81
+P236|乙班
+P237|90
+P238|70
+P239|72
+P240|68
+P241|85
+P242|77.0
+P243|9.85
+P244|丙班
+P245|78
+P246|88
+P247|85
+P248|90
+P249|76
+P250|83.4
+P251|6.15
+P252|甲班五条边差不多长，形状最接近正五边形；乙班明显往外凸出去一块（学业、团队），另外几块凹进来；丙班的图形整体偏向右下方，社会实践和志愿服务那一边最突出。
+P253|甲班：学业 85 最高，社会实践 75 最低，五个维度相差 10 分，比较稳。
+P254|乙班：学业 90、团队协作 85 很突出，但志愿服务只有 68，文体活动 72，偏科比较厉害。
+P255|丙班：志愿服务 90、社会实践 88、文体活动 85 都靠前，学业 78 和团队协作 76 相对弱一些。
+P256|均衡性看标准差：甲班 3.81、丙班 6.15、乙班 9.85，极差也分别是 10、14、22 分。所以甲班发展最均衡，乙班最不均衡。
+P257|六、图表辨析与优化
+P258|问题主要出在纵轴上。起点设成 800，850 到 950 只差 100 件，却几乎占满整个绘图区，看着像翻倍，其实上半年只增长了 (950 − 850)/850 ≈ 11.8%。
+P259|这样做违背了几条原则：图形大小应与数据大小成比例，柱高要从零基线量起；图表要如实反映数据，不能靠截断坐标轴制造误导性的比较；柱形图本来就不适合这样处理。
+P260|改法：纵轴从 0 开始，让 100 件的差距如实显示；重点是看趋势的话就换成折线图，横轴 1～6 月、纵轴销量，点上标数值；标题写清“1—6 月销量”，可以把 11.8% 的增长率也标上，既直观又不失真。
+
+=== RELS ===
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/><Relationship Id="rId4" Type="http://schemas.microsoft.com/office/2007/relationships/stylesWithEffects" Target="stylesWithEffects.xml"/><Relationship Id="rId5" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/settings" Target="settings.xml"/><Relationship Id="rId6" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/webSettings" Target="webSettings.xml"/><Relationship Id="rId7" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/fontTable" Target="fontTable.xml"/><Relationship Id="rId8" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme" Target="theme/theme1.xml"/><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXml" Target="../customXml/item1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/numbering" Target="numbering.xml"/><Relationship Id="rId9" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image1.png"/><Relationship Id="rId10" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image2.png"/><Relationship Id="rId11" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image3.png"/><Relationship Id="rId12" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image4.png"/><Relationship Id="rId13" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image5.png"/><Relationship Id="rId14" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image6.png"/><Relationship Id="rId15" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image7.png"/></Relationships>

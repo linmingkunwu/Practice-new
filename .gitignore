@@ -400,8 +400,11 @@ htmlcov/
 !.env.example
 
 # --- 编辑器 / IDE ---
-.idea/          # PyCharm
-# .vscode/      # 如需共享 VS Code 配置，可取消注释并按需保留 settings.json
+# 注意: .gitignore 不支持行内注释——`/dir/  # 说明` 会把注释也当作模式，
+# 导致目录实际未被忽略。说明必须独占一行。
+.idea/
+# .vscode/ 如需共享 VS Code 配置，可删除下面一行并按需保留 settings.json
+.vscode/
 
 # --- 生成输出 ---
 output/
@@ -412,3 +415,81 @@ output/
 # Windows
 Thumbs.db
 ehthumbs.db
+
+# ========================================================
+# 本地工作区整理（2026-10-25）
+# 下列内容仅保留在本机，不纳入公开仓库
+# ========================================================
+
+# --- 本地杂物 / 安装包 / 一次性脚本 ---
+_gcc16/
+_pwsh-msi/
+erwelmna.png
+Git.code-workspace
+_reorg_bili.py
+
+# --- 暂不公开的个人项目（本地保留） ---
+bilibili-transcripts/
+chaoxing-helper/
+
+# --- 第三方独立仓库副本（自身带 .git，勿嵌套提交） ---
+plugins/
+
+# --- 大体积游戏模组数据（约 48 GB） ---
+rimworld/
+
+# --- 含个人数据，仅保留本地；docgen 的生成脚本可提交 ---
+docgen/report_content.json
+docgen/survey_data.json
+
+# --- 本地工具生成的插件清单 ---
+plugin-candidates.json
+
+# --- pcl-patch: 仅提交源码与说明，忽略二进制与构建产物 ---
+pcl-patch/*.exe
+pcl-patch/work/
+pcl-patch/tool/bin/
+pcl-patch/tool/obj/
+
+# --- wsl-config: 忽略运行日志与本机 PATH 备份 ---
+wsl-config/*log*.txt
+wsl-config/PATH-*.txt
+# ===== English Vocabulary Lab：本机运行配置、备份与构建产物 =====
+# 54 个 Chrome 测试配置（约 5 万个文件，仅本机使用，不入库）
+english-vocab-lab/p-*/
+# 教材备份（ZIP/JSON/JPG，约 1.1GB）
+english-vocab-lab/backup/
+# 截图与测试产物
+english-vocab-lab/test-shots/
+# 审计用页面图（报告与 CSV 保留，图片按需重导）
+english-vocab-lab/audit/pages/
+english-vocab-lab/*.zip
+english-vocab-lab/node_modules/
+# 单文件构建产物，用 build.sh 重新生成
+english-vocab-lab/English-Vocabulary-Lab.html
+# 工作区记忆与根级截图
+.workbuddy/
+test-shots/
+english-vocab-lab/p[0-9][0-9][0-9]*/
+english-vocab-lab/audit/audit-raw.json
+
+# ===== jmeter-lab：本机 JMeter 发行包与运行输出 =====
+jmeter-lab/apache-jmeter-5.6.3/
+jmeter-lab/logs/
+jmeter-lab/results/
+
+# ===== 整理隔离区与项目中间产物：仅本机保留，不入库 =====
+_organize_review/
+english-vocab-lab/p1/_archive/
+english-vocab-lab/p1/tmp/
+
+# ===== 2026-12-13 仓库整理 =====
+# 审查用裁切页面图（1185 张 JPG，约 768 MB，本机重导即可，绝不入库）
+english-vocab-lab/audit/review/
+
+# 一次性诊断脚本（用完即弃，保留在本机排查用）
+wsl-config/_diag-*.ps1
+
+# 课堂材料：含个人课程作业与政治主题内容，仅本地保留
+zhongdi-class-talk/
+mayuan-survivorship/

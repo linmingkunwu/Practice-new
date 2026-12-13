@@ -1,0 +1,118 @@
+=== MEMBERS ===
+  [Content_Types].xml                                               1738
+  _rels/.rels                                                        734
+  docProps/core.xml                                                  691
+  docProps/app.xml                                                   673
+  word/document.xml                                                32055
+  word/_rels/document.xml.rels                                      1227
+  word/styles.xml                                                 349574
+  word/stylesWithEffects.xml                                      438131
+  word/settings.xml                                                 2535
+  word/webSettings.xml                                               438
+  word/fontTable.xml                                                2811
+  word/theme/theme1.xml                                            10939
+  customXml/item1.xml                                                262
+  customXml/_rels/item1.xml.rels                                     295
+  customXml/itemProps1.xml                                           354
+  word/numbering.xml                                                5513
+  docProps/thumbnail.jpeg                                           8324
+
+=== word/document.xml ===
+P001|应用统计学练习题
+P002|参数估计与假设检验　　班级：__________　姓名：__________　学号：__________
+P003|这次练习一共 8 题，前 4 题参数估计、后 4 题假设检验。区间估计都按课本上“点估计值 ± 边际误差”的做法；假设检验先用拒绝域判断，再算个 p 值核对一下。每道题查表列行的位置都写在“查表”那一步里，最后还有一张汇总表。
+P004|一、参数估计
+P005|第1题　正态总体均值的区间估计（σ已知）
+P006|解：设袋装大米净重 X～N(μ, 12²)，n = 16，x̄ = 502 g，1 − α = 0.95。
+P007|总体标准差 σ 已知，用 z 统计量。α/2 = 0.025，查标准正态分布表：第 D 列第 3 行（z = 1.9、小数位 0.06）对应 0.9750，所以 z(0.025) = 1.96。
+P008|x̄ ± z(α/2)·σ/√n = 502 ± 1.96 × 12/√16 = 502 ± 5.88
+P009|即 (496.12, 507.88)。也就是说，有 95% 的把握认为这批大米的平均净重在 496.12 g 到 507.88 g 之间。
+P010|第2题　总体比例的区间估计（大样本）
+P011|解：p = 128/200 = 0.64，n = 200，1 − α = 0.90。np = 128、n(1 − p) = 72 都大于 5，可以用正态近似。
+P012|α/2 = 0.05。查标准正态分布表：第 B 列第 2 行是 0.9495（z = 1.64），第 C 列第 2 行是 0.9505（z = 1.65），0.95 正好夹在两者中间，取 z(0.05) = 1.645。
+P013|p ± z(α/2)·√[p(1 − p)/n] = 0.64 ± 1.645 × √(0.64 × 0.36/200) = 0.64 ± 0.0558
+P014|置信区间为 (0.5842, 0.6958)，换成百分数就是 58.42%～69.58%。
+P015|第3题　正态总体均值的区间估计（σ未知，小样本）
+P016|解：n = 15，x̄ = 48.2 h，s = 5.1 h，自由度 df = 14。σ 未知又是小样本，改用 t 分布。
+P017|查 t 分布表：第 C 列（双侧 0.05）第 3 行（df = 14），得 2.145。
+P018|x̄ ± t(α/2, n−1)·s/√n = 48.2 ± 2.145 × 5.1/√15 = 48.2 ± 2.8246
+P019|所以平均寿命的 95% 置信区间是 (45.38 h, 51.02 h)。
+P020|第4题　正态总体方差与标准差的区间估计
+P021|解：还是第 3 题的数据，n = 15，s² = 26.01，df = 14。
+P022|查 χ² 分布表：第 C 列（α = 0.025）第 2 行（df = 14）是 26.119，第 B 列（α = 0.975）第 2 行是 5.629。
+P023|(n−1)s²/26.119 ≤ σ² ≤ (n−1)s²/5.629
+P024|364.14/26.119 = 13.94，　364.14/5.629 = 64.69
+P025|方差 σ² 的区间是 (13.94, 64.69)；两端开方，标准差 σ 的区间就是 (3.73 h, 8.04 h)。
+P026|二、假设检验
+P027|第5题　总体均值的双侧 z 检验（大样本）
+P028|解：H₀：μ = 20 mm，H₁：μ ≠ 20 mm，α = 0.05（双侧）。
+P029|z = (x̄ − μ₀)/(s/√n) = (19.8 − 20)/(1.2/√49) = −1.167
+P030|查标准正态分布表，还是第 D 列第 3 行，0.9750 对应 z(0.025) = 1.96，拒绝域是 |z| > 1.96。
+P031||−1.167| < 1.96，没有落进拒绝域，不拒绝 H₀。p 值用 Excel 算出来约 0.243，也远大于 0.05。
+P032|说明工艺改进后零件的平均直径并没有显著变化，仍然可以看作 20 mm。
+P033|第6题　总体均值的左单侧 t 检验（小样本）
+P034|解：厂家声称“平均睡眠不少于 7 小时”，把这个说法放在原假设里：H₀：μ ≥ 7 h，H₁：μ < 7 h，左侧检验，α = 0.05。
+P035|t = (6.6 − 7)/(0.9/√12) = −1.540，df = 11
+P036|查 t 分布表：第 B 列（双侧 0.10，也就是单侧 0.05）第 2 行（df = 11）得 1.796，左侧拒绝域是 t < −1.796。
+P037|−1.540 > −1.796，不拒绝 H₀。p 值约 0.076。所以没有足够的证据推翻厂家的说法。
+P038|第7题　总体方差的右单侧 χ² 检验
+P039|解：H₀：σ² ≤ 0.5 mm²，H₁：σ² > 0.5 mm²，右侧检验，α = 0.05。
+P040|χ² = (n−1)s²/σ₀² = 15 × 0.72/0.5 = 21.60
+P041|查 χ² 分布表：第 D 列（α = 0.05）第 3 行（df = 15）得 24.996。
+P042|21.60 < 24.996，不拒绝 H₀，p 值约 0.119。可以认为加工方差没有超出 0.5 的上限。
+P043|第8题　两总体方差比的右单侧 F 检验
+P044|解：H₀：σ₁² ≤ σ₂²，H₁：σ₁² > σ₂²，右侧检验，α = 0.05。
+P045|F = s₁²/s₂² = 5.6/2.0 = 2.80，df1 = 8，df2 = 10
+P046|查 F 分布表：第 C 列（分母 df = 10）第 2 行（分子 df = 8）得 3.07。
+P047|2.80 < 3.07，不拒绝 H₀，p 值约 0.065。两台设备的加工稳定性看不出显著差别。
+P048|三、查表位置汇总
+P049|题号
+P050|查的表
+P051|列
+P052|行
+P053|读数
+P054|1
+P055|标准正态分布表
+P056|第D列（小数位0.06）
+P057|第3行（1.9）
+P058|0.9750
+P059|2
+P060|标准正态分布表
+P061|第B列（0.04）、第C列（0.05）
+P062|第2行（1.6）
+P063|0.9495、0.9505
+P064|3
+P065|t分布表
+P066|第C列（双侧0.05）
+P067|第3行（df=14）
+P068|2.145
+P069|4
+P070|χ²分布表
+P071|第B列（0.975）、第C列（0.025）
+P072|第2行（df=14）
+P073|5.629、26.119
+P074|5
+P075|标准正态分布表
+P076|第D列（小数位0.06）
+P077|第3行（1.9）
+P078|0.9750
+P079|6
+P080|t分布表
+P081|第B列（单侧0.05）
+P082|第2行（df=11）
+P083|1.796
+P084|7
+P085|χ²分布表
+P086|第D列（0.05）
+P087|第3行（df=15）
+P088|24.996
+P089|8
+P090|F分布表
+P091|第C列（分母df=10）
+P092|第2行（分子df=8）
+P093|3.07
+P094|注：列是从表里最左边一列往右数，A 是第一列；行是从表头往下数，表头算第 1 行。
+
+=== RELS ===
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/><Relationship Id="rId4" Type="http://schemas.microsoft.com/office/2007/relationships/stylesWithEffects" Target="stylesWithEffects.xml"/><Relationship Id="rId5" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/settings" Target="settings.xml"/><Relationship Id="rId6" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/webSettings" Target="webSettings.xml"/><Relationship Id="rId7" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/fontTable" Target="fontTable.xml"/><Relationship Id="rId8" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme" Target="theme/theme1.xml"/><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXml" Target="../customXml/item1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/numbering" Target="numbering.xml"/></Relationships>

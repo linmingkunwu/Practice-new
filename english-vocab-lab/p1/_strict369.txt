@@ -1,0 +1,369 @@
+1	resistant	a.	to	I prefer the plants that are resistant to bad climate.
+2	restrain	vt.	from	①The police had difficulty in restraining the crowd from rushing on to the pitch.
+3	refrain	vi.	from	They appealed to the protesters to refrain from violence.
+4	confine	vt./n.	to	Please confine your remarks to the subject under discussion.
+5	restrict	vt.	to	Speed is restricted to 30 mph in towns.
+6	expose	vt.	to	Keep indoors and don't expose your skin to the sun.
+7	surrender	vi./n.	to	They surrendered to the enemy.
+8	objection	n.	to	① have (no) objection to (doing) sth. (
+9	subjective	a.	of	This is a very subjective judgement of her abilities.
+10	renew	vt.	with	① The annual dinner is a chance to renew acquaintance with old friends.
+11	restore	vt.	to	①I feel quite restored (to health) after my holiday.
+12	recovery	n.	from	①She made a quick recovery from her illness.
+13	continuous	a.	of	The brain needs a continuous supply of blood.
+14	cease	v., n.	for	v. The factory ceased production for lack of capital.
+15	owing	a.	to	There's still over $100 owing to the bank.
+16	delegate	n. / vt.	to	a delegate to a conference
+17	nominate	vt.	for	The film was nominated for several Oscars.
+18	sue	vi. / vt.	for	The rebels were forced to sue for peace.
+19	arrest	vt. / n.	for	He was arrested for shooting on campus.
+20	forbid	vt.	to	The dormitory supervisor forbade the boarders to play loud music.
+21	associate	v. / n. / a.	with	Whisky is usually associated with Scotland.
+22	distinct	a.	from	Mozart's style is quite distinct from Haydn's.
+23	interview	n. / vt.	to	The ambassador refused to give any interviews to journalists or TV men.
+24	considerable	a.	to	I have given considerable thought to the matter.
+25	considerate	a.	of	It is considerate of you to send me a postcard.
+26	aware	a.	of	Most people are aware of the risk when they invest in stocks and shares.
+27	apply	vi. vt.	for	I want to apply for the job.
+28	applicable	a.	to	① This part of the form is not applicable to foreign students.
+29	bid	n. / v.	to	n. ①a desperate bid to free herself from a loveless marriage
+30	abundant	a.	of	①We have abundant proof of his innocence.
+31	conducive	a.	to	Fresh air is conducive to health.
+32	beneficial	a.	to	A balanced diet and a moderate amount of sports are beneficial to health.
+33	feasible	a.	to	It is feasible to apply the computer to language teaching.
+34	emphatic	a.	about	Wilde was emphatic about the importance of being punctual.
+35	sacred	a.	to	Cows are sacred to Hindus.
+36	bless	vt.	with	Fortunately we're both blessed with good health.
+37	vary	vi.	from	Opinions on what success is vary from person to person.
+38	relevant	adj.	to	It's said that a person's fate is relevant to his character.
+39	simultaneous	adj.	of	There will be a simultaneous broadcast of the game on TV and radio.
+40	spontaneous	adj.	of	He made a spontaneous offer of help.
+41	reproach	vt.	for	She reproached me for my lack of foresight.
+42	devise	vt.	for	She devised a method for quicker
+43	device	n.	to	I have fitted a device to my bike which improves the speed.
+44	accordance	n.	with	The skill of commercial negotiations is not always in accordance with textbooks.
+45	infect	vt.	with	In India, more than 5.7 million people are infected with AIDS.
+46	absolute	adj.	for	There is no absolute standard for beauty.
+47	omit	vt.	from	omit an item from a list
+48	decisive	a.	of	Waterloo was the decisive battle of the whole war.
+49	convince	vt.	of	He finally convinced us of his innocence.
+50	shelter	n.	from	Don't take shelter from the rain under a tree when there is thunder and lightning.
+51	confront	vt.	with	The new company was confronted with many difficulties.
+52	compete	vi.	with	Several companies are competing with each other for the contract.
+53	skim	vt.	from	After simmering the meat and vegetables skim the fat from the surface.
+54	react	vi.	to	to act in response to reaction Local residents have reacted angrily to the news.
+55	reaction	n.	to	What's your reaction to the rumors about you?
+56	exclusion	n.	from	His exclusion from the club hurt him very much.
+57	inclusiv	a.	of	The Chinese Football Team consists of 30 people, inclusive of the doctors and the interpreter.
+58	utility	n.	for	This computer is of low utility for the home user.
+59	dedicate	vt.	to	This book is dedicated to my parents.
+60	memorial	a.	to	This statue is a memorial to a great statesman.
+61	debate	n.	with	have a debate (with sb.) (
+62	adapt	vt.	to	①She adapted herself quickly to the new climate.
+63	adjust	vt.	to	Astronauts in flight must adjust themselves to weightlessness.
+64	equip	vt.	with	Buses equipped with air-conditioners charge you more.
+65	conform	vi.	to	Most people willingly conform to the customs of society.
+66	cater	vi.	to	TV programs must cater to/for many different tastes.
+67	pose	vt.	to	pose a threat to
+68	tag	n.	with	All his suitcases were tagged with his name and address.
+69	prompt	vt.	to	The poor boy confessed that it was hunger that prompted him to steal the bread.
+70	instant	a.	of	The flood victims were in instant need of help.
+71	urge	vt.	to	He is continually urging reform. Some people urge that boxing be banned. Brown urged her to reconsider her decision.
+72	trickle	vi.	into	The tears trickled down her cheeks. The audience trickled into the theater in twos.
+73	drip	v.	with	He was dripping with sweat.
+74	fluctuate	vi.	with	The prices of vegetables and fruits fluctuate with the seasons.
+75	mock	vt.	for	She was openly mocked for her skinny body. He made us laugh by mocking the way the teacher spoke.
+76	violate	vt.	of	The construction company violated the terms of the contract.
+77	entertain	v.	to	Mary entertained us to dinner last night.
+78	leisure	n.	for	I have no leisure for playing cards.
+79	acknowledge	vt.	for	a broadcast message acknowledging their responsibility for the bombing
+80	preparation	n.	for	Preparation for a wedding can exhaust a couple.
+81	requirement	n.	for	A requirement for this job is that the applicants should have experience in a related field.
+82	weary	a.	of	The people are growing weary of the war.
+83	temper	vt.	with	Eventually, Williams taught himself to temper anger with humor.
+84	introduction	n.	to	He was shaking her hand before I could finish the introduction. The book is a useful introduction to British geology.
+85	consist	vi.	of	The American Congress consists of the House of Representatives and Senate. Happiness does not consist in how many posses
+86	isolate	vt.	from	Should AIDS patients be isolated from others?
+87	circumstance	n.	to	The circumstances forced me to accept a very low price when I sold the house.
+88	worthy	a.	of	His deed is worthy of praise. / His deed is worthy to be praised.
+89	oblige	vt.	to	①The prime minister was obliged to resign from the cabinet.
+90	indicative	a.	of	①Is a high forehead indicative of great mental power?
+91	extract	vt. / n.	from	He tried to extract the pole from mud.
+92	excerpt	n.	from	The newspaper is publishing excerpts from her new book.
+93	compose	vt.	of	Water is composed of hydrogen and oxygen.
+94	cope	vi.	with	A family and a full time job is a lot to cope with.
+95	solution	n.	to	Using force is not the best solution to a dispute.
+96	syndrome	n.	with	This syndrome is associated with frequent coughing.
+97	surround	vt.	with	We've got the place surrounded. Come out with your hands up.
+98	restless	adj.	with	The children grew restless with the long wait.
+99	originate	vi.	from	All theories originate from practice and in turn serve practice.
+100	derive	vt.	of	① I derived a lot of pleasure from meeting new people in college.
+101	depart	vi.	for	We departed for London at 10 a.m.
+102	mood	n.	to	I'm not in the mood to argue with you.
+103	thrill	n.	to	①It gave me a thrill to know I had passed the examination.
+104	transfer	v.	from	How can I transfer money from my bank account to her?
+105	convert	v.	into	Coal can be converted into gas by burning.
+106	converse	v./a.	with	I find that conversing with her is quite difficult.
+107	subsequent	a.	to	Most countries were in a mess during the period subsequent to World War II.
+108	resort	vi.	to	Merely resorting to force can't resolve the conflicts in the Middle East.
+109	insure	vt.	against	The shipment has been insured against all risks.
+110	acquaint	vt.	with	The Internet acquaints us with recent happenings around the world.
+111	capable	a.	of	Not everyone is capable of judging art.
+112	access	n.	to	This is the sole means of access to the building.
+113	contact	n.	with	I've lost contact with my friends.
+114	underestimate	vt.	of	Those who underestimate the intelligence of the rivals will come to grief.
+115	exception	n.	to	There's an exception to every rule.
+116	prescribe	vt.	for	A holiday is the best cure prescribed for the depression.
+117	multiply	v.	of	Smoking multiplies the risk of heart attacks and other health problems.
+118	compress	v.	into	The machine compresses old cars into blocks of scrap metal.
+119	extravagant	a.	for	It's quite extravagant for a student to spend 2,000 yuan on a dress.
+120	substitute	n.	for	We use plastics as a substitute for steel.
+121	apparatus	n.	to	Firefighters needed breathing apparatus to enter the burning house.
+122	arrange	v.	for	I won't let my parents arrange a marriage for me.
+123	vanish	vi.	into	Wonderful dreams may come true or may vanish into thin air.
+124	union	n.	for	The labor union struck for higher wages.
+125	rent	v.	for	I'd like to rent a car for just one day.
+126	buzz	vi.	about	What's all this buzzing about?
+127	gasp	vi.	for	I came out of the water and gasped for breath.
+128	fade	vi.	with	The colors of the photograph have faded with time.
+129	witness	n.	to	Police have appealed for witnesses to the accident.
+130	accuse	vt.	of	The police accused him of murder.
+131	proof	a.	against	The sea wall was not proof against the strength of the waves.
+132	rob	vt.	of	The tomb had been robbed of its treasures.
+133	convict	vt.	of	He was convicted of murder.
+134	rid	vt.	of	She's taking classes to rid herself of her southern accent.
+135	notorious	a.	for	English soccer fans are notorious for their craziness and barbarism.
+136	enthusiastic	a.	about	The retired workers are very enthusiastic about community affairs.
+137	complex	a.	of	There is a complex network of roads round the city.
+138	intricate	a.	of	Inside the machine is an intricate arrangement of wires.
+139	credible	a.	to	Is there a credible alternative to the nuclear deterrent?
+140	sole	a.	of	This is the sole means of access to the building.
+141	relate	vi.	to	How does this job relate to your career goals?
+142	deliberate	a. /v.	to	Was the car crash an accident or a deliberate attempt to kill him?
+143	appropriate	a. /vt.	for	Casual dresses are not appropriate for a formal ball.
+144	identical	a.	with	My opinions are not always identical with my parents'.
+145	collide	vi.	with	The Titanic collided with a floating iceberg. “
+146	collaborate	vi.	with	She collaborated with her sister on a biography of their father.
+147	combine	v.	with	Some films combine education with recreation.
+148	coincide	vi.	with	My holiday coincides with John's.
+149	bump	v.	into	It was so dark I bumped into a tree.
+150	smash	v.	into	The plate dropped on the floor and smashed into little pieces.
+151	scatter	vt.	with	The sky was scattered with stars.
+152	conceive	v.	of	Who first conceived the idea of building nuclear power plants?
+153	ponder	v.	upon	Many people are pondering (upon) the meaning of life.
+154	clue	n.	to	A fingerprint is an important clue to the identity of the murderer.
+155	talent	n.	for	Mozart possessed a remarkable talent for music.
+156	deadline	n.	for	The deadline for making an application is next Friday.
+157	communicate	vi.	with	People can communicate with sb.
+158	elevate	vt.	to	① He was elevated to the post of president.
+159	ascend	vi.	into	The rocket ascended into the sky until it disappeared altogether.
+160	transplant	vt.	from	Tea was transplanted from China to India and Sri Lanka.
+161	transport	vt. / n.	to	The goods will be transported to Beijing by air.
+162	transmit	vt.	from	The station transmits from 6 a.m. until midnight.
+163	switch	v.	to	Let's switch the conversation to a lighter subject.
+164	keen	a.	to	Many parents are keen to send/on sending their children to the best schools.
+165	acute	a.	of	There is an acute shortage of water in the remote areas in western China.
+166	subscribe	v.	to	What newspapers have you subscribed to?
+167	adhere	vi.	to	Soft snow adheres to the branches.
+168	attribute	vt.	to	Many people's success can be attributed to hard work and a bit of luck.
+169	advertise	v.	to	①It is unwise of them to advertise their willingness to make concessions at the negotiations.
+170	shift	v.	from	More workers shift from manufacturing towards service industries.
+171	assume	vt.	to	We must assume him to be innocent until he is proved guilty.
+172	bound	a.	to	The marriage on the basis of money is bound to break up.
+173	vain	a.	to	It is vain to resist.
+174	affection	n.	for	Theodore Roosevelt had a great affection for little bears.
+175	mislead	vt.	about	You misled me about your intentions.
+176	apt	a.	to	The former world heavyweight boxing champion, Tyson, is apt to get irritable.
+177	tend	vi.	to	Some people tend to work best under stress.
+178	tendency	n.	for	There is an increasing tendency for women to have children later in life.
+179	visible	a.	to	This star is not visible to the naked eye.
+180	proceed	vi.	to	We can now proceed to the main business of the meeting.
+181	contrary	n.	to	Many things in our life are often contrary to our expectation.
+182	instrumental	a.	for	Encouragement is more instrumental for the development of children than blame.
+183	superficial	adj.	of	I have only a superficial knowledge of this subject.
+184	dispose	vt.	of	dispose pieces of furniture
+185	pray	v.	for	The Palestinian refugees prayed for an end to their sufferings.
+186	background	n.	for	A higher educational background is required for many positions nowadays.
+187	diverse	a.	from	The word is now used in a sense diverse from the original meanings.
+188	entitle	vt.	to	This ticket entitles you to a free French fries.
+189	primitive	adj.	of	Small seashells were once used as a primitive form of money.
+190	inflict	vt.	of	The U.S. always inflicts its concept of human rights on other nations.
+191	apart	ad.	from	She stood far apart from me.
+192	equivalent	a.	to	Your behavior is equivalent to cheating.
+193	penalty	n.	for	What is the penalty for dangerous driving?
+194	anxiety	n.	for	We waited with anxiety for news of her safe arrival.
+195	loyal	a.	to	We should be loyal to our motherland.
+196	competent	a.	to	Make sure the firm is competent to carry out the work.
+197	faithful	a.	to	Maria has remained faithful to her principles.
+198	integrate	v.	with	The buildings are well integrated with the landscape.
+199	characteristic	a.	of	the characteristic flavor of apples
+200	indifferent	a.	to	I was so excited to see snow that I was indifferent to the cold.
+201	accustom	vt.	to	He had to accustom himself to the cold weather.
+202	habitual	a.	with	Punctuality is habitual with that man.
+203	hostile	a.	to	The local people are hostile to outsiders.
+204	migrate	vi.	to	Some birds migrate to find warmer weather.
+205	immigrate	vi.	to	He immigrated to the United States.
+206	emigrate	vi.	from	He emigrated from Britain to America to find work.
+207	obstacle	n.	to	Fear of change is an obstacle to progress.
+208	yield	vi.	to	They are not the kind of people to yield to difficulties.
+209	preference	n.	for	I have a preference for tea over coffee.
+210	liable	a.	to	①He is liable to come today.
+211	typical	a.	of	This painting is fairly typical of his early work.
+212	indispensable	a.	to	Air and water are indispensable to life.
+213	appeal	n.	to	make an appeal to sb. for sth. This kind of music hasn't much appeal for me. court of appeal to make a serious public re
+214	appeal	n.	for	make an appeal to sb. for sth. This kind of music hasn't much appeal for me. court of appeal to make a serious public re
+215	endeavor	vi.	to	Sweden endeavors to rank among the world powers in table tennis. Despite our best endeavours, we couldn't start the car.
+216	select		from	You can select goods from our catalogue.
+217	uneasy		about	He was uneasy about my decision.
+218	reserve	vt.	for	The seats are reserved for the elderly and disabled.
+219	response	n.	from	His question failed to get a response from any of the students.
+220	probe	v.	into	It's impolite to probe too deeply into other's personal affairs.
+221	execute	vt.	for	McVeigh was executed for his crime.
+222	undertake	vt.	for	Who should undertake the responsibility for white pollution?
+223	candidate	n.	for	There were a large number of candidates for the job.
+224	singular	a.	of	①The noun “bacterium” is the singular form of “bacteria”.
+225	supplement	n.	to	The money I got from teaching the piano is a useful supplement to my ordinary income.
+226	withdraw	v.	from	It's more convenient to withdraw money from an ATM than from the bank.
+227	scorn	n.	for	have scorn for...
+228	alliance	n.	with	Britain's military alliance with her NATO partners
+229	correspond	vi.	with	The book corresponds with my needs.
+230	insight	n.	into	Hemingway's novels show deep insight into human character.
+231	jealous	a.	of	Some girls easily get jealous of other girls' beauty.
+232	dine	vi.	with	The manager's going to dine with us tonight.
+233	attach	vt.	to	He attached a label to his baggage.
+234	detach	vt.	from	Don't detach yourself from reality.
+235	familiarity	n.	with	Familiarity with German is required for this position.
+236	expedition	n.	to	Chinese scientists have made several scientific expeditions to Antarctica.
+237	contaminate	vt.	with	The river was contaminated with waste.
+238	dimension	n.	to	The new finds have added another dimension to man's early story.
+239	sympathy	n.	for	We should have sympathy for people in difficulty.
+240	hazard	n.	to	Polluted water sources are a hazard to wildlife.
+241	furnish	vt.	with	The house is furnished with tasteful modern furniture.
+242	appoint	vt.	to	She has been appointed to the board.
+243	submit	vi.	to	The man refused to submit to an unjust decision.
+244	comply	vi.	with	All the citizens must comply with the law.
+245	clash	vi.	with	Demonstrators clashed with police.
+246	moan	vi.	about	The sick child moaned a little, and then fell asleep. A lot of students moaned about the food served in the canteen.
+247	affiliate	vt. / n.	with	The Radcliffe College is affiliated with Harvard University.
+248	pulse	n.	with	①Her pulse raced with excitement when she got the good news.
+249	distract	vt.	from	The noise outside distracted me from my reading.
+250	hardship	n.	for	Inflation can cause great hardship for people.
+251	compel	vt.	to	I was compelled to acknowledge the force of his argument.
+252	boast	v.	of	No-body should boast (of) his learning.
+253	exaggerate	v.	of	Commercial advertisements tend to exaggerate virtues of the advertised products.
+254	lure	vt.	to	He's been lured to the Middle East by the promise of high wages.
+255	prosecute	vt.	for	①He was prosecuted for exceeding the speed limit.
+256	innocent	a.	of	①The man was finally proved innocent of murder.
+257	yearn	vi.	for	After such a long winter, we yearn for warm sunshine.
+258	strive	vi.	against	Modern men have to strive against various temptations.
+259	nutrition	n.	for	A balanced diet provides nutrition for your body.
+260	recipe	n.	for	a recipe for tomato soup
+261	adjacent	a.	to	Guangdong Province is adjacent to Hunan Province.
+262	unanimous	a.	of	People were unanimous in support of the peace effort.
+263	cargo	n.	from	The port handles cargo from all over Europe.
+264	unload	vt.	from	unload cargo from a ship
+265	ensue	vi.	from	What will ensue from these actions?
+266	forum	n.	for	The letters page of this newspaper is a forum for public argument.
+267	diversion	n.	into	Some students marred their writings by a diversion into irrelevant material.
+268	deduct	vt.	from	Your income tax will be deducted from your salary.
+269	subtract	vt.	from	3 subtracted from 5 is 2. 5
+270	depict	vt.	of	The book vividly depicts French society of the 1930s.
+271	attraction	n.	for	①The hills of Provence have a magical attraction for many.
+272	infer	vt.	from	I infer from your letter you have not made up your mind yet.
+273	humanitarian	a.	to	They provide humanitarian aid to the refugees.
+274	monetary	a.	of	The monetary system of certain countries used to be based on gold.
+275	coalition	n.	with	They didn't rule out coalition with the Social Democrats.
+276	impeach	vt.	for	The judge was impeached for taking bribes.
+277	treatment	n.	for	The best treatment for a cold is to rest and drink lots of fluids.
+278	feedback	n.	from	We need more feedback from the consumer to improve our goods.
+279	provoke	vt.	into	The lawyer claimed his client was provoked into acts of violence by the defendant.
+280	doom	vt.	to	Many species are doomed to extinction.
+281	guidance	n.	for	Parental guidance is recommended for the following program.
+282	instruct	vt.	to	Our staff have been instructed to offer you every assistance.
+283	liberate	vt.	from	Household appliances liberate us from many heavy household chores.
+284	tremble	vi.	with	My legs were trembling with fear.
+285	dubious	a.	about	I'm a bit dubious about the idea of lending him my car.
+286	quote	v.	from	He quotes (from) the Bible.
+287	frank	a.	with	You should have been frank with me.
+288	embark	vi.	for	We embarked at Liverpool for New York.
+289	deport	vt.	from	The spy was deported from the country.
+290	commute	vi.	from	She commutes from Oxford to London every day.
+291	summon	vt.	to	He was summoned to appear in court as a witness. He could hardly summon the strength to stand up. summon the shareholder
+292	pretext	n.	for	Don't always use a headache as a pretext for not going to school!
+293	grope	vi.	for	He groped for the door handle in the dark. She hesitated, seeming to grope for words.
+294	lame	a.	for	Lame from the accident, he walked with a cane. Sleeping late is a lame excuse for being late.
+295	remedy	n.	for	A good night's sleep would be the best remedy for your headache.
+296	mingle	v.	with	①excitement mingled with nervousness
+297	valid	a.	for	① Illness is a valid excuse for being absent from work.
+298	propel	vt.	into	The rocket was propelled into space from the launching pad.
+299	compact	a./vt. /kəmˈpækt/ n.	with	The dormitory rooms are very compact, with a desk, bed, and closet built in.
+300	delete	vt.	from	First love can't be easily deleted from the memory.
+301	toddle	vi.	into	Her two-year-old son toddled into the room.
+302	hop	vi.	about	The birds were hopping about on the lawn.
+303	notable	a.	for	Sled dogs are notable for their stamina.
+304	inscribe	vt.	with	I told the jeweler to inscribe the ring with my name.
+305	prelude	n.	to	The bankruptcy of several small firms was the prelude to general economic collapse.
+306	scribble	v.	with	①The child loves to scribble with a pencil.
+307	revenge	n.	for	Hamlet was seeking revenge for his father's murder.
+308	impulse	n.	to	Gerry couldn't resist the impulse to skip work and go down to the beach.
+309	clamp	vt.	to	Simon finished dialing and clamped the phone to his ear.
+310	dictate	v. /n.	to	The boss is dictating a letter to her secretary right now. // He cannot write but he can dictate. He dictated how everyt
+311	retreat	vi.	to	The soldiers had to retreat when they were beaten in battle. He saw her and retreated, too shy to speak to her.
+312	dilute	vt.	with	The nurse diluted the drug with saline water.
+313	discount	n. vt.	for	They give 10% discount for cash payment.
+314	repay	vt.	with	As she has always been so good to me, I will repay her with kindness.
+315	swindle	vt.	of	swindle sb. out of sth.
+316	greed	n.	for	His greed for money was his ruin.
+317	grumble	v.	about	Why grumble at me about your own stupid mistakes?
+318	vaccinate	vt.	against	She was vaccinated against smallpox as a child.
+319	auction	vt.	for	The costumes from the movie are to be auctioned for charity.
+320	subsidy	n.	for	Food subsidies are necessary for keeping down the price of dairy products and bread.
+321	exempt	vt.	from	His identity of a foreign official exempted him from the customs duties for these basic necessities.
+322	lobby	n.	against	The clean-air lobby are/is against the plans for the new factory.
+323	cue	n.	for	The fall in the interest rates may be a cue for an upturn in consumer spending.
+324	spur	n.	for	Ambition is an excellent spur for the young.
+325	bestow	vt.	upon	He bestowed great honors upon the hero.
+326	spray	v.	with	She sprayed herself with perfume.
+327	fling	vt.	about	Don't fling your clothes about on the chair; hang them up.
+328	tribute	n.	to	The government paid tribute to Dr. Sun Yatsen by naming the city in which he was born after him.
+329	ample	a.	for	We have ample money for the journey.
+330	miserable	a.	for	The lady felt miserable for months after she got divorced.
+331	zeal	n.	for	He shows great zeal for knowledge.
+332	gut	n.	to	The boss was making a terrible mistake, but no one had the guts to tell him.
+333	inject	vt.	with	The nurse is injecting the patient with penicillin.
+334	quantify	vt.	of	It is difficult to quantify the value of space exploration.
+335	grin	vi./n.	from	Seeing his stocks on the rise, he was grinning from ear to ear.
+336	echo	n.	with	The hall echoed with laughter and stamping feet.
+337	suck	v.	from	Plants suck up moisture from the soil.
+338	grateful	a.	for	I am very grateful for all you have done to direct my academic program.
+339	gratitude	n.	for	Take this in token of my gratitude for all your help.
+340	pledge	n.	to	Eisenhower fulfilled his election pledge to end the war in Korea.
+341	sheer	a.	from	The rock rises sheer from the water.
+342	scant	a.	to	He paid scant attention to what was said.
+343	detrimen	n.	to	Smoking is considered a detriment to good health.
+344	thrust	v.	into	She thrust a letter into my hand. // He thrust at his opponent with his sword.
+345	deter	vt.	from	A new program has been designed to deter kids from experimenting with drugs.
+346	absolve	vt.	from	The captain is absolved from all blame and responsibility for the shipwreck.
+347	bluff	v.	into	They bluffed her into making concessions.
+348	preface	n.	with	He prefaced the diaries with a short account of how they were discovered.
+349	smear	vt.	with	smear bread with butter
+350	herald	vt.	of	One falling leaf heralds the coming of autumn.
+351	intercourse	n.	with	They have regular intercourse with their neighbors.
+352	gateway	n.	to	The internet is a gateway to information.
+353	groundwork	n.	for	The groundwork for the project was laid last year.
+354	parting	a.	of	The parting of the waters was a miracle.
+355	hind	a.	of	The hind legs of the horse are strong.
+356	optimal	a.	for	The optimal temperature for this reaction is 30°C.
+357	hostel	n.	with	The hostel was popular with backpackers.
+358	booth	n.	for	The booth was used for phone calls.
+359	signpost	n.	to	The signpost pointed to the nearest town.
+360	planter	n.	with	The planter was filled with soil and seeds.
+361	thoroughbred	n./a.	with	The horse was a thoroughbred with a proud lineage.
+362	overgrown	a.	with	The garden was overgrown with weeds.
+363	phoenix	n.	from	The phoenix rose from the ashes.
+364	rosy	a.	from	Her cheeks were rosy from the cold.
+365	receptive	a.	to	She was receptive to new suggestions.
+366	Dutch	a.	for	The Dutch are known for their windmills.
+367	Czar	n.	for	The Czar ruled Russia for many years.
+368	forefather	n.	for	Our forefathers fought for freedom.
+369	unisex	a.	for	The unisex bathroom is for everyone.

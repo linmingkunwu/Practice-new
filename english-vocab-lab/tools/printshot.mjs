@@ -1,0 +1,21 @@
+import fs from 'fs';
+const PORT='9264', BASE=`http://127.0.0.1:${PORT}`;
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const t=await (await fetch(BASE+'/json/list')).json(); const page=t.find(x=>x.type==='page');
+const ws=new WebSocket(page.webSocketDebuggerUrl); await new Promise(r=>ws.onopen=r);
+let id=0; const p=new Map(); ws.onmessage=e=>{const m=JSON.parse(e.data); if(m.id&&p.has(m.id)){const q=p.get(m.id);p.delete(m.id);m.error?q.reject(m.error):q.resolve(m.result)}};
+const send=(method,params={})=>new Promise((res,rej)=>{const i=++id;p.set(i,{resolve:res,reject:rej});ws.send(JSON.stringify({id:i,method,params}))});
+const ev=async x=>{const r=await send('Runtime.evaluate',{expression:x,returnByValue:true,awaitPromise:true}); if(r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description); return r.result.value};
+await send('Runtime.enable'); await send('Page.enable'); await sleep(2000);
+await ev(`location.hash='#/paper'`); await sleep(500);
+await ev(`generatePaper({title:'打印视觉检查',count:20,source:'all',type:'zh',perPage:10,showNumber:true,blanks:true,includeAnswerSheet:true})`); await sleep(600);
+await ev(`document.body.classList.add('print-paper')`);
+await send('Emulation.setDeviceMetricsOverride',{width:794,height:1123,deviceScaleFactor:1,mobile:false});
+await send('Emulation.setEmulatedMedia',{media:'print'}); await sleep(400);
+const pdf=await send('Page.printToPDF',{printBackground:true,paperWidth:8.27,paperHeight:11.69,marginTop:0.6,marginBottom:0.6,marginLeft:0.55,marginRight:0.55});
+fs.writeFileSync('E:/Git/english-vocab-lab/test-shots/paper-print2.pdf',Buffer.from(pdf.data,'base64'));
+const shot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:true});
+fs.writeFileSync('E:/Git/english-vocab-lab/test-shots/12-print-preview.png',Buffer.from(shot.data,'base64'));
+console.log('saved');
+try{await send('Browser.close')}catch(e){}
+process.exit(0);

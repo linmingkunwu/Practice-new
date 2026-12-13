@@ -1,0 +1,8 @@
+# .NET 编译产物
+bin/
+obj/
+*.user
+
+# 编辑器
+.vs/
+*.swp

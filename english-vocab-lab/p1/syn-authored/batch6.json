@@ -1,0 +1,159 @@
+[
+  {"id":316,"t":"trolley / wagon","c":"都指“车”，trolley 是手推车、无轨电车，wagon 是四轮货车、铁路货车。","n":"超市手推车、餐车用 trolley；马车、铁路货车用 wagon。","m":[
+    {"w":"trolley","c":"手推车；电车","f":"超市、餐车"},
+    {"w":"wagon","c":"四轮货车；铁路货车","f":"载货"}
+  ]},
+  {"id":317,"t":"bridegroom / groom","c":"都指“新郎”，bridegroom 是婚礼场合的正式称呼，groom 也可指马夫。","n":"婚礼请柬、致辞用 bridegroom；日常叙述用 groom，注意它还有马夫义。","m":[
+    {"w":"bridegroom","c":"新郎","f":"正式场合"},
+    {"w":"groom","c":"新郎；马夫","f":"多义"}
+  ]},
+  {"id":318,"t":"alas / gosh","c":"都是感叹词，alas 表遗憾、哀叹，gosh 表惊讶。","n":"说“可惜、唉”用 alas（略旧、文学）；说“天哪”用 gosh（口语）。","m":[
+    {"w":"alas","c":"唉、哎呀","f":"遗憾"},
+    {"w":"gosh","c":"天哪","f":"惊讶"}
+  ]},
+  {"id":319,"t":"snicker / chuckle","c":"都指“偷笑”，snicker 是带讥讽的暗笑，chuckle 是愉悦的轻声笑。","n":"嘲笑别人出丑用 snicker；自己想到趣事低声笑用 chuckle。","m":[
+    {"w":"snicker","c":"窃笑、暗笑","f":"不怀好意"},
+    {"w":"chuckle","c":"轻声笑、暗自笑","f":"愉悦"}
+  ]},
+  {"id":320,"t":"powder / gunpowder","c":"都指“粉”，powder 是粉末、爽身粉、火药，gunpowder 专指火药。","n":"说奶粉、爽身粉用 powder；说明火药、火药桶用 gunpowder。","m":[
+    {"w":"powder","c":"粉末；火药","f":"多义"},
+    {"w":"gunpowder","c":"火药","f":"专指"}
+  ]},
+  {"id":321,"t":"souvenir / trophy","c":"都跟“纪念”有关，souvenir 是纪念品，trophy 是奖品、战利品。","n":"旅游买回来的用 souvenir；比赛赢的、狩猎所得的用 trophy。","m":[
+    {"w":"souvenir","c":"纪念品","f":"购买、赠送"},
+    {"w":"trophy","c":"奖品；战利品","f":"赢得"}
+  ]},
+  {"id":322,"t":"inventory / checklist","c":"都是“清单”，inventory 是库存清单，checklist 是核对清单。","n":"盘点货物、资产用 inventory；起飞前、手术前逐项核对用 checklist。","m":[
+    {"w":"inventory","c":"库存清单、盘点","f":"货物资产"},
+    {"w":"checklist","c":"核对清单","f":"逐项确认"}
+  ]},
+  {"id":324,"t":"accessory / complicity","c":"都跟“同谋”有关，accessory 是从犯（人），complicity 是共谋（行为）。","n":"说某人是事后从犯用 accessory；说参与共谋用 complicity。","m":[
+    {"w":"accessory","c":"从犯；配件","f":"人，法律"},
+    {"w":"complicity","c":"共谋、串通","f":"行为，不可数"}
+  ]},
+  {"id":326,"t":"mode / craze","c":"都表“风尚”，mode 是方式、时尚（正式），craze 是一时狂热。","n":"说交通方式、运行模式用 mode；说全民跟风的狂热用 craze。","m":[
+    {"w":"mode","c":"方式、模式；时尚","f":"正式"},
+    {"w":"craze","c":"狂热、时尚","f":"短暂"}
+  ]},
+  {"id":327,"t":"nightgown / pajamas","c":"都指“睡衣”，nightgown 是睡裙（多为女性），pajamas 是成套睡衣裤。","n":"说连衣裙式睡袍用 nightgown；说上下两件的睡衣裤用 pajamas。","m":[
+    {"w":"nightgown","c":"睡裙、睡衣","f":"长袍式"},
+    {"w":"pajamas","c":"睡衣裤","f":"成套"}
+  ]},
+  {"id":328,"t":"cloak / gloss","c":"都可用于“掩饰”，cloak 是斗篷，比喻掩盖；gloss 是光泽，比喻粉饰。","n":"说以…为幌子掩盖用 cloak；说粉饰问题、掩盖缺陷用 gloss over。","m":[
+    {"w":"cloak","c":"斗篷；掩饰","f":"遮盖"},
+    {"w":"gloss","c":"光泽；粉饰","f":"gloss over"}
+  ]},
+  {"id":329,"t":"texture / fabric","c":"都跟“织物”有关，texture 是质地、纹理，fabric 是织物、结构。","n":"说布料手感、皮肤纹理用 texture；说衣料、社会结构用 fabric。","m":[
+    {"w":"texture","c":"质地、纹理","f":"手感"},
+    {"w":"fabric","c":"织物；结构","f":"材料或框架"}
+  ]},
+  {"id":330,"t":"silky / glossy","c":"都表“光滑”，silky 是丝般柔滑，glossy 是表面有光泽。","n":"说头发、皮肤柔顺用 silky；说杂志纸张、照片光亮用 glossy。","m":[
+    {"w":"silky","c":"丝滑的、柔滑的","f":"触感"},
+    {"w":"glossy","c":"有光泽的、光滑的","f":"视觉"}
+  ]},
+  {"id":331,"t":"gloss / luster","c":"都表“光泽”，gloss 是表面光亮度（也指假象），luster 是光泽、荣光。","n":"说油漆、唇彩的亮用 gloss；说珍珠、金属的光泽或“增添光彩”用 luster。","m":[
+    {"w":"gloss","c":"光泽；假象","f":"表面"},
+    {"w":"luster","c":"光泽；荣耀","f":"持久光辉"}
+  ]},
+  {"id":332,"t":"snug / thermal","c":"都跟“保暖”有关，snug 是温暖舒适、贴身，thermal 是热的、保暖的（技术）。","n":"说小屋温暖、毛衣贴身用 snug；说保暖内衣、热成像用 thermal。","m":[
+    {"w":"snug","c":"温暖舒适的；紧身的","f":"穿着感受"},
+    {"w":"thermal","c":"热的、保暖的","f":"技术属性"}
+  ]},
+  {"id":333,"t":"tyrant / despot","c":"都指“暴君”，tyrant 是滥用权力的统治者，despot 是专制君主。","n":"说压迫人民的暴君用 tyrant；说绝对专权的君主用 despot。","m":[
+    {"w":"tyrant","c":"暴君、专制统治者","f":"滥用权力"},
+    {"w":"despot","c":"专制君主","f":"绝对权力"}
+  ]},
+  {"id":334,"t":"deposition / sediment","c":"都跟“沉积”有关，deposition 是沉积过程或沉积物（正式），sediment 是沉淀物。","n":"说地质沉积、法庭证词用 deposition；说河底泥沙用 sediment。","m":[
+    {"w":"deposition","c":"沉积；证词；免职","f":"正式、多义"},
+    {"w":"sediment","c":"沉淀物、沉积物","f":"物质"}
+  ]},
+  {"id":335,"t":"nobility / nobleman","c":"都指“贵族”，nobility 是贵族阶层（集合），nobleman 是一个贵族。","n":"说贵族阶级、贵族身份用 nobility；说某位贵族用 nobleman。","m":[
+    {"w":"nobility","c":"贵族阶层；高贵","f":"集合"},
+    {"w":"nobleman","c":"贵族","f":"个人"}
+  ]},
+  {"id":336,"t":"attorney / solicitor","c":"都指“律师”，attorney 是美式律师、代理人，solicitor 是英式事务律师。","n":"说美国律师、委托代理人用 attorney；说英国办理非诉讼事务的律师用 solicitor。","m":[
+    {"w":"attorney","c":"律师、代理人","f":"美式"},
+    {"w":"solicitor","c":"事务律师","f":"英式"}
+  ]},
+  {"id":337,"t":"cannon / artillery","c":"都指“炮”，cannon 是一门大炮，artillery 是火炮总称、炮兵部队。","n":"说舰炮、加农炮用 cannon；说炮兵、火炮力量用 artillery。","m":[
+    {"w":"cannon","c":"大炮","f":"单门"},
+    {"w":"artillery","c":"火炮；炮兵","f":"总称、兵种"}
+  ]},
+  {"id":340,"t":"rascal / scoundrel","c":"都指“坏家伙”，rascal 是无赖、也可指小淘气（较轻），scoundrel 是恶棍（重）。","n":"说孩子调皮、男人不老实用 rascal；说道德败坏的恶棍用 scoundrel。","m":[
+    {"w":"rascal","c":"无赖；小淘气","f":"较轻"},
+    {"w":"scoundrel","c":"恶棍、流氓","f":"重"}
+  ]},
+  {"id":342,"t":"balcony / veranda","c":"都指“阳台”，balcony 是楼房的阳台，veranda 是平房的游廊。","n":"说高层公寓阳台用 balcony；说带顶的走廊式门廊用 veranda。","m":[
+    {"w":"balcony","c":"阳台；楼厅","f":"悬挑，楼层"},
+    {"w":"veranda","c":"游廊、阳台","f":"落地，带顶"}
+  ]},
+  {"id":343,"t":"aisle / corridor","c":"都指“通道”，aisle 是座位间的过道，corridor 是建筑内的走廊。","n":"说飞机、剧院、超市的过道用 aisle；说酒店、学校的走廊用 corridor。","m":[
+    {"w":"aisle","c":"过道","f":"座位之间"},
+    {"w":"corridor","c":"走廊","f":"建筑通道"}
+  ]},
+  {"id":346,"t":"beacon / lighthouse","c":"都跟“灯塔”有关，beacon 是信标、灯塔（可指信号），lighthouse 是灯塔建筑。","n":"说无线电信标、警示灯用 beacon；说海边白色灯塔用 lighthouse。","m":[
+    {"w":"beacon","c":"信标、灯塔","f":"信号"},
+    {"w":"lighthouse","c":"灯塔","f":"建筑"}
+  ]},
+  {"id":347,"t":"smudge / blot / stigma","c":"都表“污点”，smudge 是擦出的污渍，blot 是墨渍、污点，stigma 是耻辱标记。","n":"说玻璃手印、脸上污渍用 smudge；说墨渍、名誉污点用 blot；说社会污名用 stigma。","m":[
+    {"w":"smudge","c":"污渍、污痕","f":"擦抹"},
+    {"w":"blot","c":"墨渍；污点","f":"液体"},
+    {"w":"stigma","c":"耻辱、污名","f":"社会评价"}
+  ]},
+  {"id":348,"t":"grocery / foodstuff","c":"都指“食品”，grocery 是食品杂货（店），foodstuff 是食料、原料。","n":"说杂货店、买杂货用 grocery；说粮食、原料等食料用 foodstuff。","m":[
+    {"w":"grocery","c":"食品杂货","f":"常用复数"},
+    {"w":"foodstuff","c":"食料、食品原料","f":"原料"}
+  ]},
+  {"id":350,"t":"jelly / marmalade","c":"都指“果酱”，jelly 是果冻、透明果酱，marmalade 是橘子酱。","n":"说果冻、葡萄果酱用 jelly；说早餐的橘子酱用 marmalade。","m":[
+    {"w":"jelly","c":"果冻、果酱","f":"透明"},
+    {"w":"marmalade","c":"橘子酱","f":"柑橘类"}
+  ]},
+  {"id":351,"t":"oval / elliptical","c":"都表“椭圆”，oval 是卵形、椭圆形，elliptical 是几何椭圆，也可指省略的。","n":"说脸型、镜框用 oval；说几何椭圆轨道、省略句用 elliptical。","m":[
+    {"w":"oval","c":"椭圆形的、卵形的","f":"日常"},
+    {"w":"elliptical","c":"椭圆的；省略的","f":"几何或语言"}
+  ]},
+  {"id":352,"t":"width / breadth","c":"都表“宽”，width 是具体宽度，breadth 是宽度、广度（抽象）。","n":"说门宽、布料幅宽用 width；说知识面、胸怀的广度用 breadth。","m":[
+    {"w":"width","c":"宽度","f":"具体尺寸"},
+    {"w":"breadth","c":"宽度；广度","f":"抽象范围"}
+  ]},
+  {"id":353,"t":"trio / trinity","c":"都表“三”，trio 是三人组、三重奏，trinity 是三位一体。","n":"说三人乐队、三件套用 trio；说基督教三位一体用 trinity。","m":[
+    {"w":"trio","c":"三人组、三重奏","f":"组合"},
+    {"w":"trinity","c":"三位一体、三合一","f":"宗教"}
+  ]},
+  {"id":354,"t":"binary / dual","c":"都表“二”，binary 是二元的、二进制的，dual 是双重的、两方面的。","n":"说二进制、二元选择用 binary；说双重身份、双重用途用 dual。","m":[
+    {"w":"binary","c":"二元的、二进制的","f":"两个互斥"},
+    {"w":"dual","c":"双重的、双的","f":"并存"}
+  ]},
+  {"id":356,"t":"pottery / ceramic","c":"都指“陶瓷”，pottery 是陶器（制品），ceramic 是陶瓷材料、制品。","n":"说手工陶罐、陶艺用 pottery；说工业陶瓷、陶瓷材料用 ceramic。","m":[
+    {"w":"pottery","c":"陶器、陶艺","f":"制品"},
+    {"w":"ceramic","c":"陶瓷、陶瓷制品","f":"材料"}
+  ]},
+  {"id":357,"t":"dummy / puppet","c":"都指“假物/傀儡”，dummy 是假人、仿制品，puppet 是木偶、受人操纵的傀儡。","n":"说橱窗假人、样张用 dummy；说被操纵的政权、提线木偶用 puppet。","m":[
+    {"w":"dummy","c":"假人；仿制品","f":"替代物"},
+    {"w":"puppet","c":"木偶；傀儡","f":"被操纵"}
+  ]},
+  {"id":359,"t":"bacteria / germ","c":"都指“细菌”，bacteria 是细菌（复数，科学用语），germ 是病菌（日常）。","n":"说细菌培养、菌群用 bacteria；说手上病菌、germs 用 germ。","m":[
+    {"w":"bacteria","c":"细菌","f":"复数，科学"},
+    {"w":"germ","c":"病菌；胚芽","f":"日常"}
+  ]},
+  {"id":360,"t":"pharmacy / dispensary","c":"都指“药房”，pharmacy 是药店、药学，dispensary 是机构内的发药处。","n":"说街边药店、药学专业用 pharmacy；说医院、学校的发药室用 dispensary。","m":[
+    {"w":"pharmacy","c":"药房；药学","f":"商业或学科"},
+    {"w":"dispensary","c":"药房、发药处","f":"机构内"}
+  ]},
+  {"id":363,"t":"corpse / carcass","c":"都指“尸体”，corpse 是人的尸体，carcass 是动物尸体。","n":"说人的遗体用 corpse；说牛羊、野兽的尸体用 carcass。","m":[
+    {"w":"corpse","c":"尸体","f":"人"},
+    {"w":"carcass","c":"尸体、残骸","f":"动物"}
+  ]},
+  {"id":364,"t":"brow / eyebrow","c":"都指“眉”，brow 是额头、眉（文学），eyebrow 是眉毛。","n":"说眉头紧锁、额头上用 brow；说修眉、眉毛用 eyebrow。","m":[
+    {"w":"brow","c":"额头；眉毛","f":"文学、整体"},
+    {"w":"eyebrow","c":"眉毛","f":"具体部位"}
+  ]},
+  {"id":365,"t":"smith / blacksmith","c":"都跟“铁匠”有关，smith 是工匠（构成复合词），blacksmith 是铁匠。","n":"说 goldsmith、silversmith 等复合词用 -smith；说打铁的匠人用 blacksmith。","m":[
+    {"w":"smith","c":"工匠、铁匠","f":"构词成分"},
+    {"w":"blacksmith","c":"铁匠","f":"打铁"}
+  ]},
+  {"id":366,"t":"hairdresser / barber","c":"都指“理发师”，hairdresser 是发型师（男女客都接），barber 是男理发师。","n":"说沙龙发型师用 hairdresser；说街边男士理发店用 barber。","m":[
+    {"w":"hairdresser","c":"发型师、理发师","f":"沙龙"},
+    {"w":"barber","c":"理发师","f":"男士"}
+  ]}
+]

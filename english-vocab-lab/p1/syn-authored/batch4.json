@@ -1,0 +1,231 @@
+[
+  {"id":187,"t":"gloomy / dismal / overcast","c":"三个都表“阴沉”，gloomy 是光线暗或心情忧郁，dismal 是阴沉惨淡，overcast 是乌云密布。","n":"说心情、前景用 gloomy；说天气阴沉、结果惨淡用 dismal；说天空多云用 overcast。","m":[
+    {"w":"gloomy","c":"阴暗的；忧郁的","f":"光线或心情"},
+    {"w":"dismal","c":"阴沉的、惨淡的","f":"天气、结果"},
+    {"w":"overcast","c":"多云的、阴天的","f":"天空"}
+  ]},
+  {"id":188,"t":"maintain / sustain","c":"都表“维持”，maintain 是保持现状、保养，sustain 是支撑、持续供给。","n":"维持秩序、保养设备用 maintain；支撑重量、维持生命、持续增长用 sustain。","m":[
+    {"w":"maintain","c":"维持、保养","f":"保持现状"},
+    {"w":"sustain","c":"支撑、维持","f":"持续供给或承受"}
+  ]},
+  {"id":190,"t":"vision / illusion / delusion","c":"三个都跟“幻”有关，vision 是愿景或幻象，illusion 是感官错觉，delusion 是错误妄想。","n":"说远大愿景、宗教幻象用 vision；说视错觉、魔术用 illusion；说精神妄想用 delusion。","m":[
+    {"w":"vision","c":"愿景；视力；幻象","f":"正面或超自然"},
+    {"w":"illusion","c":"错觉、幻觉","f":"感官被欺骗"},
+    {"w":"delusion","c":"妄想、错觉","f":"信念错误，多病态"}
+  ]},
+  {"id":191,"t":"arise / emerge","c":"都表“出现”，arise 是问题、情况发生，emerge 是从隐蔽处浮现。","n":"说问题、机会出现用 arise（不及物）；说真相、新事物浮现用 emerge。","m":[
+    {"w":"arise","c":"出现、发生","f":"问题、情况"},
+    {"w":"emerge","c":"浮现、出现","f":"从隐藏中显露"}
+  ]},
+  {"id":192,"t":"arouse / kindle","c":"都表“激起”，arouse 是唤起情感、兴趣，kindle 是点燃激情、希望。","n":"说引起怀疑、兴趣用 arouse；说点燃热情、希望用 kindle。","m":[
+    {"w":"arouse","c":"激起、唤起","f":"情感、反应"},
+    {"w":"kindle","c":"点燃、激起","f":"热情、希望"}
+  ]},
+  {"id":193,"t":"permanent / everlasting","c":"都表“永久”，permanent 是长期不变、固定的，everlasting 是永不结束的。","n":"说永久居留、固定工作用 permanent；说永恒的爱、生命用 everlasting。","m":[
+    {"w":"permanent","c":"永久的、固定的","f":"长期不变"},
+    {"w":"everlasting","c":"永恒的、持久的","f":"永不结束"}
+  ]},
+  {"id":194,"t":"permanent / stationary","c":"都表“固定”，permanent 是永久的，stationary 是静止不动的。","n":"说固定岗位、永久居留用 permanent；说车辆、物体不动用 stationary。","m":[
+    {"w":"permanent","c":"永久的、固定的","f":"时间上长期"},
+    {"w":"stationary","c":"静止的、固定的","f":"空间上不动"}
+  ]},
+  {"id":195,"t":"spite / malice","c":"都表“恶意”，spite 是怨恨、赌气，malice 是蓄意伤害的恶意。","n":"说出于赌气、报复用 spite；说蓄意伤人的恶意用 malice。","m":[
+    {"w":"spite","c":"恶意、怨恨","f":"带赌气成分"},
+    {"w":"malice","c":"恶意","f":"蓄意伤害"}
+  ]},
+  {"id":197,"t":"region / zone","c":"都表“区域”，region 是地理或行政地区，zone 是按功能、气候划分的地带。","n":"说某个地区、区域经济用 region；说时区、战区、禁区用 zone。","m":[
+    {"w":"region","c":"地区、区域","f":"地理或行政"},
+    {"w":"zone","c":"地带、区域","f":"功能或气候划分"}
+  ]},
+  {"id":198,"t":"facility / gear","c":"都表“设备”，facility 是设施、场所设备，gear 是装备、用具。","n":"说公共设施、实验室设备用 facility（常用复数）；说钓鱼、登山、运动装备用 gear。","m":[
+    {"w":"facility","c":"设施、设备","f":"场所与配套"},
+    {"w":"gear","c":"装备、用具","f":"个人或运动装备"}
+  ]},
+  {"id":199,"t":"transaction / dealing","c":"都表“交易”，transaction 是一笔交易，dealings 是往来、业务关系。","n":"说银行交易、一笔买卖用 transaction；说与某方的往来用 dealings（复数）。","m":[
+    {"w":"transaction","c":"交易、事务","f":"单笔"},
+    {"w":"dealing","c":"交易、往来","f":"常用复数，指关系"}
+  ]},
+  {"id":200,"t":"terror / horror","c":"都表“恐怖”，terror 是强烈恐惧，horror 是惊恐兼厌恶。","n":"说恐怖主义、极度害怕用 terror；说看到惨状的震惊厌恶用 horror。","m":[
+    {"w":"terror","c":"恐怖、恐惧","f":"强烈害怕"},
+    {"w":"horror","c":"恐怖、惊恐","f":"含厌恶震惊"}
+  ]},
+  {"id":201,"t":"victim / casualty","c":"都表“受害者”，victim 是受害、牺牲的人，casualty 是伤亡人员。","n":"说诈骗、灾害的受害者用 victim；说事故、战争的伤亡用 casualty。","m":[
+    {"w":"victim","c":"受害者、牺牲品","f":"犯罪、灾害"},
+    {"w":"casualty","c":"伤亡人员","f":"事故、战争"}
+  ]},
+  {"id":202,"t":"virtue / goodness","c":"都表“善”，virtue 是具体美德，goodness 是善良本性。","n":"说诚实、勤俭等美德用 virtue；说心地善良用 goodness。","m":[
+    {"w":"virtue","c":"美德、优点","f":"具体品质"},
+    {"w":"goodness","c":"善良、美德","f":"本性，也作感叹语"}
+  ]},
+  {"id":203,"t":"dignity / majesty","c":"都表“庄严”，dignity 是尊严、庄重，majesty 是威严、雄伟。","n":"说人的尊严、仪态用 dignity；说山河、王权的雄伟用 majesty。","m":[
+    {"w":"dignity","c":"尊严、庄重","f":"人的体面"},
+    {"w":"majesty","c":"威严、雄伟；陛下","f":"气势或尊称"}
+  ]},
+  {"id":205,"t":"intervene / interfere","c":"都表“介入”，intervene 是介入调停，interfere 是干涉、妨碍。","n":"说第三方调停、政府干预用 intervene；说打扰、妨碍用 interfere with。","m":[
+    {"w":"intervene","c":"干预、调停","f":"有目的介入"},
+    {"w":"interfere","c":"干涉、妨碍","f":"常含负面"}
+  ]},
+  {"id":206,"t":"yield / submit","c":"都表“屈服”，yield 是让步、屈服于压力，submit 是服从、提交。","n":"说顶不住压力让步用 yield to；说服从权威、上交材料用 submit to。","m":[
+    {"w":"yield","c":"屈服、让步；出产","f":"压力、诱惑"},
+    {"w":"submit","c":"服从；提交","f":"权威、文件"}
+  ]},
+  {"id":208,"t":"typical / classic","c":"都表“典型”，typical 是有代表性的，classic 是经典的、典范的。","n":"说某地典型天气用 typical；说经典案例、典型症状用 classic。","m":[
+    {"w":"typical","c":"典型的、有代表性的","f":"常见特征"},
+    {"w":"classic","c":"经典的、典型的","f":"典范，质量高"}
+  ]},
+  {"id":209,"t":"endeavor / strive / exert","c":"三个都表“努力”，endeavor 是正式的努力，strive 是为目标奋斗，exert 是施加力量。","n":"说努力完成某事用 endeavor to do；说力争、奋斗用 strive for；说尽力用 exert oneself。","m":[
+    {"w":"endeavor","c":"努力、尝试","f":"正式"},
+    {"w":"strive","c":"努力、奋斗","f":"长期目标"},
+    {"w":"exert","c":"施加、尽力","f":"力量、影响"}
+  ]},
+  {"id":210,"t":"persist / persevere","c":"都表“坚持”，persist 是持续、也可指固执，persevere 是坚持不懈（褒义）。","n":"说问题持续存在、执迷不悟用 persist；说克服困难坚持到底用 persevere。","m":[
+    {"w":"persist","c":"坚持、持续","f":"中性或固执"},
+    {"w":"persevere","c":"坚持不懈","f":"褒义，面对困难"}
+  ]},
+  {"id":211,"t":"schedule / timetable","c":"都表“时间表”，schedule 是日程、时刻表（美式），timetable 是时刻表、课程表（英式）。","n":"说项目进度、航班时刻用 schedule；说火车时刻、课程表用 timetable。","m":[
+    {"w":"schedule","c":"日程、时刻表","f":"美式，也指进度"},
+    {"w":"timetable","c":"时间表、时刻表","f":"英式，交通与课程"}
+  ]},
+  {"id":212,"t":"uphold / safeguard","c":"都表“维护”，uphold 是维护法律、原则，safeguard 是保护安全。","n":"说维护裁决、捍卫权利用 uphold；说保护儿童、数据安全用 safeguard。","m":[
+    {"w":"uphold","c":"支持、维护","f":"法律、原则、裁决"},
+    {"w":"safeguard","c":"保护、保障","f":"防范风险"}
+  ]},
+  {"id":213,"t":"drastic / fiery","c":"都表“激烈”，drastic 是措施极端，fiery 是性格或言辞火爆。","n":"说 drastic measures 用 drastic；说脾气、演讲用 fiery。","m":[
+    {"w":"drastic","c":"激烈的、极端的","f":"措施"},
+    {"w":"fiery","c":"火爆的、激烈的","f":"性格、言辞"}
+  ]},
+  {"id":214,"t":"implication / cue","c":"都表“暗示”，implication 是言外之意，cue 是行动提示。","n":"说话语的隐含意义用 implication；说给演员、对方的提示用 cue。","m":[
+    {"w":"implication","c":"含意、暗示","f":"言外之意"},
+    {"w":"cue","c":"提示、暗示","f":"行动信号"}
+  ]},
+  {"id":215,"t":"submerge / engulf","c":"都表“淹没”，submerge 是浸入水中，engulf 是吞没、包围。","n":"说潜艇下潜、田地进水用 submerge；说火焰、洪水、黑暗吞没用 engulf。","m":[
+    {"w":"submerge","c":"浸没、淹没","f":"进入水中"},
+    {"w":"engulf","c":"吞没、淹没","f":"包围覆盖"}
+  ]},
+  {"id":216,"t":"counterbalance / offset","c":"都表“抵消”，counterbalance 是用相反力量平衡，offset 是弥补、抵消影响。","n":"说配重、力量平衡用 counterbalance；说抵消成本、影响用 offset。","m":[
+    {"w":"counterbalance","c":"使平衡、抵消","f":"相反力量"},
+    {"w":"offset","c":"抵消、弥补","f":"成本、影响"}
+  ]},
+  {"id":217,"t":"vague / illegible","c":"都表“模糊”，vague 是表达含糊，illegible 是字迹难辨。","n":"说回答含糊、记忆模糊用 vague；说手写、印刷看不清用 illegible。","m":[
+    {"w":"vague","c":"含糊的、模糊的","f":"语义不清"},
+    {"w":"illegible","c":"难以辨认的","f":"字迹"}
+  ]},
+  {"id":218,"t":"pollute / contaminate","c":"都表“污染”，pollute 是污染环境，contaminate 是使混入有害物。","n":"说空气、水被污染用 pollute；说食品、血液被污染用 contaminate。","m":[
+    {"w":"pollute","c":"污染","f":"环境"},
+    {"w":"contaminate","c":"污染、玷污","f":"混入有害物"}
+  ]},
+  {"id":219,"t":"sympathy / compassion","c":"都表“同情”，sympathy 是同情、赞同，compassion 是深切怜悯。","n":"说表示同情、支持用 sympathy；说对苦难的怜悯并想帮助用 compassion。","m":[
+    {"w":"sympathy","c":"同情、赞同","f":"也指支持"},
+    {"w":"compassion","c":"同情、怜悯","f":"深切，含行动意愿"}
+  ]},
+  {"id":220,"t":"brutal / ruthless","c":"都表“狠”，brutal 是残暴（暴力），ruthless 是无情（不择手段）。","n":"说殴打、镇压用 brutal；说竞争、清洗用 ruthless。","m":[
+    {"w":"brutal","c":"残忍的、野蛮的","f":"暴力"},
+    {"w":"ruthless","c":"无情的、冷酷的","f":"不择手段"}
+  ]},
+  {"id":221,"t":"contest / tournament","c":"都表“比赛”，contest 是单项竞赛，tournament 是多轮锦标赛。","n":"说演讲、写作比赛用 contest；说网球、足球锦标赛用 tournament。","m":[
+    {"w":"contest","c":"竞赛、争夺","f":"单项"},
+    {"w":"tournament","c":"锦标赛","f":"多轮淘汰"}
+  ]},
+  {"id":222,"t":"rival / antagonist","c":"都表“对手”，rival 是竞争者，antagonist 是敌对者。","n":"说商业、体育竞争用 rival；说故事、冲突中的对立面用 antagonist。","m":[
+    {"w":"rival","c":"竞争对手","f":"争夺同一目标"},
+    {"w":"antagonist","c":"对抗者、敌人","f":"立场敌对"}
+  ]},
+  {"id":223,"t":"moan / grumble","c":"都表“抱怨”，moan 是呻吟、哀叹，grumble 是小声咕哝不满。","n":"说痛苦呻吟、不停抱怨用 moan；说对小事嘟囔用 grumble。","m":[
+    {"w":"moan","c":"呻吟；抱怨","f":"带痛苦"},
+    {"w":"grumble","c":"咕哝、抱怨","f":"小声不满"}
+  ]},
+  {"id":225,"t":"genetic / hereditary","c":"都表“遗传”，genetic 是基因层面的，hereditary 是世代相传的、世袭的。","n":"说基因疾病、基因改造用 genetic；说家族遗传病、世袭头衔用 hereditary。","m":[
+    {"w":"genetic","c":"遗传的、基因的","f":"生物学"},
+    {"w":"hereditary","c":"遗传的；世袭的","f":"世代相传"}
+  ]},
+  {"id":227,"t":"merchant / dealer / tradesman","c":"都指“商人”，merchant 是贸易商，dealer 是经销商，tradesman 是零售商或技工。","n":"说国际贸易商用 merchant；说汽车、古董经销商用 dealer；说小店店主、手艺人用 tradesman。","m":[
+    {"w":"merchant","c":"商人","f":"批发、贸易"},
+    {"w":"dealer","c":"经销商","f":"特定商品"},
+    {"w":"tradesman","c":"零售商；技工","f":"店铺或手艺"}
+  ]},
+  {"id":228,"t":"merchandise / grocery","c":"都跟“货”有关，merchandise 是商品总称，grocery 是食品杂货。","n":"说商店陈列的商品用 merchandise；说买杂货、杂货店用 grocery。","m":[
+    {"w":"merchandise","c":"商品、货物","f":"总称，不可数"},
+    {"w":"grocery","c":"食品杂货","f":"常用复数"}
+  ]},
+  {"id":229,"t":"package / parcel","c":"都表“包裹”，package 是包装好的包件（美式），parcel 是包裹（英式）。","n":"说快递包裹、软件包用 package；说寄包裹（英式）用 parcel。","m":[
+    {"w":"package","c":"包裹、包装","f":"美式，也指整套方案"},
+    {"w":"parcel","c":"包裹；一块地","f":"英式"}
+  ]},
+  {"id":230,"t":"standstill / holdup","c":"都表“停顿”，standstill 是完全停止，holdup 是延误、阻塞。","n":"说交通完全瘫痪、谈判停滞用 standstill；说进度被延误用 holdup。","m":[
+    {"w":"standstill","c":"静止、停顿","f":"完全停止"},
+    {"w":"holdup","c":"停顿、延误","f":"阻塞，也指抢劫"}
+  ]},
+  {"id":231,"t":"reckless / rash","c":"都表“鲁莽”，reckless 是不顾后果，rash 是仓促轻率。","n":"说危险驾驶、不顾安全用 reckless；说没想清楚就决定用 rash。","m":[
+    {"w":"reckless","c":"鲁莽的、不顾后果的","f":"行为危险"},
+    {"w":"rash","c":"轻率的、仓促的","f":"决定"}
+  ]},
+  {"id":232,"t":"occurrence / happening","c":"都表“事件”，occurrence 是发生的事（中性），happening 常指不寻常的事。","n":"说常见现象、发生率用 occurrence；说离奇事件、艺术活动用 happening。","m":[
+    {"w":"occurrence","c":"发生、事件","f":"中性、可计数"},
+    {"w":"happening","c":"事件、发生的事","f":"常指不寻常"}
+  ]},
+  {"id":233,"t":"wander / roam","c":"都表“漫游”，wander 是无目的走、也指走神，roam 是大范围游荡。","n":"说在街上闲走、思路跑偏用 wander；说漫游世界、动物游荡用 roam。","m":[
+    {"w":"wander","c":"漫步；走神","f":"无目的"},
+    {"w":"roam","c":"漫游、游荡","f":"范围大"}
+  ]},
+  {"id":234,"t":"stroll / saunter","c":"都表“闲逛”，stroll 是悠闲散步，saunter 是慢悠悠地走。","n":"说饭后散步用 stroll；说带着从容姿态慢走用 saunter。","m":[
+    {"w":"stroll","c":"散步、闲逛","f":"悠闲"},
+    {"w":"saunter","c":"漫步","f":"更慢，姿态从容"}
+  ]},
+  {"id":235,"t":"territory / realm","c":"都表“范围”，territory 是领土、领域，realm 是领域、王国（抽象）。","n":"说国土、销售区域用 territory；说知识、艺术领域用 realm。","m":[
+    {"w":"territory","c":"领土；领域","f":"地理或势力范围"},
+    {"w":"realm","c":"领域；王国","f":"抽象"}
+  ]},
+  {"id":236,"t":"funeral / burial","c":"都表“葬”，funeral 是葬礼仪式，burial 是埋葬。","n":"说参加葬礼、葬礼仪式用 funeral；说土葬、海葬的方式用 burial。","m":[
+    {"w":"funeral","c":"葬礼","f":"仪式"},
+    {"w":"burial","c":"埋葬、葬礼","f":"下葬行为"}
+  ]},
+  {"id":237,"t":"exaggerate / brag","c":"都表“夸大”，exaggerate 是夸大事实，brag 是自夸。","n":"说描述失真用 exaggerate；说吹嘘自己用 brag about。","m":[
+    {"w":"exaggerate","c":"夸大、夸张","f":"事实"},
+    {"w":"brag","c":"吹牛、自夸","f":"自己"}
+  ]},
+  {"id":238,"t":"proposition / contention","c":"都表“主张”，proposition 是提议、命题，contention 是争论中的论点。","n":"说商业提案、逻辑命题用 proposition；说争辩中提出的观点用 contention。","m":[
+    {"w":"proposition","c":"主张、提议；命题","f":"待讨论"},
+    {"w":"contention","c":"论点、争论","f":"争辩中"}
+  ]},
+  {"id":239,"t":"veto / overrule","c":"都表“否决”，veto 是行使否决权，overrule 是上级驳回。","n":"说总统、安理会否决用 veto；说法官驳回异议用 overrule。","m":[
+    {"w":"veto","c":"否决、否决权","f":"权力"},
+    {"w":"overrule","c":"驳回、否决","f":"上级裁定"}
+  ]},
+  {"id":240,"t":"forum / symposium","c":"都表“讨论会”，forum 是公开论坛，symposium 是学术研讨会。","n":"说网络论坛、公众讨论用 forum；说专题学术会议用 symposium。","m":[
+    {"w":"forum","c":"论坛、讨论会","f":"公开"},
+    {"w":"symposium","c":"研讨会","f":"学术"}
+  ]},
+  {"id":241,"t":"chart / graph","c":"都表“图表”，chart 是图表、航图，graph 是数据曲线图。","n":"说流程图、航海图、排行榜用 chart；说坐标曲线用 graph。","m":[
+    {"w":"chart","c":"图表、航图","f":"多种图示"},
+    {"w":"graph","c":"图表、曲线图","f":"数据关系"}
+  ]},
+  {"id":242,"t":"cheat / swindle","c":"都表“骗”，cheat 是欺骗、作弊，swindle 是诈骗钱财。","n":"说考试作弊、占便宜用 cheat；说被骗走一大笔钱用 swindle。","m":[
+    {"w":"cheat","c":"欺骗、作弊","f":"通用"},
+    {"w":"swindle","c":"诈骗、骗取","f":"钱财"}
+  ]},
+  {"id":243,"t":"divert / deflect","c":"都表“转向”，divert 是转移方向、注意力，deflect 是使偏转。","n":"说改道、转移资金、转移注意力用 divert；说光线、子弹、批评偏转用 deflect。","m":[
+    {"w":"divert","c":"转移、改道","f":"主动改变方向"},
+    {"w":"deflect","c":"使偏转、挡开","f":"外力使其偏离"}
+  ]},
+  {"id":244,"t":"cereal / grain","c":"都表“谷物”，cereal 是谷类食品、麦片，grain 是谷物、颗粒。","n":"说早餐麦片、谷类作物用 cereal；说一粒谷物、粮食用 grain。","m":[
+    {"w":"cereal","c":"谷物；麦片","f":"食品"},
+    {"w":"grain","c":"谷物、颗粒","f":"作物与颗粒"}
+  ]},
+  {"id":245,"t":"futile / invalid","c":"都表“无效”，futile 是徒劳无功，invalid 是法律、证件无效。","n":"说努力白费用 futile；说合同、票证、论证无效用 invalid。","m":[
+    {"w":"futile","c":"徒劳的、无效的","f":"努力"},
+    {"w":"invalid","c":"无效的、作废的","f":"法律、证件"}
+  ]},
+  {"id":246,"t":"layout / format","c":"都表“版式”，layout 是版面布局，format 是格式、样式。","n":"说页面排版、房间布局用 layout；说文件格式、节目形式用 format。","m":[
+    {"w":"layout","c":"布局、版面设计","f":"空间排列"},
+    {"w":"format","c":"格式、样式","f":"规格"}
+  ]},
+  {"id":247,"t":"structure / make-up / fabric","c":"都表“构造”，structure 是结构，make-up 是构成、性格，fabric 是织物或社会结构。","n":"说建筑结构、组织架构用 structure；说人的性格、队伍构成用 make-up；说社会结构用 fabric。","m":[
+    {"w":"structure","c":"结构、构造","f":"整体框架"},
+    {"w":"make-up","c":"构成；性格；化妆","f":"组成或天性"},
+    {"w":"fabric","c":"织物；结构","f":"社会、建筑"}
+  ]},
+  {"id":248,"t":"humane / kindhearted","c":"都表“仁慈”，humane 是人道的，kindhearted 是心肠好。","n":"说人道对待、人道主义用 humane；说某人天性善良用 kindhearted。","m":[
+    {"w":"humane","c":"人道的、仁慈的","f":"对待方式"},
+    {"w":"kindhearted","c":"好心肠的","f":"人的天性"}
+  ]}
+]
