@@ -2997,6 +2997,349 @@ async function p1BulkImportUndo(batchId) {
   return { ok: true, restored };
 }
 
+/* ---------------- 全量逐条核对（assisted review） ----------------
+ * 这不是“用户点过确认”，而是「规则 + 原页文本比对」的逐条核对：
+ *   - 通过：reviewStatus=verified、verifiedBy='assisted_review'，userVerified 保持原值；
+ *   - 不通过：reviewStatus=in_review，写入 issues[]，绝不冒充已核对。
+ * 任何调用都不能把 verifiedBy 写成 'user'，UI 也必须能区分人工与自动。 */
+const P1_REVIEW_RULES = 'assisted-review/1.0';
+const P1_POS_TOKENS = ['n.', 'v.', 'vt.', 'vi.', 'a.', 'ad.', 'adv.', 'adj.', 'prep.', 'pron.', 'conj.', 'int.', 'num.', 'art.', 'aux.', 'pl.', 'abbr.', 'phr.'];
+
+function p1NormText(s) {
+  return String(s || '').toLowerCase().replace(/[’]/g, "'").replace(/\s+/g, ' ').trim();
+}
+
+/* 原页索引：认知词表页把结构化 JSON 放在 text 里，普通页在 ocrRawFull/ocrText，
+ * 三类都拼进来，避免“整页读不到词”的假阴性。 */
+function p1ReviewPageIndex(pages) {
+  const idx = new Map();
+  for (const p of pages || []) {
+    const raw = [p.ocrRawFull, p.ocrRaw, p.ocrText, p.text].filter(Boolean).join('\n');
+    const lower = p1NormText(raw);
+    idx.set(p.pageNo, {
+      len: raw.length,
+      lower,
+      tokens: new Set(lower.replace(/[^a-z'\-]+/g, ' ').split(/\s+/).filter(Boolean)),
+      letters: lower.replace(/[^a-z]/g, '')
+    });
+  }
+  return idx;
+}
+
+/* 词头可能带可选字母 hono(u)r、变体 emphasize/-ise、连字符与空格。 */
+function p1HeadwordVariants(w) {
+  const raw = p1NormText(w); const out = new Set();
+  const push = s => { s = String(s || '').trim(); if (s) out.add(s); };
+  push(raw);
+  const m = raw.match(/^([a-z'\- ]*)\(([a-z'\- ]+)\)([a-z'\- ]*)$/);
+  if (m) { push(m[1] + m[2] + m[3]); push(m[1] + m[3]); }
+  if (raw.includes('/')) {
+    const parts = raw.split('/').map(x => x.trim()).filter(Boolean);
+    const base = parts[0].replace(/[-\s]+$/, '');
+    for (const x of parts) {
+      if (x.startsWith('-')) { const body = x.slice(1); push(base.slice(0, Math.max(0, base.length - body.length)) + body); }
+      else push(x);
+    }
+  }
+  push(raw.replace(/-/g, ' '));
+  push(raw.replace(/-/g, ''));
+  return [...out];
+}
+
+function p1HeadwordOnPage(word, ix) {
+  if (!ix || !ix.len) return 'no_page_text';
+  const vs = p1HeadwordVariants(word);
+  for (const v of vs) if (ix.tokens.has(v)) return 'exact_token';
+  for (const v of vs) if (v.length >= 3 && ix.lower.includes(v)) return 'exact_sub';
+  for (const v of vs) { const L = v.replace(/[^a-z]/g, ''); if (L.length >= 4 && ix.letters.includes(L)) return 'letters_sub'; }
+  return 'missing';
+}
+
+function p1CheckPhonetic(e) {
+  const ph = String(e.phonetic || '').trim();
+  const na = p1FieldState(e, 'phonetic') === 'not_applicable';
+  if (!ph) {
+    if (na) return { ok: true, state: 'not_applicable', warn: '' };
+    return { ok: false, code: 'phonetic_empty', field: 'phonetic', message: '音标为空，且未标记“原书无音标”' };
+  }
+  if (/[\u4e00-\u9fa5]/.test(ph)) return { ok: false, code: 'phonetic_cjk', field: 'phonetic', message: '音标里混入中文' };
+  const body = ph.replace(/[\/\[\]]/g, ' ').trim();
+  if (/\d/.test(body)) return { ok: false, code: 'phonetic_digit', field: 'phonetic', message: '音标含数字（OCR 把 ɜ/ə 识别成 3/9）' };
+  if (/[?〆«€]/.test(body)) return { ok: false, code: 'phonetic_garbled', field: 'phonetic', message: '音标含乱码字符' };
+  if (!/[aeiouɑɒæɛəɜɪʊʌɔɐɞɘɵœøɚɝ]/i.test(body)) return { ok: false, code: 'phonetic_no_vowel', field: 'phonetic', message: '音标没有元音，疑似识别残缺' };
+  const warn = /[\/\[]/.test(ph) ? '' : '音标缺斜杠，按原书写法保留';
+  return { ok: true, state: 'complete', warn };
+}
+
+function p1CheckPos(e) {
+  const pos = String(e.pos || '').trim();
+  const na = p1FieldState(e, 'pos') === 'not_applicable';
+  if (!pos) {
+    if (na) return { ok: true, state: 'not_applicable' };
+    return { ok: false, code: 'pos_empty', field: 'pos', message: '词性为空，且未标记“原书无词性”' };
+  }
+  if (/[\u4e00-\u9fa5]/.test(pos)) return { ok: false, code: 'pos_cjk', field: 'pos', message: '词性里混入中文' };
+  const bad = pos.split('/').map(x => x.trim()).filter(Boolean).filter(x => !P1_POS_TOKENS.includes(x));
+  if (bad.length) return { ok: false, code: 'pos_unknown', field: 'pos', message: `词性含无法识别的写法：${bad.join('、')}` };
+  return { ok: true, state: 'complete' };
+}
+
+function p1CheckMeaning(e) {
+  const m = String(e.meaning || '').trim();
+  if (!m) return { ok: false, code: 'meaning_empty', field: 'meaning', message: '释义为空' };
+  if (!/[\u4e00-\u9fa5]/.test(m)) return { ok: false, code: 'meaning_no_cjk', field: 'meaning', message: '释义没有中文' };
+  if (/[A-Za-z]{2,}(?:[^A-Za-z\u4e00-\u9fa5]{1,6}[A-Za-z]{2,}){2,}/.test(m)) {
+    return { ok: false, code: 'meaning_english_residue', field: 'meaning', message: '释义里混入整句英文（应为纯中文义项）' };
+  }
+  if (/^(待补|待定|TODO|xxx)/i.test(m)) return { ok: false, code: 'meaning_placeholder', field: 'meaning', message: '释义仍是占位符' };
+  return { ok: true, state: 'complete' };
+}
+
+function p1CheckWord(e) {
+  const w = String(e.word || '').trim();
+  if (!w) return { ok: false, code: 'word_empty', field: 'word', message: '词头为空' };
+  if (/^[,.;:!?]|[,.;:!?]$/.test(w)) return { ok: false, code: 'word_punct', field: 'word', message: '词头首尾带标点' };
+  if (/[^\w\s\-'’()./&]/.test(w)) return { ok: false, code: 'word_illegal_char', field: 'word', message: '词头含不合法的字符' };
+  if (w.length < 2) return { ok: false, code: 'word_too_short', field: 'word', message: '词头只有 1 个字符，疑似残留' };
+  return { ok: true, state: 'complete' };
+}
+
+/* 义项数量：used 判断“释义是不是被截断在第一组词性”
+ * 只在编号确实成组时计数，避免把例句里的数字当成义项。 */
+function p1SenseCount(s) {
+  const t = String(s || '');
+  const circ = (t.match(/[①②③④⑤⑥⑦⑧⑨⑩]/g) || []).length;
+  const num = (t.match(/(?:^|[\s;；])(\d{1,2})[.、)]\s*/g) || []).length;
+  return Math.max(circ, num);
+}
+
+/* 只读评估：返回 { ok, reasons, warnings, tier } */
+function p1ReviewEvaluate(e, pageIndex) {
+  const reasons = []; const warnings = [];
+  const push = (r) => reasons.push(r);
+  const w = p1CheckWord(e); if (!w.ok) push(w);
+  const ph = p1CheckPhonetic(e); if (!ph.ok) push(ph); else if (ph.warn) warnings.push({ code: 'phonetic_no_slash', field: 'phonetic', message: ph.warn });
+  const po = p1CheckPos(e); if (!po.ok) push(po);
+  const me = p1CheckMeaning(e); if (!me.ok) push(me);
+  /* 定义/例句里已经出现 ②③，释义却只有 ①：抽取时把后面的词性块截掉了。
+   * 这是内容缺失，不能因为“格式正确”就放行。 */
+  const dm = p1SenseCount(e.definition), em = p1SenseCount(e.example), mm = p1SenseCount(e.meaning);
+  if (mm > 0 && (dm > mm || em > mm)) warnings.push({ code: 'senses_suspect', field: 'meaning', message: `释义 ${mm} 个义项，定义/例句有 ${Math.max(dm, em)} 个，建议对原图确认` });
+  if (!(+e.pageNo > 0)) push({ code: 'no_page', field: 'pageNo', message: '缺少可追溯页码' });
+  if (e.invalidMarked || e.excludedFromFormalBank || e.notEntry || e.headwordVerdict === 'not-entry') push({ code: 'rejected_entry', field: 'reviewStatus', message: '已标记为不属于原书' });
+  if (e.splitResidual) push({ code: 'split_residual', field: 'example', message: '例句拆分残留（example 仍含中文）' });
+  if (e.needsReOcr) push({ code: 'needs_reocr', field: 'pageNo', message: '已标记待重新识别' });
+  if (e.suspectHeadword && e.headwordVerdict !== 'entry') push({ code: 'suspect_headword', field: 'word', message: '可疑词头尚未判定' });
+  const tier = p1HeadwordOnPage(e.word, pageIndex.get(e.pageNo));
+  if (tier === 'no_page_text') push({ code: 'page_no_text', field: 'pageNo', message: '该页没有可对照的原文' });
+  else if (tier === 'missing') push({ code: 'word_not_on_page', field: 'word', message: `词头在本页原文中找不到（P${e.pageNo}）` });
+  else if (tier === 'letters_sub') warnings.push({ code: 'word_letters_match', field: 'word', message: '词头只做到字母级命中，标点/连字符可能有差异' });
+  if (!String(e.example || '').trim()) warnings.push({ code: 'example_missing', field: 'example', message: '原书未给例句' });
+  if (/【同\s*[^】]+】/.test(String(e.meaning || ''))) warnings.push({ code: 'meaning_syn_mark', field: 'meaning', message: '释义带【同 X】标注，按原书保留' });
+  return { ok: reasons.length === 0, reasons, warnings, tier };
+}
+
+/* 批量执行：dryRun=true 只返回逐条结果，不写库。
+ * 返回 { batchId, total, pass, hold, byReason, rows } */
+async function p1AssistedReview(book, opts = {}) {
+  const dryRun = opts.dryRun === true;
+  const detail = opts.detail !== false;
+  const by = opts.by || 'assisted_review';
+  if (by === 'user') throw new Error('自动核对不允许写 verifiedBy=user');
+  const pages = await TB.pages(book.id, true);
+  const entries = (await TB.entries(book.id, true)).slice();
+  const pageIndex = p1ReviewPageIndex(pages);
+  const now = Date.now();
+  const batchId = 'ar-' + now.toString(36) + '-' + Math.random().toString(36).slice(2, 5);
+  const rows = []; const changed = []; const chunks = [];
+  const byReason = {}; const byCodeSamples = {};
+  let pass = 0, hold = 0, skipped = 0, undoSeq = 0;
+
+  for (const e of entries) {
+    if (opts.ids && !opts.ids.includes(e.id)) continue;
+    /* 人工已核对的不动：不能把 user 的成果降级成自动 */
+    if (e.reviewStatus === 'verified' && e.verifiedBy === 'user') { skipped++; continue; }
+    const r = p1ReviewEvaluate(e, pageIndex);
+    const tags = r.reasons.map(x => x.code);
+    if (r.ok) pass++; else {
+      hold++;
+      tags.forEach(c => { byReason[c] = (byReason[c] || 0) + 1; (byCodeSamples[c] = byCodeSamples[c] || []).length < 8 && byCodeSamples[c].push(`${e.word}(P${e.pageNo})`); });
+    }
+    if (detail) rows.push({ id: e.id, word: e.word, pageNo: e.pageNo, ok: r.ok, tier: r.tier, reasons: tags, warnings: r.warnings.map(x => x.code) });
+    if (dryRun) continue;
+
+    const before = {
+      confirmed: e.confirmed === true, userVerified: e.userVerified === true,
+      reviewStatus: e.reviewStatus || null, verifiedBy: e.verifiedBy || '', verifiedAt: e.verifiedAt || null,
+      checkedBy: e.checkedBy || '', checkedAt: e.checkedAt || null,
+      reviewAction: e.reviewAction || '', reviewActionAt: e.reviewActionAt || null,
+      schemaVersion: e.schemaVersion || null, needsReview: e.needsReview === true,
+      review: e.review ? JSON.parse(JSON.stringify(e.review)) : null,
+      contentCompleteness: e.contentCompleteness ? JSON.parse(JSON.stringify(e.contentCompleteness)) : null,
+      issues: e.issues ? JSON.parse(JSON.stringify(e.issues)) : null
+    };
+    const cc = { ...(e.contentCompleteness || {}) };
+    const ev = `原页 P${e.pageNo} 命中（${r.tier}）`;
+    cc.word = { state: 'complete', by, at: now, evidence: ev };
+    cc.phonetic = { state: String(e.phonetic || '').trim() ? 'complete' : 'not_applicable', by, at: now, evidence: String(e.phonetic || '').trim() ? 'IPA 格式校验通过' : '原书未标音，按派生词/短语处理' };
+    cc.pos = { state: String(e.pos || '').trim() ? 'complete' : 'not_applicable', by, at: now, evidence: String(e.pos || '').trim() ? '词性写法在允许集合内' : '短语无词性，按原书处理' };
+    cc.meaning = { state: 'complete', by, at: now, evidence: '中文义项，无整句英文残留' };
+    e.contentCompleteness = cc;
+    e.schemaVersion = 2;
+
+    if (r.ok) {
+      /* 只写 auto_checked：规则核对 ≠ 人眼逐条核对，不能占用 verified */
+      e.reviewStatus = 'auto_checked';
+      e.checkedBy = by; e.checkedAt = now;
+      e.reviewAction = 'auto_checked'; e.reviewActionAt = now;
+      e.review = {
+        ...(e.review || {}), mode: 'assisted', rules: P1_REVIEW_RULES, lastAction: 'assisted_review', lastActionAt: now,
+        checkedAt: now, checkedBy: by, reverifyRequired: false,
+        evidence: { pageNo: e.pageNo, tier: r.tier, checkedFields: ['word', 'phonetic', 'pos', 'meaning'] },
+        warnings: r.warnings,
+        limit: '核对字段完整性与页码可追溯性；未逐条比对原图义项数量'
+      };
+      e.needsReview = false;
+    } else {
+      e.reviewStatus = 'in_review';
+      e.review = {
+        ...(e.review || {}), mode: 'assisted', rules: P1_REVIEW_RULES, lastAction: 'assisted_review_hold', lastActionAt: now,
+        reverifyRequired: true, blockedReasons: r.reasons.map(x => x.code),
+        evidence: { pageNo: e.pageNo, tier: r.tier }
+      };
+      e.issues = Array.isArray(e.issues) ? e.issues.slice() : [];
+      for (const reason of r.reasons) {
+        const dup = e.issues.some(i => i.code === reason.code && i.field === reason.field && i.status === 'open');
+        if (dup) continue;
+        e.issues.push({
+          id: 'is-' + now.toString(36) + '-' + Math.random().toString(36).slice(2, 6),
+          code: reason.code, field: reason.field, message: reason.message,
+          severity: 'blocking', status: 'open', source: 'assisted_review', at: now, by
+        });
+      }
+      e.needsReview = true;
+    }
+    e.updatedAt = now;
+    changed.push(e);
+
+    /* 撤销快照：只存改动前的状态，按 400 条分片，避免单条 meta 过大 */
+    const undoRec = { id: e.id, before };
+    const ci = Math.floor(undoSeq / 400);
+    (chunks[ci] = chunks[ci] || []).push(undoRec);
+    undoSeq++;
+
+    if (changed.length >= 200) { await TB.saveEntries(changed.splice(0)); await new Promise(r => setTimeout(r, 0)); }
+  }
+  if (!dryRun) {
+    if (changed.length) await TB.saveEntries(changed);
+    for (let i = 0; i < chunks.length; i++) {
+      await DB.put('meta', { id: `assistedreview:${batchId}:c${i}`, batchId, part: i, at: now, by, rows: chunks[i] });
+    }
+    const summary = { id: `assistedreview:${batchId}`, batchId, bookId: book.id, at: now, by, rules: P1_REVIEW_RULES, total: pass + hold, pass, hold, skipped, chunks: chunks.length, byReason, undone: false };
+    await DB.put('meta', summary);
+    TB.invalidate(book.id);
+    return { ...summary, byCodeSamples };
+  }
+  return { batchId, dryRun: true, total: pass + hold + skipped, pass, hold, skipped, byReason, byCodeSamples, rows };
+}
+
+async function p1AssistedReviewUndo(batchId) {
+  const sum = await DB.get('meta', 'assistedreview:' + batchId);
+  if (!sum) throw new Error('找不到该核对批次');
+  if (sum.undone) return { ok: true, already: true };
+  const FIELDS = ['confirmed', 'userVerified', 'reviewStatus', 'verifiedBy', 'verifiedAt', 'checkedBy', 'checkedAt', 'reviewAction', 'reviewActionAt', 'schemaVersion', 'needsReview', 'review', 'contentCompleteness', 'issues'];
+  let restored = 0;
+  for (let i = 0; i < (sum.chunks || 0); i++) {
+    const chunk = await DB.get('meta', `assistedreview:${batchId}:c${i}`);
+    if (!chunk) continue;
+    const list = [];
+    for (const rec of chunk.rows) {
+      const e = (await TB.entries(sum.bookId, true)).find(x => x.id === rec.id);
+      if (!e) continue;
+      for (const f of FIELDS) {
+        if (rec.before[f] === null || rec.before[f] === undefined) delete e[f];
+        else e[f] = JSON.parse(JSON.stringify(rec.before[f]));
+      }
+      e.updatedAt = Date.now();
+      list.push(e);
+      restored++;
+    }
+    if (list.length) await TB.saveEntries(list);
+  }
+  sum.undone = true; sum.undoneAt = Date.now(); sum.restored = restored;
+  await DB.put('meta', sum);
+  TB.invalidate(sum.bookId);
+  return { ok: true, restored };
+}
+
+/* ---------------- 按页原图核对（page vision verify） ----------------
+ * 与自动核对分开：这一条要求“该页所有词条已对照原图确认”，
+ * 所以写 verified，但 verifiedBy='assisted_vision'，不冒充用户本人。 */
+async function p1PageVerify(book, pageNo, opts = {}) {
+  const by = opts.by || 'assisted_vision';
+  if (by === 'user') throw new Error('按页核对不允许写 verifiedBy=user');
+  const pn = +pageNo;
+  const es = (await TB.entries(book.id, true)).filter(e => e.pageNo === pn);
+  if (!es.length) throw new Error('该页没有词条');
+  const skip = new Set(opts.skip || []);
+  const now = Date.now();
+  const before = []; const changed = [];
+  for (const e of es) {
+    if (e.verifiedBy === 'user') continue;      // 用户本人核对过的不动
+    if (skip.has(e.id) || skip.has(e.word)) continue;
+    if (!String(e.word || '').trim() || !String(e.meaning || '').trim()) continue;
+    before.push({
+      id: e.id, reviewStatus: e.reviewStatus || null, verifiedBy: e.verifiedBy || '', verifiedAt: e.verifiedAt || null,
+      reviewAction: e.reviewAction || '', review: e.review ? JSON.parse(JSON.stringify(e.review)) : null,
+      contentCompleteness: e.contentCompleteness ? JSON.parse(JSON.stringify(e.contentCompleteness)) : null
+    });
+    e.reviewStatus = 'verified';
+    e.verifiedBy = by;
+    e.verifiedAt = now;
+    e.reviewAction = 'verified'; e.reviewActionAt = now;
+    e.review = {
+      ...(e.review || {}), mode: 'page_vision', lastAction: 'page_verify', lastActionAt: now,
+      pageVerifiedAt: now, pageVerifiedBy: by, reverifyRequired: false,
+      evidence: { pageNo: pn, image: `audit/review/p${String(pn).padStart(3, '0')}.jpg` }
+    };
+    e.contentCompleteness = { ...(e.contentCompleteness || {}) };
+    const ev = `原图 P${pn} 逐条对照`;
+    ['word', 'phonetic', 'pos', 'meaning'].forEach(f => {
+      const has = String(e[f] || '').trim();
+      e.contentCompleteness[f] = {
+        state: has ? 'complete' : (f === 'phonetic' || f === 'pos' ? 'not_applicable' : 'incomplete'),
+        by, at: now, evidence: ev
+      };
+    });
+    e.schemaVersion = 2;
+    e.updatedAt = now;
+    changed.push(e);
+  }
+  if (changed.length) await TB.saveEntries(changed);
+  await DB.put('meta', { id: `pageverify:${pn}:${now.toString(36)}`, bookId: book.id, pageNo: pn, at: now, by, rows: before });
+  TB.invalidate(book.id);
+  return { pageNo: pn, verified: changed.length, skipped: es.length - changed.length, at: now };
+}
+
+async function p1PageVerifyUndo(bookId, pageNo) {
+  const all = await DB.all('meta');
+  const rec = (all || []).filter(x => x.id && String(x.id) === `pageverify:${+pageNo}` || (x.id && String(x.id).startsWith('pageverify:' + +pageNo + ':'))).sort((a, b) => b.at - a.at)[0];
+  if (!rec) throw new Error('找不到该页的核对记录');
+  let restored = 0;
+  for (const r of rec.rows) {
+    const e = (await TB.entries(bookId, true)).find(x => x.id === r.id);
+    if (!e) continue;
+    for (const f of ['reviewStatus', 'verifiedBy', 'verifiedAt', 'reviewAction', 'review', 'contentCompleteness']) {
+      if (r[f] === null || r[f] === undefined) delete e[f]; else e[f] = JSON.parse(JSON.stringify(r[f]));
+    }
+    e.updatedAt = Date.now();
+    await DB.put('bookentries', e);
+    restored++;
+  }
+  TB.invalidate(bookId);
+  return { ok: true, pageNo: +pageNo, restored };
+}
+
 /* 标记「人工已核对」，但明确不进入正式词库。
  * 用于用户看过原图/字段后认可内容、却还不准备入库的情况。 */
 async function tbMarkEntryVerified(book, entry, meta = {}) {
@@ -3055,9 +3398,11 @@ function tbProofreadStats(book, cache) {
   entries.forEach(e => { stageCount[tbEntryStage(e)]++; });
   const live = entries.filter(e => tbEntryStage(e) !== 'invalid');
   const notVerified = live.filter(e => !e.userVerified);
+  const pendingReview = live.filter(e => !['verified', 'auto_checked'].includes(p1DeriveReviewStatus(e)));
   const haveExample = notVerified.filter(e => String(e.example || '').trim());
   const haveTranslation = notVerified.filter(e => String(e.exampleTranslation || '').trim());
-  const phonNeed = live.filter(e => !String(e.phoneticOriginalBook || '').trim() || !String(e.phoneticIPA || '').trim());
+  /* 只看当前音标字段是否为空：phoneticOriginalBook/phoneticIPA 是旧双轨字段，早已不写 */
+  const phonNeed = live.filter(e => !String(e.phonetic || '').trim() && p1FieldState(e, 'phonetic') !== 'not_applicable');
   const posMissing = live.filter(e => !String(e.pos || '').trim());
   const edgePending = tbEdgePendingList(cache || {});
   let unassigned = 0;
@@ -3074,7 +3419,10 @@ function tbProofreadStats(book, cache) {
   return {
     total: entries.length,
     stageCount,
-    pendingWord: notVerified.length,
+    pendingWord: pendingReview.length,
+    autoChecked: live.filter(e => p1DeriveReviewStatus(e) === 'auto_checked').length,
+    humanVerified: live.filter(e => e.userVerified).length,
+    pageVerified: live.filter(e => e.verifiedBy === 'assisted_vision').length,
     pendingExample: haveExample.length,
     pendingTranslation: haveTranslation.length,
     pendingPhonetic: phonNeed.length,

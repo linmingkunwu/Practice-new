@@ -42,8 +42,20 @@ function tbPageStatus(p) {
 }
 
 function tbEntryStatus(e) {
-  /* 批量导入直接置 confirmed，不能与人工核对混为一谈 */
-  if (e.confirmed) return e.confirmedBy === 'bulk_import' ? ['warn', '批量导入'] : ['ok', '已确认'];
+  /* 批量导入 / 自动核对 / 人工核对必须三种徽标，不能混成一个“已确认” */
+  const rs = p1DeriveReviewStatus(e);
+  if (e.confirmed) {
+    if (e.confirmedBy === 'bulk_import') {
+      if (rs === 'auto_checked') return ['info', '自动核对'];
+      if (rs === 'verified') return e.verifiedBy === 'user' ? ['ok', '人工核对'] : ['ok', '原图核对'];
+      if (rs === 'in_review') return ['warn', '待人工核对'];
+      return ['warn', '批量导入'];
+    }
+    return ['ok', '已确认'];
+  }
+  if (rs === 'verified') return e.verifiedBy === 'user' ? ['ok', '已核对'] : ['ok', '原图核对'];
+  if (rs === 'auto_checked') return ['info', '自动核对'];
+  if (rs === 'in_review') return ['warn', '待人工核对'];
   if (e.confidence < 0.8 || e.needsReview) return ['warn', '低置信度'];
   return ['muted', '待确认'];
 }
@@ -329,7 +341,7 @@ function tbRenderOverview(book, cache) {
   return `
   <div class="grid g4" style="margin-bottom:16px">
     ${statCard('页面', s.pages || 0, `可信文字层 ${s.textPages || 0} 页${s.garbledPages ? ` · 不可信 ${s.garbledPages} 页` : ''} · ${s.ocrDone || 0} 已处理 · ${s.failed || 0} 失败 · ${s.pending || 0} 待识别`, { icon: 'file' })}
-    ${statCard('词条', s.entries || 0, `已确认 ${s.confirmed || 0}${cache.entries.filter(e => e.confirmedBy === 'bulk_import').length ? `（批量导入 ${cache.entries.filter(e => e.confirmedBy === 'bulk_import').length}）` : ''} · 待确认 ${s.pendingEntries || 0}`, { icon: 'library' })}
+    ${statCard('词条', s.entries || 0, `已确认 ${s.confirmed || 0} · 人工 ${cache.entries.filter(e => e.userVerified).length} · 原图 ${cache.entries.filter(e => e.verifiedBy === 'assisted_vision').length} · 自动 ${cache.entries.filter(e => p1DeriveReviewStatus(e) === 'auto_checked').length}`, { icon: 'library' })}
     ${statCard('低置信度', s.lowConfidence || 0, '需人工核对', { icon: 'alert' })}
     ${statCard('重复词', s.duplicateWords || 0, '同书重复，已保留全部位置', { icon: 'copy' })}
   </div>
@@ -1947,15 +1959,15 @@ function tbRenderProgress(book, cache) {
   return `
   <div class="card pad" style="margin-bottom:14px">
     <div class="row wrap" style="gap:10px">
-      <div><b>第一批教材人工校对</b><div class="small muted">${esc(book.title)} · PDF p6–p25 · 148 条候选</div></div>
+      <div><b>整本教材核对进度</b><div class="small muted">${esc(book.title)} · ${entries.length} 条词条</div></div>
       <span class="spacer"></span>
       <span class="badge muted">OCR 成功 ≠ 已清洗 ≠ 已核对 ≠ 已入库</span>
     </div>
-    <div class="hint" style="margin-top:8px">四种状态分开统计，<b>不会因为执行过确定性拆分就自动算作你已确认</b>。所有确认都必须由你逐条点击完成。</div>
+    <div class="hint" style="margin-top:8px">四种状态分开统计，<b>自动核对只验字段格式与页码，不等于你逐条确认</b>；确认入库仍必须人工点击。</div>
   </div>
 
   <div class="grid g4" style="margin-bottom:14px">
-    ${statCard('待确认单词', S.pendingWord, '尚未人工核对（不含已标无效）', { icon: 'clipboard' })}
+    ${statCard('待人工核对', S.pendingWord, `原图核对 ${S.pageVerified} · 自动核对 ${S.autoChecked}（只验字段与页码）`, { icon: 'clipboard' })}
     ${statCard('待确认例句', S.pendingExample, '已识别例句、尚未人工核对', { icon: 'file' })}
     ${statCard('待确认中文翻译', S.pendingTranslation, '已识别译文、尚未人工核对', { icon: 'file' })}
     ${statCard('待确认音标', S.pendingPhonetic, '原书标音缺失或 IPA 缺失', { icon: 'headphones' })}
@@ -1977,7 +1989,7 @@ function tbRenderProgress(book, cache) {
           <div class="tiny muted">${k === 'ocr' ? '只有模型识别结果' : k === 'cleaned' ? '拆分/修正过，待人工' : k === 'verified' ? '人工核对过字段' : k === 'formal' ? '已确认并合并主档' : '只排除正式词库，原文保留'}</div>
         </div>`).join('')}
       </div>
-      <div class="hint" style="margin-top:8px">正式词库 = ${S.confirmed} 条；人工已核对 = ${S.userVerified} 条（含正式）。<b>当前没有任何一条是系统代你确认的。</b></div>
+      <div class="hint" style="margin-top:8px">正式词库 = ${S.confirmed} 条；人工核对 = ${S.humanVerified} 条；原图核对 = ${S.pageVerified} 条；自动核对 = ${S.autoChecked} 条。<b>原图核对 = 已按页对照扫描图；自动核对只验字段格式与页码，不替你看义项。</b></div>
     </div>
   </div>
 
